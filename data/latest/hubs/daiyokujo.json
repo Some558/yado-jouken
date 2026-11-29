@@ -3,7 +3,7 @@
   "slug": "daiyokujo",
   "label": "大浴場"
  },
- "dataAsOf": "2026-11-28",
+ "dataAsOf": "2026-11-29",
  "areas": [
   {
    "area": {
@@ -12,11 +12,11 @@
     "officialName": "箱根"
    },
    "slug": "daiyokujo--hakone",
-   "matchCount": 62,
-   "matchRate": 16.7,
-   "minPrice": 5280,
-   "medianPrice": 15950,
-   "reviewAvgMean": 4.35
+   "matchCount": 64,
+   "matchRate": 17.3,
+   "minPrice": 5500,
+   "medianPrice": 14000,
+   "reviewAvgMean": 4.33
   },
   {
    "area": {
@@ -25,10 +25,10 @@
     "officialName": "草津温泉・白根"
    },
    "slug": "daiyokujo--kusatsu",
-   "matchCount": 20,
-   "matchRate": 12.7,
+   "matchCount": 29,
+   "matchRate": 18.5,
    "minPrice": 3640,
-   "medianPrice": 13310,
+   "medianPrice": 12134,
    "reviewAvgMean": 4.33
   },
   {
@@ -38,11 +38,11 @@
     "officialName": "熱海"
    },
    "slug": "daiyokujo--atami",
-   "matchCount": 31,
-   "matchRate": 11.1,
-   "minPrice": 4400,
-   "medianPrice": 10395,
-   "reviewAvgMean": 4.29
+   "matchCount": 56,
+   "matchRate": 20.1,
+   "minPrice": 2700,
+   "medianPrice": 11000,
+   "reviewAvgMean": 4.24
   },
   {
    "area": {
@@ -51,11 +51,24 @@
     "officialName": "別府・日出"
    },
    "slug": "daiyokujo--beppu",
-   "matchCount": 28,
-   "matchRate": 10.6,
-   "minPrice": 3060,
-   "medianPrice": 8707,
-   "reviewAvgMean": 4.28
+   "matchCount": 33,
+   "matchRate": 12.5,
+   "minPrice": 2300,
+   "medianPrice": 8257,
+   "reviewAvgMean": 4.27
+  },
+  {
+   "area": {
+    "slug": "yufuin",
+    "label": "由布院",
+    "officialName": "湯布院・湯平"
+   },
+   "slug": "daiyokujo--yufuin",
+   "matchCount": 13,
+   "matchRate": 4.0,
+   "minPrice": 12900,
+   "medianPrice": 26750,
+   "reviewAvgMean": 4.48
   },
   {
    "area": {
@@ -64,11 +77,11 @@
     "officialName": "城崎温泉・豊岡・出石・神鍋"
    },
    "slug": "daiyokujo--kinosaki",
-   "matchCount": 20,
-   "matchRate": 12.6,
+   "matchCount": 23,
+   "matchRate": 14.5,
    "minPrice": 3000,
-   "medianPrice": 11500,
-   "reviewAvgMean": 4.24
+   "medianPrice": 8900,
+   "reviewAvgMean": 4.19
   },
   {
    "area": {
@@ -77,11 +90,11 @@
     "officialName": "伊香保温泉・渋川"
    },
    "slug": "daiyokujo--ikaho",
-   "matchCount": 17,
-   "matchRate": 23.6,
+   "matchCount": 20,
+   "matchRate": 27.8,
    "minPrice": 4000,
-   "medianPrice": 8800,
-   "reviewAvgMean": 4.14
+   "medianPrice": 7799,
+   "reviewAvgMean": 4.13
   },
   {
    "area": {
@@ -90,11 +103,11 @@
     "officialName": "那須・板室・黒磯"
    },
    "slug": "daiyokujo--nasu",
-   "matchCount": 33,
-   "matchRate": 9.3,
+   "matchCount": 37,
+   "matchRate": 10.4,
    "minPrice": 2240,
-   "medianPrice": 8625,
-   "reviewAvgMean": 4.29
+   "medianPrice": 9037,
+   "reviewAvgMean": 4.34
   },
   {
    "area": {
@@ -103,11 +116,11 @@
     "officialName": "軽井沢・佐久・小諸"
    },
    "slug": "daiyokujo--karuizawa",
-   "matchCount": 38,
-   "matchRate": 13.5,
+   "matchCount": 44,
+   "matchRate": 15.6,
    "minPrice": 4500,
-   "medianPrice": 10900,
-   "reviewAvgMean": 4.34
+   "medianPrice": 9790,
+   "reviewAvgMean": 4.31
   },
   {
    "area": {
@@ -116,11 +129,11 @@
     "officialName": "松山・道後"
    },
    "slug": "daiyokujo--dogo",
-   "matchCount": 29,
-   "matchRate": 15.9,
-   "minPrice": 2900,
-   "medianPrice": 6525,
-   "reviewAvgMean": 4.3
+   "matchCount": 24,
+   "matchRate": 13.2,
+   "minPrice": 3200,
+   "medianPrice": 6200,
+   "reviewAvgMean": 4.28
   }
  ]
 }

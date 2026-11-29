@@ -3,7 +3,7 @@
   "slug": "kashikiri-buro",
   "label": "貸切風呂・家族風呂"
  },
- "dataAsOf": "2026-11-28",
+ "dataAsOf": "2026-11-29",
  "areas": [
   {
    "area": {
@@ -16,7 +16,7 @@
    "matchRate": 26.7,
    "minPrice": 4800,
    "medianPrice": 18230,
-   "reviewAvgMean": 4.41
+   "reviewAvgMean": 4.42
   },
   {
    "area": {
@@ -29,7 +29,7 @@
    "matchRate": 42.2,
    "minPrice": 4000,
    "medianPrice": 12000,
-   "reviewAvgMean": 4.42
+   "reviewAvgMean": 4.41
   },
   {
    "area": {
@@ -42,7 +42,7 @@
    "matchRate": 33.3,
    "minPrice": 4840,
    "medianPrice": 10900,
-   "reviewAvgMean": 4.34
+   "reviewAvgMean": 4.33
   },
   {
    "area": {
@@ -55,7 +55,7 @@
    "matchRate": 40.0,
    "minPrice": 2800,
    "medianPrice": 10912,
-   "reviewAvgMean": 4.41
+   "reviewAvgMean": 4.4
   },
   {
    "area": {
@@ -64,11 +64,11 @@
     "officialName": "湯布院・湯平"
    },
    "slug": "kashikiri-buro--yufuin",
-   "matchCount": 34,
-   "matchRate": 37.8,
+   "matchCount": 36,
+   "matchRate": 40.0,
    "minPrice": 4896,
-   "medianPrice": 18075,
-   "reviewAvgMean": 4.4
+   "medianPrice": 18000,
+   "reviewAvgMean": 4.39
   },
   {
    "area": {
@@ -80,7 +80,7 @@
    "matchCount": 45,
    "matchRate": 50.0,
    "minPrice": 6000,
-   "medianPrice": 17050,
+   "medianPrice": 16775,
    "reviewAvgMean": 4.48
   },
   {
@@ -106,7 +106,7 @@
    "matchCount": 29,
    "matchRate": 32.2,
    "minPrice": 3800,
-   "medianPrice": 10950,
+   "medianPrice": 10400,
    "reviewAvgMean": 4.48
   },
   {
@@ -120,7 +120,7 @@
    "matchRate": 7.8,
    "minPrice": 8250,
    "medianPrice": 13000,
-   "reviewAvgMean": 4.41
+   "reviewAvgMean": 4.4
   },
   {
    "area": {

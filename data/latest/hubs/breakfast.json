@@ -3,7 +3,7 @@
   "slug": "breakfast",
   "label": "朝食付きプラン"
  },
- "dataAsOf": "2026-11-28",
+ "dataAsOf": "2026-11-29",
  "areas": [
   {
    "area": {
@@ -15,7 +15,7 @@
    "matchCount": 74,
    "matchRate": 19.9,
    "minPrice": 4800,
-   "medianPrice": 16500,
+   "medianPrice": 12880,
    "reviewAvgMean": 4.36
   },
   {
@@ -25,11 +25,11 @@
     "officialName": "草津温泉・白根"
    },
    "slug": "breakfast--kusatsu",
-   "matchCount": 25,
-   "matchRate": 15.9,
-   "minPrice": 3640,
-   "medianPrice": 12117,
-   "reviewAvgMean": 4.27
+   "matchCount": 35,
+   "matchRate": 22.3,
+   "minPrice": 4000,
+   "medianPrice": 12100,
+   "reviewAvgMean": 4.34
   },
   {
    "area": {
@@ -38,11 +38,11 @@
     "officialName": "熱海"
    },
    "slug": "breakfast--atami",
-   "matchCount": 49,
-   "matchRate": 17.6,
-   "minPrice": 4400,
-   "medianPrice": 10000,
-   "reviewAvgMean": 4.31
+   "matchCount": 78,
+   "matchRate": 28.0,
+   "minPrice": 2700,
+   "medianPrice": 11000,
+   "reviewAvgMean": 4.27
   },
   {
    "area": {
@@ -53,9 +53,9 @@
    "slug": "breakfast--beppu",
    "matchCount": 37,
    "matchRate": 14.1,
-   "minPrice": 3060,
-   "medianPrice": 8415,
-   "reviewAvgMean": 4.29
+   "minPrice": 2300,
+   "medianPrice": 7900,
+   "reviewAvgMean": 4.3
   },
   {
    "area": {
@@ -64,11 +64,11 @@
     "officialName": "湯布院・湯平"
    },
    "slug": "breakfast--yufuin",
-   "matchCount": 16,
-   "matchRate": 4.9,
-   "minPrice": 10944,
-   "medianPrice": 16500,
-   "reviewAvgMean": 4.33
+   "matchCount": 29,
+   "matchRate": 8.9,
+   "minPrice": 8800,
+   "medianPrice": 18900,
+   "reviewAvgMean": 4.54
   },
   {
    "area": {
@@ -79,9 +79,9 @@
    "slug": "breakfast--kinosaki",
    "matchCount": 41,
    "matchRate": 25.8,
-   "minPrice": 4180,
-   "medianPrice": 12100,
-   "reviewAvgMean": 4.33
+   "minPrice": 3900,
+   "medianPrice": 9669,
+   "reviewAvgMean": 4.36
   },
   {
    "area": {
@@ -90,11 +90,11 @@
     "officialName": "伊香保温泉・渋川"
    },
    "slug": "breakfast--ikaho",
-   "matchCount": 21,
-   "matchRate": 29.2,
+   "matchCount": 25,
+   "matchRate": 34.7,
    "minPrice": 4000,
-   "medianPrice": 8800,
-   "reviewAvgMean": 4.14
+   "medianPrice": 8250,
+   "reviewAvgMean": 4.15
   },
   {
    "area": {
@@ -103,11 +103,11 @@
     "officialName": "那須・板室・黒磯"
    },
    "slug": "breakfast--nasu",
-   "matchCount": 100,
-   "matchRate": 28.1,
+   "matchCount": 111,
+   "matchRate": 31.2,
    "minPrice": 2240,
-   "medianPrice": 9900,
-   "reviewAvgMean": 4.35
+   "medianPrice": 8800,
+   "reviewAvgMean": 4.37
   },
   {
    "area": {
@@ -116,11 +116,11 @@
     "officialName": "軽井沢・佐久・小諸"
    },
    "slug": "breakfast--karuizawa",
-   "matchCount": 84,
-   "matchRate": 29.8,
+   "matchCount": 99,
+   "matchRate": 35.1,
    "minPrice": 2915,
-   "medianPrice": 9175,
-   "reviewAvgMean": 4.41
+   "medianPrice": 8300,
+   "reviewAvgMean": 4.36
   },
   {
    "area": {
@@ -129,11 +129,11 @@
     "officialName": "松山・道後"
    },
    "slug": "breakfast--dogo",
-   "matchCount": 50,
-   "matchRate": 27.5,
+   "matchCount": 46,
+   "matchRate": 25.3,
    "minPrice": 1850,
-   "medianPrice": 5475,
-   "reviewAvgMean": 4.26
+   "medianPrice": 5035,
+   "reviewAvgMean": 4.19
   }
  ]
 }

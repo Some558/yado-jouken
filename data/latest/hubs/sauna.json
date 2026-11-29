@@ -3,7 +3,7 @@
   "slug": "sauna",
   "label": "サウナ"
  },
- "dataAsOf": "2026-11-28",
+ "dataAsOf": "2026-11-29",
  "areas": [
   {
    "area": {
@@ -16,7 +16,7 @@
    "matchRate": 46.7,
    "minPrice": 6330,
    "medianPrice": 15125,
-   "reviewAvgMean": 4.37
+   "reviewAvgMean": 4.36
   },
   {
    "area": {
@@ -29,7 +29,7 @@
    "matchRate": 15.6,
    "minPrice": 3640,
    "medianPrice": 13475,
-   "reviewAvgMean": 4.36
+   "reviewAvgMean": 4.35
   },
   {
    "area": {
@@ -42,7 +42,7 @@
    "matchRate": 38.9,
    "minPrice": 2700,
    "medianPrice": 11000,
-   "reviewAvgMean": 4.26
+   "reviewAvgMean": 4.25
   },
   {
    "area": {
@@ -92,7 +92,7 @@
    "slug": "sauna--ikaho",
    "matchCount": 21,
    "matchRate": 29.2,
-   "minPrice": 4250,
+   "minPrice": 4500,
    "medianPrice": 8558,
    "reviewAvgMean": 4.25
   },
@@ -106,7 +106,7 @@
    "matchCount": 22,
    "matchRate": 24.4,
    "minPrice": 5460,
-   "medianPrice": 11097,
+   "medianPrice": 11122,
    "reviewAvgMean": 4.38
   },
   {

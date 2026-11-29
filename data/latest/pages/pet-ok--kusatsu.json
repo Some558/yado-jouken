@@ -9,7 +9,7 @@
   "label": "草津",
   "officialName": "草津温泉・白根"
  },
- "dataAsOf": "2026-11-28",
+ "dataAsOf": "2026-11-29",
  "detection": {
   "type": "facility"
  },
@@ -23,7 +23,7 @@
   },
   "minPrice": 3640,
   "medianPrice": 7082,
-  "reviewAvgMean": 4.02,
+  "reviewAvgMean": 4.03,
   "pricedCount": 6
  },
  "hotels": [
@@ -50,7 +50,7 @@
    "kana": null,
    "minCharge": 6560,
    "reviewAverage": 4.25,
-   "reviewCount": 84,
+   "reviewCount": 88,
    "access": "草津温泉バスターミナルより車で6分／湯畑から車で5分",
    "address1": "群馬県",
    "address2": "吾妻郡草津町草津745　Rakuten STAY VILLA 草津温泉",
@@ -67,7 +67,7 @@
    "kana": "びーばいしーほてるくさつ",
    "minCharge": 3640,
    "reviewAverage": 4.16,
-   "reviewCount": 170,
+   "reviewCount": 180,
    "access": "JR長野原草津口駅→バス約25分→草津温泉BT→徒歩約10分（無料送迎あり）",
    "address1": "群馬県",
    "address2": "吾妻郡草津町草津464-34",
@@ -83,8 +83,8 @@
    "name": "草津温泉　大東舘",
    "kana": "くさつおんせん　だいとうかん",
    "minCharge": 6550,
-   "reviewAverage": 3.86,
-   "reviewCount": 3066,
+   "reviewAverage": 3.87,
+   "reviewCount": 3082,
    "access": "草津温泉バスターミナルから徒歩５分",
    "address1": "群馬県",
    "address2": "吾妻郡草津町草津126",
@@ -100,8 +100,8 @@
    "name": "リブマックスリゾート草津温泉",
    "kana": "りぶまっくすりぞーとくさつおんせん",
    "minCharge": 8000,
-   "reviewAverage": 3.81,
-   "reviewCount": 653,
+   "reviewAverage": 3.82,
+   "reviewCount": 663,
    "access": "湯畑から徒歩約10分",
    "address1": "群馬県",
    "address2": "吾妻郡草津町草津548-1",
