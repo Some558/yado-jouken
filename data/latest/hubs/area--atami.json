@@ -4,7 +4,7 @@
   "label": "熱海",
   "officialName": "熱海"
  },
- "dataAsOf": "2026-11-29",
+ "dataAsOf": "2026-11-30",
  "recordCount": 279,
  "conditions": [
   {
@@ -116,27 +116,6 @@
    "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/142946/142946.jpg",
    "special": "◆口コミ総合4.88◆全プラン貸切風呂付き。全室オーシャンビュー",
    "conditions": []
-  },
-  {
-   "hotelNo": 137049,
-   "name": "民宿　作五郎丸",
-   "kana": "さくごろうまる",
-   "minCharge": 13800,
-   "reviewAverage": 4.86,
-   "reviewCount": 271,
-   "access": "網代駅よりお車にて５分、徒歩にて１５分（送迎有）",
-   "address1": "静岡県",
-   "address2": "熱海市網代453-8",
-   "infoUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D137049",
-   "planUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FcHNRi%2F%3Ff_no%3D137049%26f_flg%3DPLAN",
-   "reviewUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FRmfmX%2F%3Ff_hotel_no%3D137049",
-   "thumbnail": "https://img.travel.rakuten.co.jp/HIMG/90/137049.jpg",
-   "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/137049/137049.jpg",
-   "special": "漁師町網代、路地裏の隠れ宿。海鮮料理と源泉露天風呂をお楽しみください。",
-   "conditions": [
-    "rotenburo",
-    "kashikiri-buro"
-   ]
   },
   {
    "hotelNo": 16668,
@@ -431,7 +410,7 @@
    "hotelNo": 179729,
    "name": "ＳＯＫＩ　ＡＴＡＭＩ（そき　あたみ）",
    "kana": "そき　あたみ",
-   "minCharge": 20468,
+   "minCharge": 20875,
    "reviewAverage": 4.59,
    "reviewCount": 358,
    "access": "JR熱海駅よりお車・タクシーで約１０分",
@@ -511,7 +490,7 @@
    "reviewUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FRmfmX%2F%3Ff_hotel_no%3D7666",
    "thumbnail": "https://img.travel.rakuten.co.jp/HIMG/90/7666.jpg",
    "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/7666/7666.jpg",
-   "special": "【旅館甲子園優勝の宿】11/24、26空室わずか！海と夜景を望む温泉宿【基本お部屋食】",
+   "special": "【旅館甲子園優勝の宿】11/30〜12/5空室わずか！海と夜景を望む温泉宿【基本お部屋食】",
    "conditions": [
     "onsen",
     "daiyokujo",
@@ -614,7 +593,7 @@
    "hotelNo": 1854,
    "name": "熱海温泉　湯の宿　平鶴（ひらつる）",
    "kana": "あたみおんせん　ゆのやど　ひらつる　",
-   "minCharge": 9200,
+   "minCharge": 10200,
    "reviewAverage": 4.52,
    "reviewCount": 1125,
    "access": "国道１３５号線を熱海より伊東方面へ７ｋｍ　ＪＲ伊東線網代駅下車徒歩５分　海は目の前　国道よりも海よりの温泉旅館",
@@ -684,7 +663,7 @@
    "hotelNo": 196679,
    "name": "ラビスタ熱海テラス（共立リゾート）",
    "kana": "らびすたあたみてらす",
-   "minCharge": 16100,
+   "minCharge": 12500,
    "reviewAverage": 4.48,
    "reviewCount": 296,
    "access": "JR熱海駅より徒歩8分",
@@ -730,7 +709,7 @@
    "hotelNo": 1970,
    "name": "源泉湯宿　大成館（ＴＡＩＳＥＩＫＡＮ）",
    "kana": "たいせいかん",
-   "minCharge": 7930,
+   "minCharge": 8000,
    "reviewAverage": 4.45,
    "reviewCount": 640,
    "access": "電車：ＪＲ熱海駅から３駅目（約１５分）〜ＪＲ伊東線・網代駅徒歩３分　／　車：熱海中心地から約１５分",
@@ -1686,7 +1665,7 @@
    "hotelNo": 167646,
    "name": "リブマックスリゾート熱海シーフロント",
    "kana": "りぶまっくすりぞーとあたみしーふろんと",
-   "minCharge": 13500,
+   "minCharge": 15500,
    "reviewAverage": 4.02,
    "reviewCount": 558,
    "access": "熱海駅よりバスで約7分／東京駅から熱海駅までこだまで約47分！",
@@ -1873,7 +1852,7 @@
    "hotelNo": 50212,
    "name": "ホテルリゾーピア　熱海",
    "kana": "りぞーぴあ　あたみ",
-   "minCharge": 4200,
+   "minCharge": 4400,
    "reviewAverage": 3.94,
    "reviewCount": 2524,
    "access": "ＪＲ熱海駅より徒歩約１０分（無料シャトルバスが定時運行）※無料シャトルバス乗り場はフォトギャラリーでご確認下さいませ。",
@@ -2052,6 +2031,24 @@
    "conditions": [
     "sauna"
    ]
+  },
+  {
+   "hotelNo": 142646,
+   "name": "熱海望洋館",
+   "kana": "あたみぼうようかん",
+   "minCharge": 6006,
+   "reviewAverage": 3.82,
+   "reviewCount": 239,
+   "access": "熱海駅よりお車にて５分、徒歩にて１５分",
+   "address1": "静岡県",
+   "address2": "熱海市桃山町8-27",
+   "infoUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D142646",
+   "planUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FcHNRi%2F%3Ff_no%3D142646%26f_flg%3DPLAN",
+   "reviewUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FRmfmX%2F%3Ff_hotel_no%3D142646",
+   "thumbnail": "https://img.travel.rakuten.co.jp/HIMG/90/142646.jpg",
+   "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/142646/142646.jpg",
+   "special": "開放感を感じられるホテル。相模湾を見下ろす高台にあり、２階・３階最上階客室からは海を望めます。",
+   "conditions": []
   },
   {
    "hotelNo": 1459,

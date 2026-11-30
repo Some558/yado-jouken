@@ -9,7 +9,7 @@
   "label": "城崎",
   "officialName": "城崎温泉・豊岡・出石・神鍋"
  },
- "dataAsOf": "2026-11-29",
+ "dataAsOf": "2026-11-30",
  "detection": {
   "type": "facility"
  },
@@ -22,9 +22,9 @@
    "label": "当サイト掲載施設(人気上位)数"
   },
   "minPrice": 4400,
-  "medianPrice": 16500,
+  "medianPrice": 16900,
   "reviewAvgMean": 4.37,
-  "pricedCount": 25
+  "pricedCount": 26
  },
  "hotels": [
   {
@@ -116,7 +116,7 @@
    "hotelNo": 28142,
    "name": "城崎温泉　山本屋",
    "kana": "きのさきおんせん　やまもとや",
-   "minCharge": null,
+   "minCharge": 23100,
    "reviewAverage": 4.65,
    "reviewCount": 539,
    "access": "ＪＲ城崎駅～徒歩７分",
@@ -252,7 +252,7 @@
    "hotelNo": 10829,
    "name": "城崎温泉　深山",
    "kana": "きのさきおんせん　しんざん",
-   "minCharge": 22700,
+   "minCharge": 25200,
    "reviewAverage": 4.46,
    "reviewCount": 709,
    "access": "大阪方面より中国道～舞鶴道～北近畿豊岡自動車道～豊岡出石ＩＣ下車～国道312号線で北上／JR城崎温泉駅下車　無料バス5分",

@@ -9,7 +9,7 @@
   "label": "熱海",
   "officialName": "熱海"
  },
- "dataAsOf": "2026-11-29",
+ "dataAsOf": "2026-11-30",
  "detection": {
   "type": "facility"
  },
@@ -201,7 +201,7 @@
    "hotelNo": 196679,
    "name": "ラビスタ熱海テラス（共立リゾート）",
    "kana": "らびすたあたみてらす",
-   "minCharge": 16100,
+   "minCharge": 12500,
    "reviewAverage": 4.48,
    "reviewCount": 296,
    "access": "JR熱海駅より徒歩8分",

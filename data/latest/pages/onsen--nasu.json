@@ -9,7 +9,7 @@
   "label": "那須",
   "officialName": "那須・板室・黒磯"
  },
- "dataAsOf": "2026-11-29",
+ "dataAsOf": "2026-11-30",
  "detection": {
   "type": "vacant",
   "checkinDate": "2026-12-05",
@@ -24,9 +24,9 @@
    "label": "那須・板室・黒磯エリアの掲載施設数"
   },
   "minPrice": 2240,
-  "medianPrice": 10167,
-  "reviewAvgMean": 4.35,
-  "pricedCount": 48
+  "medianPrice": 10185,
+  "reviewAvgMean": 4.34,
+  "pricedCount": 47
  },
  "hotels": [
   {
@@ -45,23 +45,6 @@
    "thumbnail": "https://img.travel.rakuten.co.jp/HIMG/90/148980.jpg",
    "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/148980/148980.jpg",
    "special": "１日３組だけのこだわりの温泉宿。旅館でもホテルでもない、隠れ家のようにのんびりお寛ぎ下さい…"
-  },
-  {
-   "hotelNo": 128615,
-   "name": "那須温泉　ペンションアズール",
-   "kana": "あずーる",
-   "minCharge": 11000,
-   "reviewAverage": 4.8,
-   "reviewCount": 183,
-   "access": "黒磯駅よりお車で約２５分",
-   "address1": "栃木県",
-   "address2": "那須郡那須町高久乙1863-36",
-   "infoUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D128615",
-   "planUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FcHNRi%2F%3Ff_no%3D128615%26f_flg%3DPLAN",
-   "reviewUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FRmfmX%2F%3Ff_hotel_no%3D128615",
-   "thumbnail": "https://img.travel.rakuten.co.jp/HIMG/90/128615.jpg",
-   "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/128615/128615.jpg",
-   "special": "自慢の貸切温泉露天で温まったら落ち着きのあるダイニングでとちぎ和牛を含む和洋折衷のコース料理で。"
   },
   {
    "hotelNo": 136100,
@@ -152,7 +135,7 @@
    "hotelNo": 56935,
    "name": "那須温泉山楽",
    "kana": "なすおんせん　さんらく",
-   "minCharge": 32400,
+   "minCharge": 34800,
    "reviewAverage": 4.63,
    "reviewCount": 398,
    "access": "那須塩原駅より車で約３５分／東北自動車道　那須ＩＣより約１５分/無料送迎バスあり。要事前予約",
@@ -288,7 +271,7 @@
    "hotelNo": 192854,
    "name": "那須温泉　森旬の籠／ヒューイットリゾート",
    "kana": "なすおんせん しんしゅんのかご／ひゅーいっとりぞーと",
-   "minCharge": 19300,
+   "minCharge": 20100,
    "reviewAverage": 4.5,
    "reviewCount": 37,
    "access": "那須塩原駅西口よりバスで約３５分「一軒茶屋」下車徒歩約１２分　那須ＩＣ東北自動車道より湯本・那須街道県道１７号を進む",
@@ -368,7 +351,24 @@
    "thumbnail": "https://img.travel.rakuten.co.jp/HIMG/90/7335.jpg",
    "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/7335/7335.jpg",
    "special": "地元の旬菜にこだわる食事＆施設充実のトップリゾート"
+  },
+  {
+   "hotelNo": 73998,
+   "name": "那須温泉　ホテルハーヴェスト那須",
+   "kana": "はーヴぇすとなす",
+   "minCharge": 12500,
+   "reviewAverage": 4.42,
+   "reviewCount": 732,
+   "access": "那須塩原駅より無料シャトルバス運行（定期・前日までの完全予約制）",
+   "address1": "栃木県",
+   "address2": "那須郡那須町高久丙1792",
+   "infoUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D73998",
+   "planUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FcHNRi%2F%3Ff_no%3D73998%26f_flg%3DPLAN",
+   "reviewUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FRmfmX%2F%3Ff_hotel_no%3D73998",
+   "thumbnail": "https://img.travel.rakuten.co.jp/HIMG/90/73998.jpg",
+   "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/73998/73998.jpg",
+   "special": "大人たちの癒しの森　会員制ホテルに併設されたホテルハーヴェスト那須。ロイヤルリゾートへようこそ。"
   }
  ],
- "listedMatchCount": 48
+ "listedMatchCount": 47
 }

@@ -9,7 +9,7 @@
   "label": "軽井沢",
   "officialName": "軽井沢・佐久・小諸"
  },
- "dataAsOf": "2026-11-29",
+ "dataAsOf": "2026-11-30",
  "detection": {
   "type": "vacant",
   "checkinDate": "2026-12-05",
@@ -24,7 +24,7 @@
    "label": "軽井沢・佐久・小諸エリアの掲載施設数"
   },
   "minPrice": 2915,
-  "medianPrice": 9900,
+  "medianPrice": 10200,
   "reviewAvgMean": 4.42,
   "pricedCount": 49
  },
@@ -186,7 +186,7 @@
    "hotelNo": 136825,
    "name": "軽井沢　ホテル鹿島ノ森（オークラホテルズ＆リゾーツ）",
    "kana": "かじまのもりおーくらほてるずあんどりぞーつ",
-   "minCharge": 15150,
+   "minCharge": 15650,
    "reviewAverage": 4.68,
    "reviewCount": 297,
    "access": "お車：上信越自動車道 碓氷軽井沢ICから約20分　新幹線：JR軽井沢駅下車、タクシーで約7分　駅からの送迎はございません",
@@ -288,7 +288,7 @@
    "hotelNo": 67270,
    "name": "軽井沢浅間プリンスホテル",
    "kana": "かるいざわあさまぷりんすほてる",
-   "minCharge": 13569,
+   "minCharge": 12915,
    "reviewAverage": 4.62,
    "reviewCount": 457,
    "access": "上信越道　碓氷軽井沢Ｉ.Ｃ.から5ｋｍ（約6分）/ＪＲ軽井沢駅より7km.車にて約12分・（シャトルバスあり）",

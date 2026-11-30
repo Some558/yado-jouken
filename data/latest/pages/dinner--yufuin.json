@@ -9,7 +9,7 @@
   "label": "由布院",
   "officialName": "湯布院・湯平"
  },
- "dataAsOf": "2026-11-29",
+ "dataAsOf": "2026-11-30",
  "detection": {
   "type": "vacant",
   "checkinDate": "2026-12-05",
@@ -23,10 +23,10 @@
    "value": 327,
    "label": "湯布院・湯平エリアの掲載施設数"
   },
-  "minPrice": 8800,
-  "medianPrice": 18700,
+  "minPrice": 10944,
+  "medianPrice": 18900,
   "reviewAvgMean": 4.52,
-  "pricedCount": 18
+  "pricedCount": 17
  },
  "hotels": [
   {
@@ -67,7 +67,7 @@
    "hotelNo": 72871,
    "name": "由布院温泉　湯富里の宿　一壷天",
    "kana": "ゆとりのやど　いっこてん",
-   "minCharge": 41300,
+   "minCharge": 44600,
    "reviewAverage": 4.86,
    "reviewCount": 268,
    "access": "車/湯布院ICから県道216号。湯布院幹部交番を左折（7分）電車/JR由布院駅下車、車で約5分（2.5km）",
@@ -101,7 +101,7 @@
    "hotelNo": 129936,
    "name": "旅籠Ｈａｔａｇｏ　香乃蔵　（旧名：湯亭　香乃蔵）",
    "kana": "はたご　こうのくら",
-   "minCharge": 26000,
+   "minCharge": 27100,
    "reviewAverage": 4.7,
    "reviewCount": 85,
    "access": "由布院駅からお車で１０分",
@@ -152,7 +152,7 @@
    "hotelNo": 38277,
    "name": "由布院温泉　旅亭　田乃倉",
    "kana": "たのくら",
-   "minCharge": 52900,
+   "minCharge": 70900,
    "reviewAverage": 4.63,
    "reviewCount": 116,
    "access": "駅よりタクシーで5分  金鱗湖徒歩２分",
@@ -198,23 +198,6 @@
    "thumbnail": "https://img.travel.rakuten.co.jp/HIMG/90/195540.jpg",
    "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/195540/195540.jpg",
    "special": "★2026年1月新規OPEN★由布院の天然温泉を堪能できる至極のプライべートヴィラ"
-  },
-  {
-   "hotelNo": 108892,
-   "name": "由布院温泉　カントリーイン麓舎",
-   "kana": "ゆふいんおんせん　かんとりーいん　ふもとや",
-   "minCharge": 8800,
-   "reviewAverage": 4.5,
-   "reviewCount": 594,
-   "access": "ＪＲ久大本線　由布院駅より徒歩にて約１８分、お車にて約５分",
-   "address1": "大分県",
-   "address2": "由布市湯布院町川上1469-2",
-   "infoUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D108892",
-   "planUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FcHNRi%2F%3Ff_no%3D108892%26f_flg%3DPLAN",
-   "reviewUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FRmfmX%2F%3Ff_hotel_no%3D108892",
-   "thumbnail": "https://img.travel.rakuten.co.jp/HIMG/90/108892.jpg",
-   "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/108892/108892.jpg",
-   "special": "〜緑に囲まれた家庭的な温かさのある小さなホテル〜　湯の坪通り・金鱗湖近く観光に最適&#9833;"
   },
   {
    "hotelNo": 41833,
@@ -336,5 +319,5 @@
    "special": "お部屋から湯布院の山々や浮舞台がある日本庭園が望める。早割プラン・家族プラン・学生プランなど好評☆"
   }
  ],
- "listedMatchCount": 18
+ "listedMatchCount": 17
 }

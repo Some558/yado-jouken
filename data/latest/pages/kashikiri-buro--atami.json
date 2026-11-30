@@ -9,41 +9,24 @@
   "label": "熱海",
   "officialName": "熱海"
  },
- "dataAsOf": "2026-11-29",
+ "dataAsOf": "2026-11-30",
  "detection": {
   "type": "facility"
  },
  "stats": {
-  "matchCount": 30,
-  "matchRate": 33.3,
+  "matchCount": 29,
+  "matchRate": 32.2,
   "denominator": {
    "type": "listed_top",
    "value": 90,
    "label": "当サイト掲載施設(人気上位)数"
   },
   "minPrice": 4840,
-  "medianPrice": 10900,
-  "reviewAvgMean": 4.33,
-  "pricedCount": 30
+  "medianPrice": 10800,
+  "reviewAvgMean": 4.31,
+  "pricedCount": 29
  },
  "hotels": [
-  {
-   "hotelNo": 137049,
-   "name": "民宿　作五郎丸",
-   "kana": "さくごろうまる",
-   "minCharge": 13800,
-   "reviewAverage": 4.86,
-   "reviewCount": 271,
-   "access": "網代駅よりお車にて５分、徒歩にて１５分（送迎有）",
-   "address1": "静岡県",
-   "address2": "熱海市網代453-8",
-   "infoUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D137049",
-   "planUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FcHNRi%2F%3Ff_no%3D137049%26f_flg%3DPLAN",
-   "reviewUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FRmfmX%2F%3Ff_hotel_no%3D137049",
-   "thumbnail": "https://img.travel.rakuten.co.jp/HIMG/90/137049.jpg",
-   "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/137049/137049.jpg",
-   "special": "漁師町網代、路地裏の隠れ宿。海鮮料理と源泉露天風呂をお楽しみください。"
-  },
   {
    "hotelNo": 198716,
    "name": "珀－ＨａＫｕ－熱海来宮　〜夜を愉しむ湯宿〜",
@@ -184,7 +167,7 @@
    "hotelNo": 1854,
    "name": "熱海温泉　湯の宿　平鶴（ひらつる）",
    "kana": "あたみおんせん　ゆのやど　ひらつる　",
-   "minCharge": 9200,
+   "minCharge": 10200,
    "reviewAverage": 4.52,
    "reviewCount": 1125,
    "access": "国道１３５号線を熱海より伊東方面へ７ｋｍ　ＪＲ伊東線網代駅下車徒歩５分　海は目の前　国道よりも海よりの温泉旅館",
@@ -366,7 +349,24 @@
    "thumbnail": "https://img.travel.rakuten.co.jp/HIMG/90/72738.jpg",
    "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/72738/72738.jpg",
    "special": "2013年全室リニューアル完了！更に快適になった客室は全室オーシャンビュー！貸切風呂のご利用は無料！"
+  },
+  {
+   "hotelNo": 7646,
+   "name": "熱海温泉　湯宿一番地",
+   "kana": "あたみおんせん　ゆやどいちばんち",
+   "minCharge": 11000,
+   "reviewAverage": 4.14,
+   "reviewCount": 1230,
+   "access": "熱海駅から左前方の仲見世商店街抜けて徒歩2分。",
+   "address1": "静岡県",
+   "address2": "熱海市春日町1-2",
+   "infoUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D7646",
+   "planUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FcHNRi%2F%3Ff_no%3D7646%26f_flg%3DPLAN",
+   "reviewUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FRmfmX%2F%3Ff_hotel_no%3D7646",
+   "thumbnail": "https://img.travel.rakuten.co.jp/HIMG/90/7646.jpg",
+   "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/7646/7646.jpg",
+   "special": "平成25年7月オープン！ 熱海駅から徒歩2分「懐かしの湯宿」がテーマの浴衣で楽しめる宿"
   }
  ],
- "listedMatchCount": 30
+ "listedMatchCount": 29
 }

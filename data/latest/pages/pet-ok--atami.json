@@ -9,7 +9,7 @@
   "label": "熱海",
   "officialName": "熱海"
  },
- "dataAsOf": "2026-11-29",
+ "dataAsOf": "2026-11-30",
  "detection": {
   "type": "facility"
  },
@@ -22,7 +22,7 @@
    "label": "当サイト掲載施設(人気上位)数"
   },
   "minPrice": 5760,
-  "medianPrice": 11150,
+  "medianPrice": 12150,
   "reviewAvgMean": 4.36,
   "pricedCount": 10
  },
@@ -167,7 +167,7 @@
    "hotelNo": 167646,
    "name": "リブマックスリゾート熱海シーフロント",
    "kana": "りぶまっくすりぞーとあたみしーふろんと",
-   "minCharge": 13500,
+   "minCharge": 15500,
    "reviewAverage": 4.02,
    "reviewCount": 558,
    "access": "熱海駅よりバスで約7分／東京駅から熱海駅までこだまで約47分！",

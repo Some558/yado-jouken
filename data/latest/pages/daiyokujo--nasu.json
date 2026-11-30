@@ -9,7 +9,7 @@
   "label": "那須",
   "officialName": "那須・板室・黒磯"
  },
- "dataAsOf": "2026-11-29",
+ "dataAsOf": "2026-11-30",
  "detection": {
   "type": "vacant",
   "checkinDate": "2026-12-05",
@@ -24,7 +24,7 @@
    "label": "那須・板室・黒磯エリアの掲載施設数"
   },
   "minPrice": 2240,
-  "medianPrice": 9037,
+  "medianPrice": 9125,
   "reviewAvgMean": 4.34,
   "pricedCount": 32
  },
@@ -33,7 +33,7 @@
    "hotelNo": 76483,
    "name": "那須高原　ペットと泊まれる宿　ペンション　ハロハロｉｎｎ那須",
    "kana": "はろはろいんなす",
-   "minCharge": 6820,
+   "minCharge": 8800,
    "reviewAverage": 4.79,
    "reviewCount": 81,
    "access": "黒磯駅より車で２０分",
@@ -101,7 +101,7 @@
    "hotelNo": 56935,
    "name": "那須温泉山楽",
    "kana": "なすおんせん　さんらく",
-   "minCharge": 32400,
+   "minCharge": 34800,
    "reviewAverage": 4.63,
    "reviewCount": 398,
    "access": "那須塩原駅より車で約３５分／東北自動車道　那須ＩＣより約１５分/無料送迎バスあり。要事前予約",
@@ -237,7 +237,7 @@
    "hotelNo": 192854,
    "name": "那須温泉　森旬の籠／ヒューイットリゾート",
    "kana": "なすおんせん しんしゅんのかご／ひゅーいっとりぞーと",
-   "minCharge": 19300,
+   "minCharge": 20100,
    "reviewAverage": 4.5,
    "reviewCount": 37,
    "access": "那須塩原駅西口よりバスで約３５分「一軒茶屋」下車徒歩約１２分　那須ＩＣ東北自動車道より湯本・那須街道県道１７号を進む",

@@ -3,7 +3,7 @@
   "slug": "pet-ok",
   "label": "ペット同宿可"
  },
- "dataAsOf": "2026-11-29",
+ "dataAsOf": "2026-11-30",
  "areas": [
   {
    "area": {
@@ -12,11 +12,11 @@
     "officialName": "箱根"
    },
    "slug": "pet-ok--hakone",
-   "matchCount": 19,
-   "matchRate": 21.1,
+   "matchCount": 17,
+   "matchRate": 18.9,
    "minPrice": 4800,
-   "medianPrice": 10200,
-   "reviewAvgMean": 4.26
+   "medianPrice": 8800,
+   "reviewAvgMean": 4.27
   },
   {
    "area": {
@@ -28,7 +28,7 @@
    "matchCount": 6,
    "matchRate": 6.7,
    "minPrice": 3640,
-   "medianPrice": 7082,
+   "medianPrice": 7280,
    "reviewAvgMean": 4.03
   },
   {
@@ -41,7 +41,7 @@
    "matchCount": 10,
    "matchRate": 11.1,
    "minPrice": 5760,
-   "medianPrice": 11150,
+   "medianPrice": 12150,
    "reviewAvgMean": 4.36
   },
   {
@@ -67,7 +67,7 @@
    "matchCount": 9,
    "matchRate": 10.0,
    "minPrice": 10944,
-   "medianPrice": 20900,
+   "medianPrice": 21000,
    "reviewAvgMean": 4.49
   },
   {
@@ -103,10 +103,10 @@
     "officialName": "那須・板室・黒磯"
    },
    "slug": "pet-ok--nasu",
-   "matchCount": 26,
-   "matchRate": 28.9,
+   "matchCount": 27,
+   "matchRate": 30.0,
    "minPrice": 4140,
-   "medianPrice": 8712,
+   "medianPrice": 9450,
    "reviewAvgMean": 4.4
   },
   {
@@ -119,7 +119,7 @@
    "matchCount": 16,
    "matchRate": 17.8,
    "minPrice": 2915,
-   "medianPrice": 9075,
+   "medianPrice": 9100,
    "reviewAvgMean": 4.51
   },
   {
@@ -131,7 +131,7 @@
    "slug": "pet-ok--dogo",
    "matchCount": 4,
    "matchRate": 4.4,
-   "minPrice": 9210,
+   "minPrice": 8265,
    "medianPrice": 12600,
    "reviewAvgMean": 4.39
   }

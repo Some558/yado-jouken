@@ -9,7 +9,7 @@
   "label": "軽井沢",
   "officialName": "軽井沢・佐久・小諸"
  },
- "dataAsOf": "2026-11-29",
+ "dataAsOf": "2026-11-30",
  "detection": {
   "type": "facility"
  },
@@ -22,7 +22,7 @@
    "label": "当サイト掲載施設(人気上位)数"
   },
   "minPrice": 3700,
-  "medianPrice": 13569,
+  "medianPrice": 15700,
   "reviewAvgMean": 4.4,
   "pricedCount": 21
  },
@@ -99,7 +99,7 @@
    "hotelNo": 67270,
    "name": "軽井沢浅間プリンスホテル",
    "kana": "かるいざわあさまぷりんすほてる",
-   "minCharge": 13569,
+   "minCharge": 12915,
    "reviewAverage": 4.62,
    "reviewCount": 457,
    "access": "上信越道　碓氷軽井沢Ｉ.Ｃ.から5ｋｍ（約6分）/ＪＲ軽井沢駅より7km.車にて約12分・（シャトルバスあり）",
@@ -167,7 +167,7 @@
    "hotelNo": 179282,
    "name": "高峰マウンテンホテル",
    "kana": "たかみねまうんてんほてる",
-   "minCharge": 9000,
+   "minCharge": 16970,
    "reviewAverage": 4.55,
    "reviewCount": 211,
    "access": "小諸駅よりお車にて約４５分／佐久平駅よりお車にて約６０分",

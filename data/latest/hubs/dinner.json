@@ -3,7 +3,7 @@
   "slug": "dinner",
   "label": "夕食付きプラン"
  },
- "dataAsOf": "2026-11-29",
+ "dataAsOf": "2026-11-30",
  "areas": [
   {
    "area": {
@@ -15,8 +15,8 @@
    "matchCount": 68,
    "matchRate": 18.3,
    "minPrice": 4800,
-   "medianPrice": 12490,
-   "reviewAvgMean": 4.36
+   "medianPrice": 12880,
+   "reviewAvgMean": 4.37
   },
   {
    "area": {
@@ -28,7 +28,7 @@
    "matchCount": 32,
    "matchRate": 20.4,
    "minPrice": 4000,
-   "medianPrice": 12117,
+   "medianPrice": 13217,
    "reviewAvgMean": 4.36
   },
   {
@@ -66,8 +66,8 @@
    "slug": "dinner--yufuin",
    "matchCount": 26,
    "matchRate": 8.0,
-   "minPrice": 8800,
-   "medianPrice": 18700,
+   "minPrice": 10944,
+   "medianPrice": 18900,
    "reviewAvgMean": 4.52
   },
   {
@@ -106,8 +106,8 @@
    "matchCount": 103,
    "matchRate": 28.9,
    "minPrice": 2240,
-   "medianPrice": 9450,
-   "reviewAvgMean": 4.42
+   "medianPrice": 9675,
+   "reviewAvgMean": 4.41
   },
   {
    "area": {
@@ -119,7 +119,7 @@
    "matchCount": 69,
    "matchRate": 24.5,
    "minPrice": 2915,
-   "medianPrice": 9900,
+   "medianPrice": 10200,
    "reviewAvgMean": 4.42
   },
   {

@@ -3,7 +3,7 @@
   "slug": "kashikiri-buro",
   "label": "貸切風呂・家族風呂"
  },
- "dataAsOf": "2026-11-29",
+ "dataAsOf": "2026-11-30",
  "areas": [
   {
    "area": {
@@ -15,7 +15,7 @@
    "matchCount": 24,
    "matchRate": 26.7,
    "minPrice": 4800,
-   "medianPrice": 18230,
+   "medianPrice": 19115,
    "reviewAvgMean": 4.42
   },
   {
@@ -38,11 +38,11 @@
     "officialName": "熱海"
    },
    "slug": "kashikiri-buro--atami",
-   "matchCount": 30,
-   "matchRate": 33.3,
+   "matchCount": 29,
+   "matchRate": 32.2,
    "minPrice": 4840,
-   "medianPrice": 10900,
-   "reviewAvgMean": 4.33
+   "medianPrice": 10800,
+   "reviewAvgMean": 4.31
   },
   {
    "area": {
@@ -54,7 +54,7 @@
    "matchCount": 36,
    "matchRate": 40.0,
    "minPrice": 2800,
-   "medianPrice": 10912,
+   "medianPrice": 11200,
    "reviewAvgMean": 4.4
   },
   {
@@ -67,8 +67,8 @@
    "matchCount": 36,
    "matchRate": 40.0,
    "minPrice": 4896,
-   "medianPrice": 18000,
-   "reviewAvgMean": 4.39
+   "medianPrice": 18075,
+   "reviewAvgMean": 4.43
   },
   {
    "area": {
@@ -80,7 +80,7 @@
    "matchCount": 45,
    "matchRate": 50.0,
    "minPrice": 6000,
-   "medianPrice": 16775,
+   "medianPrice": 17050,
    "reviewAvgMean": 4.48
   },
   {
@@ -106,8 +106,8 @@
    "matchCount": 29,
    "matchRate": 32.2,
    "minPrice": 3800,
-   "medianPrice": 10400,
-   "reviewAvgMean": 4.48
+   "medianPrice": 11000,
+   "reviewAvgMean": 4.47
   },
   {
    "area": {

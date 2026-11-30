@@ -3,7 +3,7 @@
   "slug": "sauna",
   "label": "サウナ"
  },
- "dataAsOf": "2026-11-29",
+ "dataAsOf": "2026-11-30",
  "areas": [
   {
    "area": {
@@ -15,8 +15,8 @@
    "matchCount": 42,
    "matchRate": 46.7,
    "minPrice": 6330,
-   "medianPrice": 15125,
-   "reviewAvgMean": 4.36
+   "medianPrice": 16500,
+   "reviewAvgMean": 4.37
   },
   {
    "area": {
@@ -64,11 +64,11 @@
     "officialName": "湯布院・湯平"
    },
    "slug": "sauna--yufuin",
-   "matchCount": 10,
-   "matchRate": 11.1,
+   "matchCount": 9,
+   "matchRate": 10.0,
    "minPrice": 9500,
    "medianPrice": 11700,
-   "reviewAvgMean": 4.5
+   "reviewAvgMean": 4.44
   },
   {
    "area": {
@@ -105,7 +105,7 @@
    "slug": "sauna--nasu",
    "matchCount": 22,
    "matchRate": 24.4,
-   "minPrice": 5460,
+   "minPrice": 5461,
    "medianPrice": 11122,
    "reviewAvgMean": 4.38
   },

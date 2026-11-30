@@ -9,7 +9,7 @@
   "label": "別府",
   "officialName": "別府・日出"
  },
- "dataAsOf": "2026-11-29",
+ "dataAsOf": "2026-11-30",
  "detection": {
   "type": "facility"
  },
@@ -22,7 +22,7 @@
    "label": "当サイト掲載施設(人気上位)数"
   },
   "minPrice": 2800,
-  "medianPrice": 10912,
+  "medianPrice": 11200,
   "reviewAvgMean": 4.4,
   "pricedCount": 36
  },
@@ -82,7 +82,7 @@
    "hotelNo": 107891,
    "name": "別府鉄輪温泉　徳の宿　ふぶ庵",
    "kana": "とくのやど　ふぶあん",
-   "minCharge": 8690,
+   "minCharge": 10395,
    "reviewAverage": 4.8,
    "reviewCount": 157,
    "access": "別府駅より車で15分 別府ICより車で11分 大分空港より車で50分 古寺バス停より徒歩5分",
@@ -99,7 +99,7 @@
    "hotelNo": 41836,
    "name": "鉄輪温泉　湯けむりの里　東屋",
    "kana": "かんなわおんせん　ゆけむりのさと　あずまや",
-   "minCharge": 14000,
+   "minCharge": 16200,
    "reviewAverage": 4.72,
    "reviewCount": 565,
    "access": "別府駅より車で１５分／別府ＩＣより車で７分",
@@ -201,7 +201,7 @@
    "hotelNo": 136033,
    "name": "別府鉄輪温泉　割烹旅館　かんな和別邸",
    "kana": "べっぷかんなわおんせん　かっぽうりょかん　かんなわべってい",
-   "minCharge": 15257,
+   "minCharge": 35550,
    "reviewAverage": 4.55,
    "reviewCount": 220,
    "access": "ＪＲ　別府駅より亀の井バスにて海地獄で降りてかんなわ交番側にくだる　",
@@ -218,7 +218,7 @@
    "hotelNo": 188238,
    "name": "別府八湯　御宿　野乃別府（ドーミーイン・御宿野乃　ホテルズグループ）",
    "kana": "べっぷはっとう　おんやどののべっぷ",
-   "minCharge": 10925,
+   "minCharge": 12650,
    "reviewAverage": 4.53,
    "reviewCount": 865,
    "access": "別府駅東口より徒歩約1分！",

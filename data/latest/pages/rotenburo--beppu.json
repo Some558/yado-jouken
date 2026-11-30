@@ -9,7 +9,7 @@
   "label": "別府",
   "officialName": "別府・日出"
  },
- "dataAsOf": "2026-11-29",
+ "dataAsOf": "2026-11-30",
  "detection": {
   "type": "facility"
  },
@@ -22,7 +22,7 @@
    "label": "当サイト掲載施設(人気上位)数"
   },
   "minPrice": 3060,
-  "medianPrice": 10912,
+  "medianPrice": 11200,
   "reviewAvgMean": 4.37,
   "pricedCount": 58
  },
@@ -65,7 +65,7 @@
    "hotelNo": 41836,
    "name": "鉄輪温泉　湯けむりの里　東屋",
    "kana": "かんなわおんせん　ゆけむりのさと　あずまや",
-   "minCharge": 14000,
+   "minCharge": 16200,
    "reviewAverage": 4.72,
    "reviewCount": 565,
    "access": "別府駅より車で１５分／別府ＩＣより車で７分",
@@ -82,7 +82,7 @@
    "hotelNo": 136161,
    "name": "癒しの宿　彩葉",
    "kana": "いやしのやど　いろは",
-   "minCharge": 13800,
+   "minCharge": 14300,
    "reviewAverage": 4.68,
    "reviewCount": 319,
    "access": "別府駅よりお車で１５分",
@@ -303,7 +303,7 @@
    "hotelNo": 188238,
    "name": "別府八湯　御宿　野乃別府（ドーミーイン・御宿野乃　ホテルズグループ）",
    "kana": "べっぷはっとう　おんやどののべっぷ",
-   "minCharge": 10925,
+   "minCharge": 12650,
    "reviewAverage": 4.53,
    "reviewCount": 865,
    "access": "別府駅東口より徒歩約1分！",

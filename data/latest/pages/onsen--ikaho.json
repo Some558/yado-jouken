@@ -9,7 +9,7 @@
   "label": "伊香保",
   "officialName": "伊香保温泉・渋川"
  },
- "dataAsOf": "2026-11-29",
+ "dataAsOf": "2026-11-30",
  "detection": {
   "type": "vacant",
   "checkinDate": "2026-12-05",
@@ -23,7 +23,7 @@
    "value": 72,
    "label": "伊香保温泉・渋川エリアの掲載施設数"
   },
-  "minPrice": 4980,
+  "minPrice": 5000,
   "medianPrice": 8250,
   "reviewAvgMean": 4.18,
   "pricedCount": 19
@@ -254,7 +254,7 @@
    "hotelNo": 68264,
    "name": "伊香保温泉　よろこびの宿　しん喜",
    "kana": "いかほおんせん　よろこびのやど　しんき",
-   "minCharge": 7200,
+   "minCharge": 7700,
    "reviewAverage": 4.15,
    "reviewCount": 415,
    "access": "上越線　渋川駅から伊香保温泉行バス乗車で２５分、「伊香保温泉バスターミナル」下車で徒歩２分",
@@ -322,7 +322,7 @@
    "hotelNo": 7517,
    "name": "伊香保温泉　ホテルいかほ銀水",
    "kana": "いかほおんせん　いかほぎんすい",
-   "minCharge": 4980,
+   "minCharge": 6600,
    "reviewAverage": 3.41,
    "reviewCount": 352,
    "access": "関越道 伊香保・渋川ＩＣより１５分。ＪＲ上越線「渋川駅」から乗り継ぎバス２０分。",
