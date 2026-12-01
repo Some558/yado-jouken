@@ -9,7 +9,7 @@
   "label": "箱根",
   "officialName": "箱根"
  },
- "dataAsOf": "2026-11-30",
+ "dataAsOf": "2026-12-01",
  "detection": {
   "type": "vacant",
   "checkinDate": "2026-12-05",
@@ -17,14 +17,14 @@
  },
  "stats": {
   "matchCount": 114,
-  "matchRate": 30.7,
+  "matchRate": 30.8,
   "denominator": {
    "type": "area_total",
-   "value": 371,
+   "value": 370,
    "label": "箱根エリアの掲載施設数"
   },
   "minPrice": 4800,
-  "medianPrice": 14425,
+  "medianPrice": 13315,
   "reviewAvgMean": 4.39,
   "pricedCount": 44
  },
@@ -118,7 +118,7 @@
    "hotelNo": 49387,
    "name": "オーベルジュ　箱根フォンテーヌブロー仙石亭",
    "kana": "おーべるじゅ　はこね　ふぉんてーぬぶろー　せんごくてい",
-   "minCharge": 20900,
+   "minCharge": 19800,
    "reviewAverage": 4.71,
    "reviewCount": 697,
    "access": "箱根仙石原。お車で：東名御殿場ＩＣより車で３０分。ＪＲで：小田原駅下車湖尻桃源台行バス「箱根カントリー入口」下車",
@@ -169,7 +169,7 @@
    "hotelNo": 19786,
    "name": "箱根湯本温泉　女性に優しい癒しの宿　ホテルマイユクール祥月",
    "kana": "はこねゆもとおんせん　じょせいにやさしいいやしのやど　ほてるまいゆくーるしょうげつ",
-   "minCharge": 14000,
+   "minCharge": 9500,
    "reviewAverage": 4.54,
    "reviewCount": 6783,
    "access": "箱根湯本駅下車徒歩１２分／小田原厚木道路箱根口ＩＣから2ｋｍ　箱根神社約40分／箱根ターンパイク約10分",

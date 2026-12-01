@@ -3,7 +3,7 @@
   "slug": "breakfast",
   "label": "朝食付きプラン"
  },
- "dataAsOf": "2026-11-30",
+ "dataAsOf": "2026-12-01",
  "areas": [
   {
    "area": {
@@ -13,9 +13,9 @@
    },
    "slug": "breakfast--hakone",
    "matchCount": 74,
-   "matchRate": 19.9,
+   "matchRate": 20.0,
    "minPrice": 4800,
-   "medianPrice": 12880,
+   "medianPrice": 12100,
    "reviewAvgMean": 4.37
   },
   {
@@ -52,7 +52,7 @@
    },
    "slug": "breakfast--beppu",
    "matchCount": 37,
-   "matchRate": 14.1,
+   "matchRate": 14.0,
    "minPrice": 2300,
    "medianPrice": 7900,
    "reviewAvgMean": 4.3
@@ -65,7 +65,7 @@
    },
    "slug": "breakfast--yufuin",
    "matchCount": 29,
-   "matchRate": 8.9,
+   "matchRate": 9.0,
    "minPrice": 10944,
    "medianPrice": 18900,
    "reviewAvgMean": 4.55
@@ -79,7 +79,7 @@
    "slug": "breakfast--kinosaki",
    "matchCount": 41,
    "matchRate": 25.8,
-   "minPrice": 3900,
+   "minPrice": 2900,
    "medianPrice": 9669,
    "reviewAvgMean": 4.36
   },
@@ -92,8 +92,8 @@
    "slug": "breakfast--ikaho",
    "matchCount": 25,
    "matchRate": 34.7,
-   "minPrice": 4000,
-   "medianPrice": 8250,
+   "minPrice": 4500,
+   "medianPrice": 8316,
    "reviewAvgMean": 4.15
   },
   {
@@ -104,7 +104,7 @@
    },
    "slug": "breakfast--nasu",
    "matchCount": 111,
-   "matchRate": 31.2,
+   "matchRate": 31.3,
    "minPrice": 2240,
    "medianPrice": 8800,
    "reviewAvgMean": 4.36
@@ -117,7 +117,7 @@
    },
    "slug": "breakfast--karuizawa",
    "matchCount": 99,
-   "matchRate": 35.1,
+   "matchRate": 35.0,
    "minPrice": 2915,
    "medianPrice": 8663,
    "reviewAvgMean": 4.36

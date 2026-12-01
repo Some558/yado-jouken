@@ -9,7 +9,7 @@
   "label": "別府",
   "officialName": "別府・日出"
  },
- "dataAsOf": "2026-11-30",
+ "dataAsOf": "2026-12-01",
  "detection": {
   "type": "vacant",
   "checkinDate": "2026-12-05",
@@ -20,7 +20,7 @@
   "matchRate": 12.5,
   "denominator": {
    "type": "area_total",
-   "value": 263,
+   "value": 264,
    "label": "別府・日出エリアの掲載施設数"
   },
   "minPrice": 2300,
@@ -356,7 +356,7 @@
    "hotelNo": 31206,
    "name": "スパ&リゾート　ホテルソラージュ　大分・日出",
    "kana": "すぱあんどりぞーと　ほてるそらーじゅおおいたひじ",
-   "minCharge": 7000,
+   "minCharge": 6800,
    "reviewAverage": 4.17,
    "reviewCount": 1830,
    "access": "日豊線　日出駅より車で７分。大分自動車道日出ＩＣより約20分。",

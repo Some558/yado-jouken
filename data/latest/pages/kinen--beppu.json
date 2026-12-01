@@ -9,7 +9,7 @@
   "label": "別府",
   "officialName": "別府・日出"
  },
- "dataAsOf": "2026-11-30",
+ "dataAsOf": "2026-12-01",
  "detection": {
   "type": "vacant",
   "checkinDate": "2026-12-05",
@@ -17,10 +17,10 @@
  },
  "stats": {
   "matchCount": 65,
-  "matchRate": 24.7,
+  "matchRate": 24.6,
   "denominator": {
    "type": "area_total",
-   "value": 263,
+   "value": 264,
    "label": "別府・日出エリアの掲載施設数"
   },
   "minPrice": 2300,
@@ -146,7 +146,7 @@
    "reviewUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FRmfmX%2F%3Ff_hotel_no%3D202123",
    "thumbnail": "https://img.travel.rakuten.co.jp/HIMG/90/202123.jpg",
    "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/202123/202123.jpg",
-   "special": "別府駅徒歩圏。全室キッチン・洗濯機付きで快適ステイ"
+   "special": "楽天スーパーSALE参加中！別府駅徒歩圏。全室キッチン・洗濯機付きで快適ステイ"
   },
   {
    "hotelNo": 12660,
@@ -356,7 +356,7 @@
    "hotelNo": 30664,
    "name": "源泉湯元の宿　旅館　国東荘",
    "kana": "くにさきそう",
-   "minCharge": 7400,
+   "minCharge": 6300,
    "reviewAverage": 4.31,
    "reviewCount": 237,
    "access": "日豊本線ＪＲ別府駅／大分自動車道　別府ICより車で５分",

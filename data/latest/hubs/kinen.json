@@ -3,7 +3,7 @@
   "slug": "kinen",
   "label": "禁煙ルーム"
  },
- "dataAsOf": "2026-11-30",
+ "dataAsOf": "2026-12-01",
  "areas": [
   {
    "area": {
@@ -13,9 +13,9 @@
    },
    "slug": "kinen--hakone",
    "matchCount": 114,
-   "matchRate": 30.7,
+   "matchRate": 30.8,
    "minPrice": 4800,
-   "medianPrice": 14425,
+   "medianPrice": 13315,
    "reviewAvgMean": 4.39
   },
   {
@@ -41,7 +41,7 @@
    "matchCount": 114,
    "matchRate": 40.9,
    "minPrice": 2700,
-   "medianPrice": 11000,
+   "medianPrice": 10950,
    "reviewAvgMean": 4.28
   },
   {
@@ -52,7 +52,7 @@
    },
    "slug": "kinen--beppu",
    "matchCount": 65,
-   "matchRate": 24.7,
+   "matchRate": 24.6,
    "minPrice": 2300,
    "medianPrice": 7700,
    "reviewAvgMean": 4.33
@@ -65,7 +65,7 @@
    },
    "slug": "kinen--yufuin",
    "matchCount": 48,
-   "matchRate": 14.7,
+   "matchRate": 14.8,
    "minPrice": 4896,
    "medianPrice": 17500,
    "reviewAvgMean": 4.51
@@ -79,7 +79,7 @@
    "slug": "kinen--kinosaki",
    "matchCount": 42,
    "matchRate": 26.4,
-   "minPrice": 3000,
+   "minPrice": 2900,
    "medianPrice": 9900,
    "reviewAvgMean": 4.3
   },
@@ -93,7 +93,7 @@
    "matchCount": 23,
    "matchRate": 31.9,
    "minPrice": 3600,
-   "medianPrice": 8316,
+   "medianPrice": 8800,
    "reviewAvgMean": 4.22
   },
   {
@@ -104,7 +104,7 @@
    },
    "slug": "kinen--nasu",
    "matchCount": 146,
-   "matchRate": 41.0,
+   "matchRate": 41.1,
    "minPrice": 2240,
    "medianPrice": 9375,
    "reviewAvgMean": 4.38
@@ -117,7 +117,7 @@
    },
    "slug": "kinen--karuizawa",
    "matchCount": 135,
-   "matchRate": 47.9,
+   "matchRate": 47.7,
    "minPrice": 2915,
    "medianPrice": 8250,
    "reviewAvgMean": 4.34

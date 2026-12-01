@@ -9,7 +9,7 @@
   "label": "箱根",
   "officialName": "箱根"
  },
- "dataAsOf": "2026-11-30",
+ "dataAsOf": "2026-12-01",
  "detection": {
   "type": "vacant",
   "checkinDate": "2026-12-05",
@@ -20,11 +20,11 @@
   "matchRate": 17.3,
   "denominator": {
    "type": "area_total",
-   "value": 371,
+   "value": 370,
    "label": "箱根エリアの掲載施設数"
   },
   "minPrice": 5500,
-  "medianPrice": 14000,
+  "medianPrice": 12880,
   "reviewAvgMean": 4.34,
   "pricedCount": 37
  },
@@ -118,7 +118,7 @@
    "hotelNo": 19786,
    "name": "箱根湯本温泉　女性に優しい癒しの宿　ホテルマイユクール祥月",
    "kana": "はこねゆもとおんせん　じょせいにやさしいいやしのやど　ほてるまいゆくーるしょうげつ",
-   "minCharge": 14000,
+   "minCharge": 9500,
    "reviewAverage": 4.54,
    "reviewCount": 6783,
    "access": "箱根湯本駅下車徒歩１２分／小田原厚木道路箱根口ＩＣから2ｋｍ　箱根神社約40分／箱根ターンパイク約10分",
@@ -356,7 +356,7 @@
    "hotelNo": 73891,
    "name": "ホテルハーヴェスト箱根甲子園",
    "kana": "はーヴぇすとはこねこうしえん",
-   "minCharge": 14850,
+   "minCharge": 13750,
    "reviewAverage": 4.37,
    "reviewCount": 743,
    "access": "小田原駅東口より箱根登山バス「桃源台行き」で約50分、箱根湯本駅より約30分、仙石案内所前下車徒歩約6分",

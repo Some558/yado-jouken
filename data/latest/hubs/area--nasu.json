@@ -4,8 +4,8 @@
   "label": "那須",
   "officialName": "那須・板室・黒磯"
  },
- "dataAsOf": "2026-11-30",
- "recordCount": 356,
+ "dataAsOf": "2026-12-01",
+ "recordCount": 355,
  "conditions": [
   {
    "condition": "onsen",
@@ -561,7 +561,7 @@
    "hotelNo": 32051,
    "name": "那須温泉　大丸温泉旅館",
    "kana": "なすおんせん　おおまるおんせんりょかん",
-   "minCharge": 14600,
+   "minCharge": 13500,
    "reviewAverage": 4.59,
    "reviewCount": 502,
    "access": "那須塩原駅・黒磯駅より、路線バス有料送迎サービス有約70分(2日前迄に要予約）／東北自動車道《那須IC》より車で約30分",
@@ -730,7 +730,7 @@
    "hotelNo": 167732,
    "name": "ホテル四季の館那須",
    "kana": "ほてるしきのやかたなす",
-   "minCharge": 10185,
+   "minCharge": 11445,
    "reviewAverage": 4.54,
    "reviewCount": 89,
    "access": "【お車】東北自動車道 那須ICより10分、【電車】東北新幹線 那須塩原駅より無料送迎バスにて30分（要予約）",
@@ -780,7 +780,7 @@
    "hotelNo": 197628,
    "name": "リブマックスリゾート那須高原",
    "kana": "リブマックスリゾートナスコウゲン",
-   "minCharge": 5100,
+   "minCharge": 3400,
    "reviewAverage": 4.51,
    "reviewCount": 109,
    "access": "JR那須塩原駅から 車：約40分 東北自動車道那須 I.C.から 約15km 約30分",
@@ -1319,7 +1319,7 @@
    "hotelNo": 185326,
    "name": "Ｒａｋｕｔｅｎ　ＳＴＡＹ　ＶＩＬＬＡ　那須",
    "kana": null,
-   "minCharge": 4800,
+   "minCharge": 4480,
    "reviewAverage": 4.37,
    "reviewCount": 568,
    "access": "JR「那須塩原駅」より車で約30分／東北自動車道「那須IC」より車で約15分",
@@ -1671,7 +1671,7 @@
    "hotelNo": 192958,
    "name": "フォレストグランピングリゾート稜「ＩＴＵ」",
    "kana": "フォレストグランピングリゾートイツ「イツ」",
-   "minCharge": 15012,
+   "minCharge": 15803,
    "reviewAverage": 4.22,
    "reviewCount": 13,
    "access": "那須塩原駅よりお車で約３０分。フォレストリゾート『ホテルグリーンパール那須』がすぐ近く！",
@@ -1685,6 +1685,31 @@
    "special": "総客室数５室のプライベート重視のグランピング施設！トイレや浴室も隣接ＢＢＱハウス兼水回り棟に常設！",
    "conditions": [
     "sauna"
+   ]
+  },
+  {
+   "hotelNo": 76430,
+   "name": "温泉露天貸切や豪華客室露天の宿　ストリーム",
+   "kana": "おんせんろてんかしきりやごうかきゃくしつろてんのやど　すとりーむ",
+   "minCharge": 4200,
+   "reviewAverage": 4.21,
+   "reviewCount": 136,
+   "access": "お車：東北道 那須ＩＣ－(那須街道 7km)－ファミリーマート左折400m右、バス：黒磯駅－守子坂－徒歩５分",
+   "address1": "栃木県",
+   "address2": "那須郡那須町湯本766",
+   "infoUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D76430",
+   "planUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FcHNRi%2F%3Ff_no%3D76430%26f_flg%3DPLAN",
+   "reviewUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FRmfmX%2F%3Ff_hotel_no%3D76430",
+   "thumbnail": "https://img.travel.rakuten.co.jp/HIMG/90/76430.jpg",
+   "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/76430/76430.jpg",
+   "special": "那須のド真ん中に位置し観光に便利な天然温泉宿。貸切り露天風呂人気。ファミマ徒歩５分。",
+   "conditions": [
+    "onsen",
+    "breakfast",
+    "dinner",
+    "rotenburo",
+    "kashikiri-buro",
+    "pet-ok"
    ]
   },
   {
@@ -1732,31 +1757,6 @@
     "breakfast",
     "dinner",
     "rotenburo"
-   ]
-  },
-  {
-   "hotelNo": 76430,
-   "name": "温泉露天貸切や豪華客室露天の宿　ストリーム",
-   "kana": "おんせんろてんかしきりやごうかきゃくしつろてんのやど　すとりーむ",
-   "minCharge": 8800,
-   "reviewAverage": 4.21,
-   "reviewCount": 136,
-   "access": "お車：東北道 那須ＩＣ－(那須街道 7km)－ファミリーマート左折400m右、バス：黒磯駅－守子坂－徒歩５分",
-   "address1": "栃木県",
-   "address2": "那須郡那須町湯本766",
-   "infoUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D76430",
-   "planUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FcHNRi%2F%3Ff_no%3D76430%26f_flg%3DPLAN",
-   "reviewUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FRmfmX%2F%3Ff_hotel_no%3D76430",
-   "thumbnail": "https://img.travel.rakuten.co.jp/HIMG/90/76430.jpg",
-   "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/76430/76430.jpg",
-   "special": "那須のド真ん中に位置し観光に便利な天然温泉宿。貸切り露天風呂人気。ファミマ徒歩５分。",
-   "conditions": [
-    "onsen",
-    "breakfast",
-    "dinner",
-    "rotenburo",
-    "kashikiri-buro",
-    "pet-ok"
    ]
   },
   {

@@ -9,7 +9,7 @@
   "label": "熱海",
   "officialName": "熱海"
  },
- "dataAsOf": "2026-11-30",
+ "dataAsOf": "2026-12-01",
  "detection": {
   "type": "facility"
  },
@@ -22,7 +22,7 @@
    "label": "当サイト掲載施設(人気上位)数"
   },
   "minPrice": 2700,
-  "medianPrice": 11000,
+  "medianPrice": 10950,
   "reviewAvgMean": 4.25,
   "pricedCount": 35
  },
@@ -31,7 +31,7 @@
    "hotelNo": 196361,
    "name": "ＮＩＰＰＯＮ　ＲＥＳＯＲＴ　無為自然－ＡＴＡＭＩ－",
    "kana": "にっぽん　りぞーと　むいしぜん　あたみ",
-   "minCharge": 93000,
+   "minCharge": 85000,
    "reviewAverage": 4.93,
    "reviewCount": 20,
    "access": "JR熱海駅経由　JR伊東線「網代」駅下車、タクシー約10分",
@@ -182,8 +182,8 @@
   },
   {
    "hotelNo": 179717,
-   "name": "ＩＳＨＩＮＯＹＡ熱海／石のや熱海（ＴＫＰ　Ｈｏｔｅｌｓ　＆　Ｒｅｓｏｒｔｓ）",
-   "kana": "いしのやあたみ（てぃーけーぴーほてるずあんどりぞーつ）",
+   "name": "ＩＳＨＩＮＯＹＡ熱海／石のや熱海｜ＪＡＰＡＮ　ＢＥＡＵＴＹ　ＲｅＦａ　ＲＯＯＭ",
+   "kana": "いしのやあたみ｜じゃぱんびゅーてぃーりふぁるーむ",
    "minCharge": 16830,
    "reviewAverage": 4.56,
    "reviewCount": 346,
@@ -269,7 +269,7 @@
    "hotelNo": 193293,
    "name": "ゆるり熱海ｗｉｔｈＤＯＧＳ",
    "kana": "ゆるりあたみうぃずどっぐず",
-   "minCharge": 8800,
+   "minCharge": 7700,
    "reviewAverage": 4.31,
    "reviewCount": 212,
    "access": "お車：熱海駅より約20分／公共：熱海駅より七尾原循環バスで約20分",
@@ -337,7 +337,7 @@
    "hotelNo": 182519,
    "name": "リブマックスリゾート熱海Ｏｃｅａｎ",
    "kana": "りぶまっくすりぞーとあたみおーしゃん",
-   "minCharge": 12650,
+   "minCharge": 10950,
    "reviewAverage": 4.21,
    "reviewCount": 1251,
    "access": "JR東海道本線/東海道新幹線「熱海」駅より車で約10分",

@@ -3,7 +3,7 @@
   "slug": "dinner",
   "label": "夕食付きプラン"
  },
- "dataAsOf": "2026-11-30",
+ "dataAsOf": "2026-12-01",
  "areas": [
   {
    "area": {
@@ -13,9 +13,9 @@
    },
    "slug": "dinner--hakone",
    "matchCount": 68,
-   "matchRate": 18.3,
+   "matchRate": 18.4,
    "minPrice": 4800,
-   "medianPrice": 12880,
+   "medianPrice": 12100,
    "reviewAvgMean": 4.37
   },
   {
@@ -41,7 +41,7 @@
    "matchCount": 66,
    "matchRate": 23.7,
    "minPrice": 2700,
-   "medianPrice": 11485,
+   "medianPrice": 10975,
    "reviewAvgMean": 4.27
   },
   {
@@ -79,7 +79,7 @@
    "slug": "dinner--kinosaki",
    "matchCount": 38,
    "matchRate": 23.9,
-   "minPrice": 3900,
+   "minPrice": 2900,
    "medianPrice": 9669,
    "reviewAvgMean": 4.36
   },
@@ -92,8 +92,8 @@
    "slug": "dinner--ikaho",
    "matchCount": 21,
    "matchRate": 29.2,
-   "minPrice": 4000,
-   "medianPrice": 8316,
+   "minPrice": 5000,
+   "medianPrice": 8800,
    "reviewAvgMean": 4.16
   },
   {
@@ -104,7 +104,7 @@
    },
    "slug": "dinner--nasu",
    "matchCount": 103,
-   "matchRate": 28.9,
+   "matchRate": 29.0,
    "minPrice": 2240,
    "medianPrice": 9675,
    "reviewAvgMean": 4.41
@@ -117,7 +117,7 @@
    },
    "slug": "dinner--karuizawa",
    "matchCount": 69,
-   "matchRate": 24.5,
+   "matchRate": 24.4,
    "minPrice": 2915,
    "medianPrice": 10200,
    "reviewAvgMean": 4.42

@@ -9,7 +9,7 @@
   "label": "別府",
   "officialName": "別府・日出"
  },
- "dataAsOf": "2026-11-30",
+ "dataAsOf": "2026-12-01",
  "detection": {
   "type": "facility"
  },
@@ -22,7 +22,7 @@
    "label": "当サイト掲載施設(人気上位)数"
   },
   "minPrice": 2800,
-  "medianPrice": 9350,
+  "medianPrice": 10900,
   "reviewAvgMean": 4.38,
   "pricedCount": 27
  },
@@ -218,7 +218,7 @@
    "hotelNo": 182800,
    "name": "アマネク別府ゆらり",
    "kana": "あまねくべっぷ　ゆらり",
-   "minCharge": 6754,
+   "minCharge": 7954,
    "reviewAverage": 4.41,
    "reviewCount": 496,
    "access": "JR線「別府駅」東口から徒歩3分",
@@ -320,7 +320,7 @@
    "hotelNo": 72895,
    "name": "別府鉄輪温泉　やすらぎの宿　由布",
    "kana": "べっぷかんなわおんせん　やすらぎのやど　ゆふ",
-   "minCharge": 9350,
+   "minCharge": 19250,
    "reviewAverage": 4.29,
    "reviewCount": 132,
    "access": "ＪＲ別府駅から車で１５分、別府ICから車で5分。",

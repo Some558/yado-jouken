@@ -3,7 +3,7 @@
   "slug": "daiyokujo",
   "label": "大浴場"
  },
- "dataAsOf": "2026-11-30",
+ "dataAsOf": "2026-12-01",
  "areas": [
   {
    "area": {
@@ -15,7 +15,7 @@
    "matchCount": 64,
    "matchRate": 17.3,
    "minPrice": 5500,
-   "medianPrice": 14000,
+   "medianPrice": 12880,
    "reviewAvgMean": 4.34
   },
   {
@@ -41,7 +41,7 @@
    "matchCount": 56,
    "matchRate": 20.1,
    "minPrice": 2700,
-   "medianPrice": 11000,
+   "medianPrice": 10950,
    "reviewAvgMean": 4.24
   },
   {
@@ -79,7 +79,7 @@
    "slug": "daiyokujo--kinosaki",
    "matchCount": 23,
    "matchRate": 14.5,
-   "minPrice": 3000,
+   "minPrice": 2900,
    "medianPrice": 8900,
    "reviewAvgMean": 4.19
   },
@@ -92,8 +92,8 @@
    "slug": "daiyokujo--ikaho",
    "matchCount": 20,
    "matchRate": 27.8,
-   "minPrice": 4000,
-   "medianPrice": 7975,
+   "minPrice": 4500,
+   "medianPrice": 8283,
    "reviewAvgMean": 4.13
   },
   {
@@ -117,7 +117,7 @@
    },
    "slug": "daiyokujo--karuizawa",
    "matchCount": 44,
-   "matchRate": 15.6,
+   "matchRate": 15.5,
    "minPrice": 4500,
    "medianPrice": 9790,
    "reviewAvgMean": 4.31
@@ -131,8 +131,8 @@
    "slug": "daiyokujo--dogo",
    "matchCount": 24,
    "matchRate": 13.2,
-   "minPrice": 3200,
-   "medianPrice": 6200,
+   "minPrice": 3400,
+   "medianPrice": 6025,
    "reviewAvgMean": 4.28
   }
  ]

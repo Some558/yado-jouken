@@ -9,7 +9,7 @@
   "label": "軽井沢",
   "officialName": "軽井沢・佐久・小諸"
  },
- "dataAsOf": "2026-11-30",
+ "dataAsOf": "2026-12-01",
  "detection": {
   "type": "vacant",
   "checkinDate": "2026-12-05",
@@ -17,10 +17,10 @@
  },
  "stats": {
   "matchCount": 99,
-  "matchRate": 35.1,
+  "matchRate": 35.0,
   "denominator": {
    "type": "area_total",
-   "value": 282,
+   "value": 283,
    "label": "軽井沢・佐久・小諸エリアの掲載施設数"
   },
   "minPrice": 2915,
@@ -169,7 +169,7 @@
    "hotelNo": 196141,
    "name": "グランディスタイル旧軽井沢ホテル＆リゾート",
    "kana": "ぐらんでぃすたいるきゅうかるいざわほてるあんどりぞーと",
-   "minCharge": 24255,
+   "minCharge": 23925,
    "reviewAverage": 4.71,
    "reviewCount": 237,
    "access": "軽井沢駅より車で約５分",
@@ -237,7 +237,7 @@
    "hotelNo": 183280,
    "name": "オーソルヴェール軽井沢倶楽部",
    "kana": "おーそるヴぇーるかるいざわくらぶ",
-   "minCharge": 9400,
+   "minCharge": 8666,
    "reviewAverage": 4.64,
    "reviewCount": 123,
    "access": "軽井沢駅から25分（軽井沢駅から無料送迎有・7日前まで要予約）。佐久平ICから20分。信濃追分駅から15分・駐車場無料",

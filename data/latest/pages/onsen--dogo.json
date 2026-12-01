@@ -9,7 +9,7 @@
   "label": "道後",
   "officialName": "松山・道後"
  },
- "dataAsOf": "2026-11-30",
+ "dataAsOf": "2026-12-01",
  "detection": {
   "type": "vacant",
   "checkinDate": "2026-12-05",
@@ -23,7 +23,7 @@
    "value": 182,
    "label": "松山・道後エリアの掲載施設数"
   },
-  "minPrice": 3200,
+  "minPrice": 3700,
   "medianPrice": 7982,
   "reviewAvgMean": 4.31,
   "pricedCount": 18
@@ -220,7 +220,7 @@
    "hotelNo": 19414,
    "name": "天然温泉　松山ニューグランドホテル",
    "kana": "てんねんおんせん　まつやま　にゅーぐらんどほてる",
-   "minCharge": 3200,
+   "minCharge": 3700,
    "reviewAverage": 4.22,
    "reviewCount": 6020,
    "access": "◆提携駐車場複数有！　◆松山ＩＣからお車で約２０分　◆松山空港からバスで約３０分　◆路面電車【大街道】下車⇒徒歩約４分",

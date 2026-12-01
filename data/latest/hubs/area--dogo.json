@@ -4,7 +4,7 @@
   "label": "道後",
   "officialName": "松山・道後"
  },
- "dataAsOf": "2026-11-30",
+ "dataAsOf": "2026-12-01",
  "recordCount": 182,
  "conditions": [
   {
@@ -433,7 +433,7 @@
    "hotelNo": 179083,
    "name": "道後ｈａｋｕｒｏ",
    "kana": "どうごはくろ",
-   "minCharge": 6850,
+   "minCharge": 7200,
    "reviewAverage": 4.54,
    "reviewCount": 1474,
    "access": "道後温泉駅より徒歩にて約5分 ／ 松山自動車道 松山ICより車で約30分 ／ 道後温泉本館まで徒歩約3分",
@@ -545,6 +545,30 @@
    ]
   },
   {
+   "hotelNo": 183045,
+   "name": "レフ松山市駅　ｂｙ　ベッセルホテルズ｜ＲＥＦ松山市駅｜サウナ付大浴場（松山市駅隣接）",
+   "kana": "れふまつやましえき　ばい　べっせるほてるず",
+   "minCharge": 5890,
+   "reviewAverage": 4.48,
+   "reviewCount": 1174,
+   "access": "伊予鉄「松山市駅」から徒歩1分■松山空港から約24分 ■松山自動車道松山ICから車で約15分■松山港から約26分",
+   "address1": "愛媛県",
+   "address2": "松山市湊町5-2-2",
+   "infoUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D183045",
+   "planUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FcHNRi%2F%3Ff_no%3D183045%26f_flg%3DPLAN",
+   "reviewUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FRmfmX%2F%3Ff_hotel_no%3D183045",
+   "thumbnail": "https://img.travel.rakuten.co.jp/HIMG/90/183045.jpg",
+   "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/183045/183045.jpg",
+   "special": "サウナ付大浴場有！伊予鉄「松山市駅」横。道後温泉へ約20分、松山市内の観光やビジネス利用に便利。",
+   "conditions": [
+    "daiyokujo",
+    "kinen",
+    "breakfast",
+    "sauna",
+    "kashikiri-buro"
+   ]
+  },
+  {
    "hotelNo": 20469,
    "name": "道後温泉　オールドイングランド　道後山の手ホテル",
    "kana": "どうごおんせん　おーるどいんぐらんど　どうご　やまのてほてる",
@@ -563,30 +587,6 @@
    "conditions": [
     "rotenburo",
     "sauna"
-   ]
-  },
-  {
-   "hotelNo": 183045,
-   "name": "レフ松山市駅　ｂｙ　ベッセルホテルズ｜ＲＥＦ松山市駅｜サウナ付大浴場（松山市駅隣接）",
-   "kana": "れふまつやましえき　ばい　べっせるほてるず",
-   "minCharge": 6200,
-   "reviewAverage": 4.48,
-   "reviewCount": 1174,
-   "access": "伊予鉄「松山市駅」から徒歩1分■松山空港から約24分 ■松山自動車道松山ICから車で約15分■松山港から約26分",
-   "address1": "愛媛県",
-   "address2": "松山市湊町5-2-2",
-   "infoUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D183045",
-   "planUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FcHNRi%2F%3Ff_no%3D183045%26f_flg%3DPLAN",
-   "reviewUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FRmfmX%2F%3Ff_hotel_no%3D183045",
-   "thumbnail": "https://img.travel.rakuten.co.jp/HIMG/90/183045.jpg",
-   "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/183045/183045.jpg",
-   "special": "サウナ付大浴場有！伊予鉄「松山市駅」横。道後温泉へ約20分、松山市内の観光やビジネス利用に便利。",
-   "conditions": [
-    "daiyokujo",
-    "kinen",
-    "breakfast",
-    "sauna",
-    "kashikiri-buro"
    ]
   },
   {
@@ -1028,7 +1028,7 @@
    "hotelNo": 19414,
    "name": "天然温泉　松山ニューグランドホテル",
    "kana": "てんねんおんせん　まつやま　にゅーぐらんどほてる",
-   "minCharge": 3200,
+   "minCharge": 3700,
    "reviewAverage": 4.22,
    "reviewCount": 6020,
    "access": "◆提携駐車場複数有！　◆松山ＩＣからお車で約２０分　◆松山空港からバスで約３０分　◆路面電車【大街道】下車⇒徒歩約４分",
@@ -1114,7 +1114,7 @@
    "hotelNo": 192007,
    "name": "瀬戸内リゾートホテル",
    "kana": "せとうちりぞーとほてる",
-   "minCharge": 6400,
+   "minCharge": 7800,
    "reviewAverage": 4.21,
    "reviewCount": 51,
    "access": "光洋台駅より徒歩約５分、松山ＩＣよりお車で約３０分、松山空港よりお車で約２５分",
@@ -1394,7 +1394,7 @@
    "hotelNo": 20374,
    "name": "アビスイン道後・松山",
    "kana": "あびすいん　どうご・まつやま",
-   "minCharge": 3635,
+   "minCharge": 3770,
    "reviewAverage": 4.11,
    "reviewCount": 3196,
    "access": "ＪＲ松山駅より車約１０分・路面電車約１５分／松山ＩＣより車約１５分／松山空港より車約２５分／松山観光港より車約２５分",
@@ -1497,7 +1497,7 @@
    "hotelNo": 20377,
    "name": "ターミナルホテル松山",
    "kana": "たーみなるほてる　まつやま",
-   "minCharge": 3400,
+   "minCharge": 3250,
    "reviewAverage": 4.01,
    "reviewCount": 2564,
    "access": "JR松山駅より徒歩約2分／松山空港より15分／松山観光港より35分／三津浜港より20分",
@@ -1815,7 +1815,7 @@
    "hotelNo": 56687,
    "name": "ホテル松山ヒルズ　ＪＲ松山駅前（ＢＢＨホテルグループ）",
    "kana": "ほてるまつやまひるず　じぇいあーるまつやまえきまえ",
-   "minCharge": 4100,
+   "minCharge": 4300,
    "reviewAverage": 3.84,
    "reviewCount": 2505,
    "access": "予讃線『JR松山駅』より徒歩3分　伊予鉄道『大手町駅』より徒歩3分",
