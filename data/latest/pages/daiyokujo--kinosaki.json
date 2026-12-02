@@ -9,7 +9,7 @@
   "label": "城崎",
   "officialName": "城崎温泉・豊岡・出石・神鍋"
  },
- "dataAsOf": "2026-12-01",
+ "dataAsOf": "2026-12-03",
  "detection": {
   "type": "vacant",
   "checkinDate": "2026-12-05",
@@ -24,7 +24,7 @@
    "label": "城崎温泉・豊岡・出石・神鍋エリアの掲載施設数"
   },
   "minPrice": 2900,
-  "medianPrice": 8900,
+  "medianPrice": 8800,
   "reviewAvgMean": 4.19,
   "pricedCount": 15
  },
@@ -101,7 +101,7 @@
    "hotelNo": 165044,
    "name": "城崎温泉　花小路　彩月",
    "kana": "きのさきおんせん　はなこうじ　さいげつ",
-   "minCharge": 18700,
+   "minCharge": 16500,
    "reviewAverage": 4.62,
    "reviewCount": 240,
    "access": "ＪＲ　城崎温泉駅より徒歩にて約３分",
@@ -271,7 +271,7 @@
    "hotelNo": 188143,
    "name": "城崎温泉　晴嵐亭",
    "kana": "きのさきおんせん　せいらんてい",
-   "minCharge": 9900,
+   "minCharge": 8800,
    "reviewAverage": null,
    "reviewCount": null,
    "access": "城崎温泉駅から送迎バスで約8分（徒歩約22分）",

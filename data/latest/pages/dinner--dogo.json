@@ -9,7 +9,7 @@
   "label": "道後",
   "officialName": "松山・道後"
  },
- "dataAsOf": "2026-12-01",
+ "dataAsOf": "2026-12-03",
  "detection": {
   "type": "vacant",
   "checkinDate": "2026-12-05",
@@ -50,7 +50,7 @@
    "hotelNo": 145017,
    "name": "道後温泉　旅亭　うめ乃や",
    "kana": "どうごおんせん　りょてい　うめのや",
-   "minCharge": 25000,
+   "minCharge": 23750,
    "reviewAverage": 4.59,
    "reviewCount": 139,
    "access": "伊予鉄松山市駅・JR松山駅から伊予鉄で道後温泉駅へ。道後温泉駅・道後温泉本館から徒歩5分。",
@@ -169,7 +169,7 @@
    "hotelNo": 158312,
    "name": "リブマックスリゾート奥道後",
    "kana": "りぶまっくすりぞーとおくどうご",
-   "minCharge": 8265,
+   "minCharge": 6830,
    "reviewAverage": 3.92,
    "reviewCount": 611,
    "access": "松山駅からホテルまで車で25分　松山空港からホテルまで車で30分←飛行機のアクセスも便利です！！",

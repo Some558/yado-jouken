@@ -9,7 +9,7 @@
   "label": "由布院",
   "officialName": "湯布院・湯平"
  },
- "dataAsOf": "2026-12-01",
+ "dataAsOf": "2026-12-03",
  "detection": {
   "type": "facility"
  },
@@ -21,7 +21,7 @@
    "value": 90,
    "label": "当サイト掲載施設(人気上位)数"
   },
-  "minPrice": 9500,
+  "minPrice": 9000,
   "medianPrice": 13000,
   "reviewAvgMean": 4.44,
   "pricedCount": 9
@@ -48,7 +48,7 @@
    "hotelNo": 43826,
    "name": "由布院温泉　かほりの郷　はな村",
    "kana": "ゆふいんおんせん　かほりのさと　はなむら",
-   "minCharge": 22895,
+   "minCharge": 24000,
    "reviewAverage": 4.66,
    "reviewCount": 879,
    "access": "ＪＲ　由布院駅より徒歩１0分／湯布院ＩＣより車で１０分/由布院駅までの送迎ご希望の方は由布院駅よりお電話下さい。",
@@ -82,7 +82,7 @@
    "hotelNo": 195540,
    "name": "Ｒａｋｕｔｅｎ　ＳＴＡＹ　ＶＩＬＬＡ　由布院温泉",
    "kana": null,
-   "minCharge": 10944,
+   "minCharge": 11376,
    "reviewAverage": 4.53,
    "reviewCount": 230,
    "access": "大分自動車道 湯布院ICより車約３分／JR由布院駅より車約７分／大分空港より車約４５分",
@@ -150,7 +150,7 @@
    "hotelNo": 28141,
    "name": "由布院温泉　ゆふいんホテル秀峰館",
    "kana": "ゆふいんおんせん　ゆふいんほてる　しゅうほうかん",
-   "minCharge": 10900,
+   "minCharge": 10800,
    "reviewAverage": 4.24,
    "reviewCount": 332,
    "access": "■由布院駅～徒歩１２分■湯布院ＩＣより車で１０分",
@@ -167,7 +167,7 @@
    "hotelNo": 184560,
    "name": "由布院倶楽部",
    "kana": "ゆふいんくらぶ",
-   "minCharge": 9500,
+   "minCharge": 9000,
    "reviewAverage": 4.05,
    "reviewCount": 374,
    "access": "由布院駅より徒歩5分／湯布院ICより車で10分",

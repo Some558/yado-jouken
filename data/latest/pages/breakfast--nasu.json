@@ -9,7 +9,7 @@
   "label": "那須",
   "officialName": "那須・板室・黒磯"
  },
- "dataAsOf": "2026-12-01",
+ "dataAsOf": "2026-12-03",
  "detection": {
   "type": "vacant",
   "checkinDate": "2026-12-05",
@@ -23,7 +23,7 @@
    "value": 355,
    "label": "那須・板室・黒磯エリアの掲載施設数"
   },
-  "minPrice": 2240,
+  "minPrice": 2110,
   "medianPrice": 8800,
   "reviewAvgMean": 4.36,
   "pricedCount": 71
@@ -220,7 +220,7 @@
    "hotelNo": 56935,
    "name": "那須温泉山楽",
    "kana": "なすおんせん　さんらく",
-   "minCharge": 34800,
+   "minCharge": 31320,
    "reviewAverage": 4.63,
    "reviewCount": 398,
    "access": "那須塩原駅より車で約３５分／東北自動車道　那須ＩＣより約１５分/無料送迎バスあり。要事前予約",
@@ -237,7 +237,7 @@
    "hotelNo": 16139,
    "name": "カントリーハウス　パディントン＜栃木県＞",
    "kana": "かんとりーはうす　ぱでぃんとん＜とちぎけん＞",
-   "minCharge": 11800,
+   "minCharge": 11210,
    "reviewAverage": 4.61,
    "reviewCount": 1330,
    "access": "ＪＲ黒磯駅／東北自動車道・那須ＩＣより１０分　★那須塩原駅・黒磯駅から関東バス「友愛の森」下車・徒歩10分",
@@ -248,7 +248,7 @@
    "reviewUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FRmfmX%2F%3Ff_hotel_no%3D16139",
    "thumbnail": "https://img.travel.rakuten.co.jp/HIMG/90/16139.jpg",
    "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/16139/16139.jpg",
-   "special": "14・28土曜日空室有★秋は特典満載★サービス・料理高評価★和牛プラン人気"
+   "special": "5・12土曜日空室有★特典満載★サービス・料理高評価★和牛プラン人気"
   },
   {
    "hotelNo": 109123,

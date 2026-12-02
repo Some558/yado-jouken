@@ -9,7 +9,7 @@
   "label": "城崎",
   "officialName": "城崎温泉・豊岡・出石・神鍋"
  },
- "dataAsOf": "2026-12-01",
+ "dataAsOf": "2026-12-03",
  "detection": {
   "type": "facility"
  },
@@ -99,7 +99,7 @@
    "hotelNo": 176571,
    "name": "城崎温泉　きのさきの宿　緑風閣",
    "kana": "きのさきおんせん　きのさきのやど　りょくふうかく",
-   "minCharge": 39678,
+   "minCharge": 36618,
    "reviewAverage": 4.7,
    "reviewCount": 812,
    "access": "城崎温泉駅より徒歩にて約３分、専用駐車場は徒歩1分",
@@ -116,7 +116,7 @@
    "hotelNo": 199940,
    "name": "Ｒａｋｕｔｅｎ　ＳＴＡＹ　ＴＥＲＲＡＣＥ　城崎リバーサイド",
    "kana": null,
-   "minCharge": 6080,
+   "minCharge": 5440,
    "reviewAverage": 4.62,
    "reviewCount": 107,
    "access": "城崎温泉駅から車で7分／コウノトリ但馬空港から車で21分／鳥取コナン空港から車で1時間15分",
@@ -167,7 +167,7 @@
    "hotelNo": 7020,
    "name": "日和山温泉　ホテル金波楼",
    "kana": "きんぱろう",
-   "minCharge": 21600,
+   "minCharge": 20400,
    "reviewAverage": 4.5,
    "reviewCount": 605,
    "access": "城崎マリンワールド隣接（ホテル宿泊者は入場半額券付）城崎温泉駅車約10分（送迎予約制）（城崎温泉街散策バス運行）",

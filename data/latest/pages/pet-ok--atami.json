@@ -9,7 +9,7 @@
   "label": "熱海",
   "officialName": "熱海"
  },
- "dataAsOf": "2026-12-01",
+ "dataAsOf": "2026-12-03",
  "detection": {
   "type": "facility"
  },
@@ -21,8 +21,8 @@
    "value": 90,
    "label": "当サイト掲載施設(人気上位)数"
   },
-  "minPrice": 5760,
-  "medianPrice": 9675,
+  "minPrice": 4333,
+  "medianPrice": 9359,
   "reviewAvgMean": 4.36,
   "pricedCount": 10
  },
@@ -48,7 +48,7 @@
    "hotelNo": 198040,
    "name": "エンゼルフォレスト熱海",
    "kana": "えんぜるふぉれすとあたみ",
-   "minCharge": 7440,
+   "minCharge": 7068,
    "reviewAverage": 4.69,
    "reviewCount": 125,
    "access": "熱海駅よりお車で約20分",
@@ -99,7 +99,7 @@
    "hotelNo": 186096,
    "name": "Ｒａｋｕｔｅｎ　ＳＴＡＹ　熱海",
    "kana": null,
-   "minCharge": 5950,
+   "minCharge": 4333,
    "reviewAverage": 4.38,
    "reviewCount": 506,
    "access": "JR上野東京ライン 熱海駅から徒歩約20分、車約10分/路線バス「大野屋前」バス停下車徒歩1分。",
@@ -133,7 +133,7 @@
    "hotelNo": 193293,
    "name": "ゆるり熱海ｗｉｔｈＤＯＧＳ",
    "kana": "ゆるりあたみうぃずどっぐず",
-   "minCharge": 7700,
+   "minCharge": 5500,
    "reviewAverage": 4.31,
    "reviewCount": 212,
    "access": "お車：熱海駅より約20分／公共：熱海駅より七尾原循環バスで約20分",
@@ -150,7 +150,7 @@
    "hotelNo": 176941,
    "name": "エンゼルフォレスト熱海自然郷",
    "kana": "えんぜるふぉれすとあたみしぜんきょう",
-   "minCharge": 5760,
+   "minCharge": 5472,
    "reviewAverage": 4.17,
    "reviewCount": 291,
    "access": "ＪＲ　熱海駅よりお車にて約２５分",

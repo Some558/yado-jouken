@@ -9,7 +9,7 @@
   "label": "那須",
   "officialName": "那須・板室・黒磯"
  },
- "dataAsOf": "2026-12-01",
+ "dataAsOf": "2026-12-03",
  "detection": {
   "type": "facility"
  },
@@ -21,8 +21,8 @@
    "value": 90,
    "label": "当サイト掲載施設(人気上位)数"
   },
-  "minPrice": 3400,
-  "medianPrice": 9450,
+  "minPrice": 4000,
+  "medianPrice": 9405,
   "reviewAvgMean": 4.4,
   "pricedCount": 27
  },
@@ -201,7 +201,7 @@
    "hotelNo": 197628,
    "name": "リブマックスリゾート那須高原",
    "kana": "リブマックスリゾートナスコウゲン",
-   "minCharge": 3400,
+   "minCharge": 4250,
    "reviewAverage": 4.51,
    "reviewCount": 109,
    "access": "JR那須塩原駅から 車：約40分 東北自動車道那須 I.C.から 約15km 約30分",
@@ -235,7 +235,7 @@
    "hotelNo": 54303,
    "name": "ペンションアニマーレ　アネックス",
    "kana": "ぺんしょんあにまーれ　あねっくす",
-   "minCharge": 7700,
+   "minCharge": 7315,
    "reviewAverage": 4.46,
    "reviewCount": 357,
    "access": "黒磯駅より「那須湯本行」バスにて「一軒茶屋」下車（送迎有り・要予約）",
@@ -303,7 +303,7 @@
    "hotelNo": 185326,
    "name": "Ｒａｋｕｔｅｎ　ＳＴＡＹ　ＶＩＬＬＡ　那須",
    "kana": null,
-   "minCharge": 4480,
+   "minCharge": 4000,
    "reviewAverage": 4.37,
    "reviewCount": 568,
    "access": "JR「那須塩原駅」より車で約30分／東北自動車道「那須IC」より車で約15分",
@@ -320,7 +320,7 @@
    "hotelNo": 28693,
    "name": "ウェルネスの森　那須（共立リゾート）",
    "kana": "うぇるねすのもり　なす",
-   "minCharge": 8625,
+   "minCharge": 8250,
    "reviewAverage": 4.35,
    "reviewCount": 1955,
    "access": "【ＪＲ】那須塩原駅より無料送迎車有（要予約）【車】那須ICより約10分【高速バス】友愛の森下車、徒歩約10分",

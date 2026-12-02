@@ -9,7 +9,7 @@
   "label": "那須",
   "officialName": "那須・板室・黒磯"
  },
- "dataAsOf": "2026-12-01",
+ "dataAsOf": "2026-12-03",
  "detection": {
   "type": "vacant",
   "checkinDate": "2026-12-05",
@@ -23,7 +23,7 @@
    "value": 355,
    "label": "那須・板室・黒磯エリアの掲載施設数"
   },
-  "minPrice": 2240,
+  "minPrice": 2110,
   "medianPrice": 10500,
   "reviewAvgMean": 4.34,
   "pricedCount": 47
@@ -135,7 +135,7 @@
    "hotelNo": 56935,
    "name": "那須温泉山楽",
    "kana": "なすおんせん　さんらく",
-   "minCharge": 34800,
+   "minCharge": 31320,
    "reviewAverage": 4.63,
    "reviewCount": 398,
    "access": "那須塩原駅より車で約３５分／東北自動車道　那須ＩＣより約１５分/無料送迎バスあり。要事前予約",

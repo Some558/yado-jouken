@@ -9,7 +9,7 @@
   "label": "道後",
   "officialName": "松山・道後"
  },
- "dataAsOf": "2026-12-01",
+ "dataAsOf": "2026-12-03",
  "detection": {
   "type": "facility"
  },
@@ -22,7 +22,7 @@
    "label": "当サイト掲載施設(人気上位)数"
   },
   "minPrice": 3000,
-  "medianPrice": 8265,
+  "medianPrice": 7700,
   "reviewAvgMean": 4.35,
   "pricedCount": 35
  },
@@ -167,7 +167,7 @@
    "hotelNo": 145017,
    "name": "道後温泉　旅亭　うめ乃や",
    "kana": "どうごおんせん　りょてい　うめのや",
-   "minCharge": 25000,
+   "minCharge": 23750,
    "reviewAverage": 4.59,
    "reviewCount": 139,
    "access": "伊予鉄松山市駅・JR松山駅から伊予鉄で道後温泉駅へ。道後温泉駅・道後温泉本館から徒歩5分。",
@@ -354,7 +354,7 @@
    "hotelNo": 27716,
    "name": "奥道後　壱湯の守（いちゆのもり）",
    "kana": "おくどうご",
-   "minCharge": 11700,
+   "minCharge": 11115,
    "reviewAverage": 4.4,
    "reviewCount": 2774,
    "access": "ＪＲ松山駅よりお車もしくは伊予鉄バス(奥道後行)で３０分／松山ＩＣから国道３１７号線を通って今治方面に４０分",
