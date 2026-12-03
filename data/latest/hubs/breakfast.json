@@ -3,7 +3,7 @@
   "slug": "breakfast",
   "label": "朝食付きプラン"
  },
- "dataAsOf": "2026-12-03",
+ "dataAsOf": "2026-12-04",
  "areas": [
   {
    "area": {
@@ -15,7 +15,7 @@
    "matchCount": 74,
    "matchRate": 20.0,
    "minPrice": 4800,
-   "medianPrice": 11800,
+   "medianPrice": 11724,
    "reviewAvgMean": 4.37
   },
   {
@@ -40,7 +40,7 @@
    "slug": "breakfast--atami",
    "matchCount": 78,
    "matchRate": 28.0,
-   "minPrice": 2700,
+   "minPrice": 4000,
    "medianPrice": 11000,
    "reviewAvgMean": 4.27
   },
@@ -54,7 +54,7 @@
    "matchCount": 37,
    "matchRate": 14.0,
    "minPrice": 3060,
-   "medianPrice": 8050,
+   "medianPrice": 7850,
    "reviewAvgMean": 4.3
   },
   {
@@ -66,7 +66,7 @@
    "slug": "breakfast--yufuin",
    "matchCount": 29,
    "matchRate": 9.0,
-   "minPrice": 11376,
+   "minPrice": 11500,
    "medianPrice": 18900,
    "reviewAvgMean": 4.55
   },
@@ -79,7 +79,7 @@
    "slug": "breakfast--kinosaki",
    "matchCount": 41,
    "matchRate": 25.8,
-   "minPrice": 2900,
+   "minPrice": 3900,
    "medianPrice": 9169,
    "reviewAvgMean": 4.36
   },
@@ -105,7 +105,7 @@
    "slug": "breakfast--nasu",
    "matchCount": 111,
    "matchRate": 31.3,
-   "minPrice": 2110,
+   "minPrice": 1690,
    "medianPrice": 8800,
    "reviewAvgMean": 4.36
   },
@@ -132,7 +132,7 @@
    "matchCount": 46,
    "matchRate": 25.3,
    "minPrice": 1850,
-   "medianPrice": 5035,
+   "medianPrice": 4900,
    "reviewAvgMean": 4.19
   }
  ]

@@ -9,7 +9,7 @@
   "label": "城崎",
   "officialName": "城崎温泉・豊岡・出石・神鍋"
  },
- "dataAsOf": "2026-12-03",
+ "dataAsOf": "2026-12-04",
  "detection": {
   "type": "facility"
  },
@@ -24,7 +24,7 @@
   "minPrice": 6000,
   "medianPrice": 16500,
   "reviewAvgMean": 4.48,
-  "pricedCount": 45
+  "pricedCount": 44
  },
  "hotels": [
   {
@@ -235,7 +235,7 @@
    "hotelNo": 28142,
    "name": "城崎温泉　山本屋",
    "kana": "きのさきおんせん　やまもとや",
-   "minCharge": 23100,
+   "minCharge": null,
    "reviewAverage": 4.65,
    "reviewCount": 539,
    "access": "ＪＲ城崎駅～徒歩７分",

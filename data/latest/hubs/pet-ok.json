@@ -3,7 +3,7 @@
   "slug": "pet-ok",
   "label": "ペット同宿可"
  },
- "dataAsOf": "2026-12-03",
+ "dataAsOf": "2026-12-04",
  "areas": [
   {
    "area": {
@@ -15,7 +15,7 @@
    "matchCount": 17,
    "matchRate": 18.9,
    "minPrice": 4800,
-   "medianPrice": 8800,
+   "medianPrice": 8500,
    "reviewAvgMean": 4.27
   },
   {
@@ -27,8 +27,8 @@
    "slug": "pet-ok--kusatsu",
    "matchCount": 6,
    "matchRate": 6.7,
-   "minPrice": 3178,
-   "medianPrice": 7280,
+   "minPrice": 3375,
+   "medianPrice": 7275,
    "reviewAvgMean": 4.03
   },
   {
@@ -40,8 +40,8 @@
    "slug": "pet-ok--atami",
    "matchCount": 10,
    "matchRate": 11.1,
-   "minPrice": 4333,
-   "medianPrice": 9359,
+   "minPrice": 5472,
+   "medianPrice": 11100,
    "reviewAvgMean": 4.36
   },
   {
@@ -66,7 +66,7 @@
    "slug": "pet-ok--yufuin",
    "matchCount": 9,
    "matchRate": 10.0,
-   "minPrice": 11376,
+   "minPrice": 11450,
    "medianPrice": 21000,
    "reviewAvgMean": 4.49
   },
@@ -80,7 +80,7 @@
    "matchCount": 6,
    "matchRate": 6.7,
    "minPrice": 3500,
-   "medianPrice": 5720,
+   "medianPrice": 5880,
    "reviewAvgMean": 4.15
   },
   {
@@ -105,7 +105,7 @@
    "slug": "pet-ok--nasu",
    "matchCount": 27,
    "matchRate": 30.0,
-   "minPrice": 4000,
+   "minPrice": 1690,
    "medianPrice": 9405,
    "reviewAvgMean": 4.4
   },
@@ -131,7 +131,7 @@
    "slug": "pet-ok--dogo",
    "matchCount": 4,
    "matchRate": 4.4,
-   "minPrice": 6830,
+   "minPrice": 8492,
    "medianPrice": 12600,
    "reviewAvgMean": 4.39
   }

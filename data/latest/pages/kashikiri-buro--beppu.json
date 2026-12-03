@@ -9,7 +9,7 @@
   "label": "別府",
   "officialName": "別府・日出"
  },
- "dataAsOf": "2026-12-03",
+ "dataAsOf": "2026-12-04",
  "detection": {
   "type": "facility"
  },
@@ -21,7 +21,7 @@
    "value": 90,
    "label": "当サイト掲載施設(人気上位)数"
   },
-  "minPrice": 2800,
+  "minPrice": 2500,
   "medianPrice": 10950,
   "reviewAvgMean": 4.4,
   "pricedCount": 36
@@ -31,7 +31,7 @@
    "hotelNo": 202061,
    "name": "Ｂｌｉｓｓ９　東荘園",
    "kana": "ぶりすないん　ひがしそうえん",
-   "minCharge": 6250,
+   "minCharge": 6750,
    "reviewAverage": 5.0,
    "reviewCount": 9,
    "access": "別府ICより車で約１０分",
@@ -201,7 +201,7 @@
    "hotelNo": 136033,
    "name": "別府鉄輪温泉　割烹旅館　かんな和別邸",
    "kana": "べっぷかんなわおんせん　かっぽうりょかん　かんなわべってい",
-   "minCharge": 13335,
+   "minCharge": 15257,
    "reviewAverage": 4.55,
    "reviewCount": 220,
    "access": "ＪＲ　別府駅より亀の井バスにて海地獄で降りてかんなわ交番側にくだる　",
@@ -269,7 +269,7 @@
    "hotelNo": 72876,
    "name": "別府観海寺温泉　旅亭　松葉屋",
    "kana": "べっぷかんかいじおんせん　りょてい　まつばや",
-   "minCharge": 20740,
+   "minCharge": 22820,
    "reviewAverage": 4.47,
    "reviewCount": 399,
    "access": "別府駅よりお車にて７分",
@@ -303,7 +303,7 @@
    "hotelNo": 28628,
    "name": "別府温泉　天空湯房　清海荘",
    "kana": "べっぷおんせん　てんくうとうぼう　せいかいそう",
-   "minCharge": 6600,
+   "minCharge": 6050,
    "reviewAverage": 4.41,
    "reviewCount": 646,
    "access": "ＪＲ別府駅～徒歩１5分／別府ＩＣ～お車で１５分",

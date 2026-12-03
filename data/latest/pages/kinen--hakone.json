@@ -9,7 +9,7 @@
   "label": "箱根",
   "officialName": "箱根"
  },
- "dataAsOf": "2026-12-03",
+ "dataAsOf": "2026-12-04",
  "detection": {
   "type": "vacant",
   "checkinDate": "2026-12-05",
@@ -24,7 +24,7 @@
    "label": "箱根エリアの掲載施設数"
   },
   "minPrice": 4800,
-  "medianPrice": 13315,
+  "medianPrice": 14150,
   "reviewAvgMean": 4.39,
   "pricedCount": 44
  },
@@ -50,7 +50,7 @@
    "hotelNo": 172961,
    "name": "ｂａｒ　ｈｏｔｅｌ　箱根香山",
    "kana": "ばーほてる　はこねかざん",
-   "minCharge": 32850,
+   "minCharge": 28475,
    "reviewAverage": 4.89,
    "reviewCount": 67,
    "access": "箱根湯本駅から箱根登山バスまたは伊豆箱根バスで「蓬莱園」バス停まで約20分／蓬莱園バス停から徒歩で約5分",
@@ -271,7 +271,7 @@
    "hotelNo": 189383,
    "name": "Ｒａｋｕｔｅｎ　ＳＴＡＹ　ＦＵＪＩＭＩ　ＴＥＲＲＡＣＥ　箱根芦ノ湖",
    "kana": null,
-   "minCharge": 9350,
+   "minCharge": 8500,
    "reviewAverage": 4.42,
    "reviewCount": 179,
    "access": "箱根湯本駅から車で約１５分 ／ 箱根登山バス・東海バスにて元箱根港 下車 徒歩 ３分",
@@ -322,7 +322,7 @@
    "hotelNo": 195644,
    "name": "Ｒａｋｕｔｅｎ　ＳＴＡＹ　ＶＩＬＬＡ　箱根強羅",
    "kana": null,
-   "minCharge": 7680,
+   "minCharge": 8600,
    "reviewAverage": 4.41,
    "reviewCount": 153,
    "access": "箱根登山鉄道「強羅駅」より徒歩7分｜「箱根口IC」より車で約30分",

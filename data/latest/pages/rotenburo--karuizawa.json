@@ -9,7 +9,7 @@
   "label": "軽井沢",
   "officialName": "軽井沢・佐久・小諸"
  },
- "dataAsOf": "2026-12-03",
+ "dataAsOf": "2026-12-04",
  "detection": {
   "type": "facility"
  },
@@ -22,7 +22,7 @@
    "label": "当サイト掲載施設(人気上位)数"
   },
   "minPrice": 3700,
-  "medianPrice": 15700,
+  "medianPrice": 15390,
   "reviewAvgMean": 4.4,
   "pricedCount": 21
  },
@@ -167,7 +167,7 @@
    "hotelNo": 179282,
    "name": "高峰マウンテンホテル",
    "kana": "たかみねまうんてんほてる",
-   "minCharge": 16970,
+   "minCharge": 15390,
    "reviewAverage": 4.55,
    "reviewCount": 211,
    "access": "小諸駅よりお車にて約４５分／佐久平駅よりお車にて約６０分",
@@ -201,7 +201,7 @@
    "hotelNo": 183829,
    "name": "ホテルインディゴ軽井沢　ｂｙ　ＩＨＧ",
    "kana": "ほてるいんでぃごかるいざわ",
-   "minCharge": 17134,
+   "minCharge": 21000,
    "reviewAverage": 4.45,
    "reviewCount": 384,
    "access": "JR北陸新幹線・しなの鉄道線「軽井沢」駅下車。南口よりタクシーもしくはホテルシャトルバスで約5分",
@@ -269,7 +269,7 @@
    "hotelNo": 129421,
    "name": "布引温泉　こもろ",
    "kana": "ぬのびきおんせん　こもろ",
-   "minCharge": 10900,
+   "minCharge": 10500,
    "reviewAverage": 4.32,
    "reviewCount": 233,
    "access": "小諸駅よりお車で７分",

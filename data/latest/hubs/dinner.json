@@ -3,7 +3,7 @@
   "slug": "dinner",
   "label": "夕食付きプラン"
  },
- "dataAsOf": "2026-12-03",
+ "dataAsOf": "2026-12-04",
  "areas": [
   {
    "area": {
@@ -15,7 +15,7 @@
    "matchCount": 68,
    "matchRate": 18.4,
    "minPrice": 4800,
-   "medianPrice": 11800,
+   "medianPrice": 11724,
    "reviewAvgMean": 4.37
   },
   {
@@ -28,7 +28,7 @@
    "matchCount": 32,
    "matchRate": 20.4,
    "minPrice": 4000,
-   "medianPrice": 13217,
+   "medianPrice": 13528,
    "reviewAvgMean": 4.36
   },
   {
@@ -40,8 +40,8 @@
    "slug": "dinner--atami",
    "matchCount": 66,
    "matchRate": 23.7,
-   "minPrice": 2700,
-   "medianPrice": 11150,
+   "minPrice": 4000,
+   "medianPrice": 10900,
    "reviewAvgMean": 4.27
   },
   {
@@ -54,7 +54,7 @@
    "matchCount": 34,
    "matchRate": 12.9,
    "minPrice": 3060,
-   "medianPrice": 8000,
+   "medianPrice": 7700,
    "reviewAvgMean": 4.29
   },
   {
@@ -66,7 +66,7 @@
    "slug": "dinner--yufuin",
    "matchCount": 26,
    "matchRate": 8.0,
-   "minPrice": 11376,
+   "minPrice": 11500,
    "medianPrice": 18900,
    "reviewAvgMean": 4.52
   },
@@ -79,7 +79,7 @@
    "slug": "dinner--kinosaki",
    "matchCount": 38,
    "matchRate": 23.9,
-   "minPrice": 2900,
+   "minPrice": 3900,
    "medianPrice": 9169,
    "reviewAvgMean": 4.36
   },
@@ -93,7 +93,7 @@
    "matchCount": 21,
    "matchRate": 29.2,
    "minPrice": 5000,
-   "medianPrice": 8316,
+   "medianPrice": 8800,
    "reviewAvgMean": 4.16
   },
   {
@@ -105,7 +105,7 @@
    "slug": "dinner--nasu",
    "matchCount": 103,
    "matchRate": 29.0,
-   "minPrice": 2110,
+   "minPrice": 1690,
    "medianPrice": 9427,
    "reviewAvgMean": 4.41
   },

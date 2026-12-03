@@ -3,7 +3,7 @@
   "slug": "kashikiri-buro",
   "label": "貸切風呂・家族風呂"
  },
- "dataAsOf": "2026-12-03",
+ "dataAsOf": "2026-12-04",
  "areas": [
   {
    "area": {
@@ -15,7 +15,7 @@
    "matchCount": 24,
    "matchRate": 26.7,
    "minPrice": 4800,
-   "medianPrice": 18825,
+   "medianPrice": 19470,
    "reviewAvgMean": 4.42
   },
   {
@@ -28,7 +28,7 @@
    "matchCount": 38,
    "matchRate": 42.2,
    "minPrice": 4000,
-   "medianPrice": 11697,
+   "medianPrice": 12000,
    "reviewAvgMean": 4.41
   },
   {
@@ -41,7 +41,7 @@
    "matchCount": 29,
    "matchRate": 32.2,
    "minPrice": 4840,
-   "medianPrice": 10800,
+   "medianPrice": 10500,
    "reviewAvgMean": 4.31
   },
   {
@@ -53,7 +53,7 @@
    "slug": "kashikiri-buro--beppu",
    "matchCount": 36,
    "matchRate": 40.0,
-   "minPrice": 2800,
+   "minPrice": 2500,
    "medianPrice": 10950,
    "reviewAvgMean": 4.4
   },
@@ -67,7 +67,7 @@
    "matchCount": 36,
    "matchRate": 40.0,
    "minPrice": 4032,
-   "medianPrice": 17645,
+   "medianPrice": 18075,
    "reviewAvgMean": 4.43
   },
   {
@@ -93,7 +93,7 @@
    "matchCount": 20,
    "matchRate": 27.8,
    "minPrice": 5600,
-   "medianPrice": 9240,
+   "medianPrice": 10450,
    "reviewAvgMean": 4.33
   },
   {
@@ -105,7 +105,7 @@
    "slug": "kashikiri-buro--nasu",
    "matchCount": 29,
    "matchRate": 32.2,
-   "minPrice": 3800,
+   "minPrice": 1690,
    "medianPrice": 11000,
    "reviewAvgMean": 4.47
   },

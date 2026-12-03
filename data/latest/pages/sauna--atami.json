@@ -9,7 +9,7 @@
   "label": "熱海",
   "officialName": "熱海"
  },
- "dataAsOf": "2026-12-03",
+ "dataAsOf": "2026-12-04",
  "detection": {
   "type": "facility"
  },
@@ -21,7 +21,7 @@
    "value": 90,
    "label": "当サイト掲載施設(人気上位)数"
   },
-  "minPrice": 2700,
+  "minPrice": 4000,
   "medianPrice": 11000,
   "reviewAvgMean": 4.25,
   "pricedCount": 35
@@ -167,7 +167,7 @@
    "hotelNo": 7616,
    "name": "熱海温泉　味と湯の宿　ニューとみよし",
    "kana": "あたみおんせん　あじとゆのやど　にゅーとみよし",
-   "minCharge": 30800,
+   "minCharge": 27500,
    "reviewAverage": 4.58,
    "reviewCount": 2354,
    "access": "国道１３５号線を熱海より伊東方面へ７ｋｍ、長浜海岸前",
@@ -184,7 +184,7 @@
    "hotelNo": 179717,
    "name": "ＩＳＨＩＮＯＹＡ熱海／石のや熱海｜ＪＡＰＡＮ　ＢＥＡＵＴＹ　ＲｅＦａ　ＲＯＯＭ",
    "kana": "いしのやあたみ｜じゃぱんびゅーてぃーりふぁるーむ",
-   "minCharge": 16830,
+   "minCharge": 20790,
    "reviewAverage": 4.56,
    "reviewCount": 346,
    "access": "ＪＲ東海道線・熱海駅より車で約10分・熱海駅より無料送迎あり",
@@ -252,7 +252,7 @@
    "hotelNo": 859,
    "name": "熱海温泉　月の栖　熱海聚楽ホテル",
    "kana": "あたみおんせん　つきのす　あたみじゅらくほてる",
-   "minCharge": 18700,
+   "minCharge": 20570,
    "reviewAverage": 4.39,
    "reviewCount": 2667,
    "access": "ＪＲ東海道線「熱海駅」～仲見世通り商店街を抜けて徒歩３分。高台に建つ和風旅館。海と街の景色が人気。露天風呂付客室3室有り",
@@ -269,7 +269,7 @@
    "hotelNo": 193293,
    "name": "ゆるり熱海ｗｉｔｈＤＯＧＳ",
    "kana": "ゆるりあたみうぃずどっぐず",
-   "minCharge": 5500,
+   "minCharge": 7700,
    "reviewAverage": 4.31,
    "reviewCount": 212,
    "access": "お車：熱海駅より約20分／公共：熱海駅より七尾原循環バスで約20分",

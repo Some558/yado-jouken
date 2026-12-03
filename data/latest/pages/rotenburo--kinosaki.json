@@ -9,7 +9,7 @@
   "label": "城崎",
   "officialName": "城崎温泉・豊岡・出石・神鍋"
  },
- "dataAsOf": "2026-12-03",
+ "dataAsOf": "2026-12-04",
  "detection": {
   "type": "facility"
  },
@@ -22,9 +22,9 @@
    "label": "当サイト掲載施設(人気上位)数"
   },
   "minPrice": 4400,
-  "medianPrice": 16900,
+  "medianPrice": 16500,
   "reviewAvgMean": 4.37,
-  "pricedCount": 26
+  "pricedCount": 25
  },
  "hotels": [
   {
@@ -65,7 +65,7 @@
    "hotelNo": 176571,
    "name": "城崎温泉　きのさきの宿　緑風閣",
    "kana": "きのさきおんせん　きのさきのやど　りょくふうかく",
-   "minCharge": 36618,
+   "minCharge": 39678,
    "reviewAverage": 4.7,
    "reviewCount": 812,
    "access": "城崎温泉駅より徒歩にて約３分、専用駐車場は徒歩1分",
@@ -99,7 +99,7 @@
    "hotelNo": 70709,
    "name": "城崎　円山川温泉　銀花（共立リゾート）",
    "kana": "きのさき　まるやまがわおんせん　ぎんか",
-   "minCharge": 19800,
+   "minCharge": 23650,
    "reviewAverage": 4.68,
    "reviewCount": 468,
    "access": "JR城崎温泉駅より車10分（14：15～21：45まで送迎有。※予約制）。北近畿豊岡道【豊岡・出石IC】より約30分",
@@ -116,7 +116,7 @@
    "hotelNo": 28142,
    "name": "城崎温泉　山本屋",
    "kana": "きのさきおんせん　やまもとや",
-   "minCharge": 23100,
+   "minCharge": null,
    "reviewAverage": 4.65,
    "reviewCount": 539,
    "access": "ＪＲ城崎駅～徒歩７分",
@@ -354,7 +354,7 @@
    "hotelNo": 72798,
    "name": "城崎温泉　泉都",
    "kana": "きのさきおんせん　せんと",
-   "minCharge": 10450,
+   "minCharge": 11000,
    "reviewAverage": 4.14,
    "reviewCount": 652,
    "access": "ＪＲ　城崎温泉より徒歩１０分",

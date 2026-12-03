@@ -9,7 +9,7 @@
   "label": "道後",
   "officialName": "松山・道後"
  },
- "dataAsOf": "2026-12-03",
+ "dataAsOf": "2026-12-04",
  "detection": {
   "type": "facility"
  },
@@ -48,7 +48,7 @@
    "hotelNo": 11332,
    "name": "道後温泉　ふなや",
    "kana": "どうごおんせん　ふなや",
-   "minCharge": 19800,
+   "minCharge": 20790,
    "reviewAverage": 4.74,
    "reviewCount": 2093,
    "access": "道後温泉駅から徒歩3分 松山ＩＣより車で25分 ＪＲ松山駅前から市内電車で30分 空港からリムジンバスで35分",
@@ -164,23 +164,6 @@
    "special": "客室は全室サウナ付き。自分の別荘に来たかのような居心地の良さを感じさせるライフスタイルホテルです。"
   },
   {
-   "hotelNo": 183045,
-   "name": "レフ松山市駅　ｂｙ　ベッセルホテルズ｜ＲＥＦ松山市駅｜サウナ付大浴場（松山市駅隣接）",
-   "kana": "れふまつやましえき　ばい　べっせるほてるず",
-   "minCharge": 5890,
-   "reviewAverage": 4.48,
-   "reviewCount": 1174,
-   "access": "伊予鉄「松山市駅」から徒歩1分■松山空港から約24分 ■松山自動車道松山ICから車で約15分■松山港から約26分",
-   "address1": "愛媛県",
-   "address2": "松山市湊町5-2-2",
-   "infoUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D183045",
-   "planUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FcHNRi%2F%3Ff_no%3D183045%26f_flg%3DPLAN",
-   "reviewUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FRmfmX%2F%3Ff_hotel_no%3D183045",
-   "thumbnail": "https://img.travel.rakuten.co.jp/HIMG/90/183045.jpg",
-   "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/183045/183045.jpg",
-   "special": "サウナ付大浴場有！伊予鉄「松山市駅」横。道後温泉へ約20分、松山市内の観光やビジネス利用に便利。"
-  },
-  {
    "hotelNo": 20469,
    "name": "道後温泉　オールドイングランド　道後山の手ホテル",
    "kana": "どうごおんせん　おーるどいんぐらんど　どうご　やまのてほてる",
@@ -198,10 +181,27 @@
    "special": "2023年2月大浴場リニューアル！露天風呂・ロウリュサウナ・水風呂完成！"
   },
   {
+   "hotelNo": 183045,
+   "name": "レフ松山市駅　ｂｙ　ベッセルホテルズ｜ＲＥＦ松山市駅｜サウナ付大浴場（松山市駅隣接）",
+   "kana": "れふまつやましえき　ばい　べっせるほてるず",
+   "minCharge": 6032,
+   "reviewAverage": 4.48,
+   "reviewCount": 1174,
+   "access": "伊予鉄「松山市駅」から徒歩1分■松山空港から約24分 ■松山自動車道松山ICから車で約15分■松山港から約26分",
+   "address1": "愛媛県",
+   "address2": "松山市湊町5-2-2",
+   "infoUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D183045",
+   "planUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FcHNRi%2F%3Ff_no%3D183045%26f_flg%3DPLAN",
+   "reviewUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FRmfmX%2F%3Ff_hotel_no%3D183045",
+   "thumbnail": "https://img.travel.rakuten.co.jp/HIMG/90/183045.jpg",
+   "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/183045/183045.jpg",
+   "special": "サウナ付大浴場有！伊予鉄「松山市駅」横。道後温泉へ約20分、松山市内の観光やビジネス利用に便利。"
+  },
+  {
    "hotelNo": 140784,
    "name": "たかのこのホテル",
    "kana": "たかのこのほてる",
-   "minCharge": 4000,
+   "minCharge": 3500,
    "reviewAverage": 4.46,
    "reviewCount": 2325,
    "access": "伊予鉄道横河原線　久米より徒歩にて１０分",
@@ -303,7 +303,7 @@
    "hotelNo": 130460,
    "name": "湯宿　砥邸－ＴＯＴＥＩ－（旧：南道後温泉ホテルていれぎ館）",
    "kana": "ゆやど　とてい",
-   "minCharge": 5070,
+   "minCharge": 4380,
    "reviewAverage": 4.28,
    "reviewCount": 648,
    "access": "松山ＩＣより砥部方面へ１０分砥部町拾町交差点より１００m伊予市方面へ。バスはＪＲ四国で２０分 伊予鉄で３０分、高尾田下車",
@@ -337,7 +337,7 @@
    "hotelNo": 148952,
    "name": "ＣＡＮＤＥＯ　ＨＯＴＥＬＳ（カンデオホテルズ）松山大街道",
    "kana": "かんでおほてるずまつやまおおかいどう",
-   "minCharge": 5400,
+   "minCharge": 5800,
    "reviewAverage": 4.23,
    "reviewCount": 2509,
    "access": "松山空港よりリムジンバス乗車約25分、一番町下車徒歩約3分。松山市駅より伊予鉄道利用、大街道駅より徒歩1分。",
