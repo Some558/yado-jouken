@@ -3,7 +3,7 @@
   "slug": "sauna",
   "label": "サウナ"
  },
- "dataAsOf": "2026-12-04",
+ "dataAsOf": "2026-12-05",
  "areas": [
   {
    "area": {
@@ -40,7 +40,7 @@
    "slug": "sauna--atami",
    "matchCount": 35,
    "matchRate": 38.9,
-   "minPrice": 4000,
+   "minPrice": 3500,
    "medianPrice": 11000,
    "reviewAvgMean": 4.25
   },
@@ -67,7 +67,7 @@
    "matchCount": 9,
    "matchRate": 10.0,
    "minPrice": 9000,
-   "medianPrice": 13000,
+   "medianPrice": 12240,
    "reviewAvgMean": 4.44
   },
   {

@@ -9,7 +9,7 @@
   "label": "熱海",
   "officialName": "熱海"
  },
- "dataAsOf": "2026-12-04",
+ "dataAsOf": "2026-12-05",
  "detection": {
   "type": "vacant",
   "checkinDate": "2026-12-05",
@@ -23,7 +23,7 @@
    "value": 279,
    "label": "熱海エリアの掲載施設数"
   },
-  "minPrice": 4000,
+  "minPrice": 3500,
   "medianPrice": 11000,
   "reviewAvgMean": 4.27,
   "pricedCount": 59

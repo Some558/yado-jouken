@@ -4,7 +4,7 @@
   "label": "那須",
   "officialName": "那須・板室・黒磯"
  },
- "dataAsOf": "2026-12-04",
+ "dataAsOf": "2026-12-05",
  "recordCount": 355,
  "conditions": [
   {
@@ -124,7 +124,7 @@
    "hotelNo": 148982,
    "name": "那須グランピング",
    "kana": "なすぐらんぴんぐ",
-   "minCharge": 25870,
+   "minCharge": null,
    "reviewAverage": 4.81,
    "reviewCount": 104,
    "access": "那須ICより車で約8分",
@@ -826,7 +826,7 @@
    "hotelNo": 25121,
    "name": "モンゴリアビレッジ　テンゲル",
    "kana": "もんごりあびれっじ　てんげる",
-   "minCharge": 6490,
+   "minCharge": 5390,
    "reviewAverage": 4.5,
    "reviewCount": 1219,
    "access": "【電車】那須塩原もしくは黒磯駅より那須湯本方面のバスに乗車し、友愛の森で下車　その後、観光周遊バス利用(テンゲル前下車)",
@@ -1688,31 +1688,6 @@
    ]
   },
   {
-   "hotelNo": 76430,
-   "name": "温泉露天貸切や豪華客室露天の宿　ストリーム",
-   "kana": "おんせんろてんかしきりやごうかきゃくしつろてんのやど　すとりーむ",
-   "minCharge": 4200,
-   "reviewAverage": 4.21,
-   "reviewCount": 136,
-   "access": "お車：東北道 那須ＩＣ－(那須街道 7km)－ファミリーマート左折400m右、バス：黒磯駅－守子坂－徒歩５分",
-   "address1": "栃木県",
-   "address2": "那須郡那須町湯本766",
-   "infoUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D76430",
-   "planUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FcHNRi%2F%3Ff_no%3D76430%26f_flg%3DPLAN",
-   "reviewUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FRmfmX%2F%3Ff_hotel_no%3D76430",
-   "thumbnail": "https://img.travel.rakuten.co.jp/HIMG/90/76430.jpg",
-   "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/76430/76430.jpg",
-   "special": "那須のド真ん中に位置し観光に便利な天然温泉宿。貸切り露天風呂人気。ファミマ徒歩５分。",
-   "conditions": [
-    "onsen",
-    "breakfast",
-    "dinner",
-    "rotenburo",
-    "kashikiri-buro",
-    "pet-ok"
-   ]
-  },
-  {
    "hotelNo": 78180,
    "name": "那須ミッドシティホテル",
    "kana": "なすみっどしてぃほてる",
@@ -1757,6 +1732,31 @@
     "breakfast",
     "dinner",
     "rotenburo"
+   ]
+  },
+  {
+   "hotelNo": 76430,
+   "name": "温泉露天貸切や豪華客室露天の宿　ストリーム",
+   "kana": "おんせんろてんかしきりやごうかきゃくしつろてんのやど　すとりーむ",
+   "minCharge": 8800,
+   "reviewAverage": 4.21,
+   "reviewCount": 136,
+   "access": "お車：東北道 那須ＩＣ－(那須街道 7km)－ファミリーマート左折400m右、バス：黒磯駅－守子坂－徒歩５分",
+   "address1": "栃木県",
+   "address2": "那須郡那須町湯本766",
+   "infoUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D76430",
+   "planUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FcHNRi%2F%3Ff_no%3D76430%26f_flg%3DPLAN",
+   "reviewUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FRmfmX%2F%3Ff_hotel_no%3D76430",
+   "thumbnail": "https://img.travel.rakuten.co.jp/HIMG/90/76430.jpg",
+   "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/76430/76430.jpg",
+   "special": "那須のド真ん中に位置し観光に便利な天然温泉宿。貸切り露天風呂人気。ファミマ徒歩５分。",
+   "conditions": [
+    "onsen",
+    "breakfast",
+    "dinner",
+    "rotenburo",
+    "kashikiri-buro",
+    "pet-ok"
    ]
   },
   {
@@ -1886,7 +1886,7 @@
    "hotelNo": 184489,
    "name": "那須温泉グランピング　Ｎｅｎｎ（ネン）",
    "kana": "なすおんせんぐらんぴんぐ　ねん",
-   "minCharge": 12740,
+   "minCharge": 11700,
    "reviewAverage": 4.15,
    "reviewCount": 247,
    "access": "JR那須塩原駅より車で30分",

@@ -9,7 +9,7 @@
   "label": "軽井沢",
   "officialName": "軽井沢・佐久・小諸"
  },
- "dataAsOf": "2026-12-04",
+ "dataAsOf": "2026-12-05",
  "detection": {
   "type": "vacant",
   "checkinDate": "2026-12-05",
@@ -17,10 +17,10 @@
  },
  "stats": {
   "matchCount": 99,
-  "matchRate": 35.0,
+  "matchRate": 34.9,
   "denominator": {
    "type": "area_total",
-   "value": 283,
+   "value": 284,
    "label": "軽井沢・佐久・小諸エリアの掲載施設数"
   },
   "minPrice": 2915,
@@ -44,7 +44,7 @@
    "reviewUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FRmfmX%2F%3Ff_hotel_no%3D187920",
    "thumbnail": "https://img.travel.rakuten.co.jp/HIMG/90/187920.jpg",
    "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/187920/187920.jpg",
-   "special": "陽光のあかり 自然の呼吸 心身が満たされるナチュラルリゾート"
+   "special": "陽光と緑に包まれるナチュラルリゾート。全室スイートに蓼科温泉と岩盤浴。薪火香る軽井沢料理を愉しむ。"
   },
   {
    "hotelNo": 44294,

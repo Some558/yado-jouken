@@ -9,7 +9,7 @@
   "label": "城崎",
   "officialName": "城崎温泉・豊岡・出石・神鍋"
  },
- "dataAsOf": "2026-12-04",
+ "dataAsOf": "2026-12-05",
  "detection": {
   "type": "vacant",
   "checkinDate": "2026-12-05",
@@ -17,14 +17,14 @@
  },
  "stats": {
   "matchCount": 23,
-  "matchRate": 14.5,
+  "matchRate": 14.4,
   "denominator": {
    "type": "area_total",
-   "value": 159,
+   "value": 160,
    "label": "城崎温泉・豊岡・出石・神鍋エリアの掲載施設数"
   },
   "minPrice": 3000,
-  "medianPrice": 8800,
+  "medianPrice": 8900,
   "reviewAvgMean": 4.19,
   "pricedCount": 15
  },
@@ -84,7 +84,7 @@
    "hotelNo": 7739,
    "name": "城崎温泉　喜楽",
    "kana": "きのさきおんせん　きらく",
-   "minCharge": 8250,
+   "minCharge": 9900,
    "reviewAverage": 4.66,
    "reviewCount": 1941,
    "access": "城崎温泉駅から徒歩10分（旅館組合無料バスあり）北近畿豊岡道・豊岡出石ICから約30分。御所の湯付近★",

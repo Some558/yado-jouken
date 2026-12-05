@@ -9,7 +9,7 @@
   "label": "由布院",
   "officialName": "湯布院・湯平"
  },
- "dataAsOf": "2026-12-04",
+ "dataAsOf": "2026-12-05",
  "detection": {
   "type": "facility"
  },
@@ -21,8 +21,8 @@
    "value": 90,
    "label": "当サイト掲載施設(人気上位)数"
   },
-  "minPrice": 7600,
-  "medianPrice": 18900,
+  "minPrice": 6400,
+  "medianPrice": 18700,
   "reviewAvgMean": 4.48,
   "pricedCount": 79
  },
@@ -48,7 +48,7 @@
    "hotelNo": 109136,
    "name": "由布院温泉　御宿　たまゆら",
    "kana": "ゆふいんおんせん　おんやど　たまゆら",
-   "minCharge": 19400,
+   "minCharge": 17900,
    "reviewAverage": 4.91,
    "reviewCount": 77,
    "access": "ＪＲ由布院駅よりお車で５、６分。徒歩では約３５分程です。",

@@ -9,7 +9,7 @@
   "label": "熱海",
   "officialName": "熱海"
  },
- "dataAsOf": "2026-12-04",
+ "dataAsOf": "2026-12-05",
  "detection": {
   "type": "facility"
  },
@@ -21,7 +21,7 @@
    "value": 90,
    "label": "当サイト掲載施設(人気上位)数"
   },
-  "minPrice": 4000,
+  "minPrice": 3500,
   "medianPrice": 11000,
   "reviewAvgMean": 4.25,
   "pricedCount": 35
@@ -269,7 +269,7 @@
    "hotelNo": 193293,
    "name": "ゆるり熱海ｗｉｔｈＤＯＧＳ",
    "kana": "ゆるりあたみうぃずどっぐず",
-   "minCharge": 7700,
+   "minCharge": 5500,
    "reviewAverage": 4.31,
    "reviewCount": 212,
    "access": "お車：熱海駅より約20分／公共：熱海駅より七尾原循環バスで約20分",

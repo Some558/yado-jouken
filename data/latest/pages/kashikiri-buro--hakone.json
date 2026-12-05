@@ -9,7 +9,7 @@
   "label": "箱根",
   "officialName": "箱根"
  },
- "dataAsOf": "2026-12-04",
+ "dataAsOf": "2026-12-05",
  "detection": {
   "type": "facility"
  },
@@ -99,7 +99,7 @@
    "hotelNo": 180299,
    "name": "源泉かけ流しの宿　櫻休庵　別亭　凛",
    "kana": "げんせんかけながしのやど　おうきゅうあん　べってい　りん",
-   "minCharge": 22800,
+   "minCharge": 20400,
    "reviewAverage": 4.63,
    "reviewCount": 73,
    "access": "強羅駅よりお車にて約7分　宮城野バス停から徒歩7分",
@@ -150,7 +150,7 @@
    "hotelNo": 137410,
    "name": "仙石原温泉　きたの風茶寮",
    "kana": "せんごくばらおんせん　きたのかぜさりょう",
-   "minCharge": 50150,
+   "minCharge": 52700,
    "reviewAverage": 4.46,
    "reviewCount": 107,
    "access": "箱根湯本駅より箱根登山バスで約40分、新宿駅より高速バスで約2時間、「仙郷楼前」徒歩1分。駐車場13台無料",
@@ -286,7 +286,7 @@
    "hotelNo": 13791,
    "name": "箱根湯本温泉　あうら橘",
    "kana": "はこねゆもとおんせん　あうらたちばな",
-   "minCharge": 31400,
+   "minCharge": 26910,
    "reviewAverage": 4.34,
    "reviewCount": 1836,
    "access": "小田急線「箱根湯本駅」より徒歩１５分 / 小田原厚木道路 箱根ICより国道1号線→県道732号線経由",

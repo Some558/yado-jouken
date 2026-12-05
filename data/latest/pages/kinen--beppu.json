@@ -9,7 +9,7 @@
   "label": "別府",
   "officialName": "別府・日出"
  },
- "dataAsOf": "2026-12-04",
+ "dataAsOf": "2026-12-05",
  "detection": {
   "type": "vacant",
   "checkinDate": "2026-12-05",
@@ -17,13 +17,13 @@
  },
  "stats": {
   "matchCount": 65,
-  "matchRate": 24.6,
+  "matchRate": 24.4,
   "denominator": {
    "type": "area_total",
-   "value": 264,
+   "value": 266,
    "label": "別府・日出エリアの掲載施設数"
   },
-  "minPrice": 3060,
+  "minPrice": 2300,
   "medianPrice": 7700,
   "reviewAvgMean": 4.33,
   "pricedCount": 33

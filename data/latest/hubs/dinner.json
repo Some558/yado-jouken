@@ -3,7 +3,7 @@
   "slug": "dinner",
   "label": "夕食付きプラン"
  },
- "dataAsOf": "2026-12-04",
+ "dataAsOf": "2026-12-05",
  "areas": [
   {
    "area": {
@@ -15,7 +15,7 @@
    "matchCount": 68,
    "matchRate": 18.4,
    "minPrice": 4800,
-   "medianPrice": 11724,
+   "medianPrice": 11800,
    "reviewAvgMean": 4.37
   },
   {
@@ -40,7 +40,7 @@
    "slug": "dinner--atami",
    "matchCount": 66,
    "matchRate": 23.7,
-   "minPrice": 4000,
+   "minPrice": 3500,
    "medianPrice": 10900,
    "reviewAvgMean": 4.27
   },
@@ -52,7 +52,7 @@
    },
    "slug": "dinner--beppu",
    "matchCount": 34,
-   "matchRate": 12.9,
+   "matchRate": 12.8,
    "minPrice": 3060,
    "medianPrice": 7700,
    "reviewAvgMean": 4.29
@@ -78,9 +78,9 @@
    },
    "slug": "dinner--kinosaki",
    "matchCount": 38,
-   "matchRate": 23.9,
+   "matchRate": 23.8,
    "minPrice": 3900,
-   "medianPrice": 9169,
+   "medianPrice": 9669,
    "reviewAvgMean": 4.36
   },
   {
@@ -117,7 +117,7 @@
    },
    "slug": "dinner--karuizawa",
    "matchCount": 69,
-   "matchRate": 24.4,
+   "matchRate": 24.3,
    "minPrice": 2915,
    "medianPrice": 10200,
    "reviewAvgMean": 4.42
