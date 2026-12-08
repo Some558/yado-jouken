@@ -3,7 +3,7 @@
   "slug": "onsen",
   "label": "温泉"
  },
- "dataAsOf": "2026-12-05",
+ "dataAsOf": "2026-12-08",
  "areas": [
   {
    "area": {
@@ -14,9 +14,9 @@
    "slug": "onsen--hakone",
    "matchCount": 79,
    "matchRate": 21.4,
-   "minPrice": 4800,
-   "medianPrice": 13275,
-   "reviewAvgMean": 4.37
+   "minPrice": 5500,
+   "medianPrice": 11600,
+   "reviewAvgMean": 4.36
   },
   {
    "area": {
@@ -28,8 +28,8 @@
    "matchCount": 52,
    "matchRate": 33.1,
    "minPrice": 3375,
-   "medianPrice": 10225,
-   "reviewAvgMean": 4.31
+   "medianPrice": 10725,
+   "reviewAvgMean": 4.34
   },
   {
    "area": {
@@ -40,9 +40,9 @@
    "slug": "onsen--atami",
    "matchCount": 73,
    "matchRate": 26.2,
-   "minPrice": 3500,
-   "medianPrice": 10900,
-   "reviewAvgMean": 4.25
+   "minPrice": 2500,
+   "medianPrice": 11000,
+   "reviewAvgMean": 4.26
   },
   {
    "area": {
@@ -54,8 +54,8 @@
    "matchCount": 43,
    "matchRate": 16.2,
    "minPrice": 2300,
-   "medianPrice": 8000,
-   "reviewAvgMean": 4.3
+   "medianPrice": 7930,
+   "reviewAvgMean": 4.32
   },
   {
    "area": {
@@ -66,9 +66,9 @@
    "slug": "onsen--yufuin",
    "matchCount": 32,
    "matchRate": 9.9,
-   "minPrice": 4032,
-   "medianPrice": 17600,
-   "reviewAvgMean": 4.54
+   "minPrice": 4896,
+   "medianPrice": 15950,
+   "reviewAvgMean": 4.55
   },
   {
    "area": {
@@ -94,7 +94,7 @@
    "matchRate": 26.4,
    "minPrice": 5000,
    "medianPrice": 8250,
-   "reviewAvgMean": 4.18
+   "reviewAvgMean": 4.17
   },
   {
    "area": {
@@ -106,8 +106,8 @@
    "matchCount": 59,
    "matchRate": 16.6,
    "minPrice": 2110,
-   "medianPrice": 10500,
-   "reviewAvgMean": 4.34
+   "medianPrice": 10695,
+   "reviewAvgMean": 4.38
   },
   {
    "area": {
@@ -120,7 +120,7 @@
    "matchRate": 10.6,
    "minPrice": 4598,
    "medianPrice": 13090,
-   "reviewAvgMean": 4.4
+   "reviewAvgMean": 4.44
   },
   {
    "area": {
@@ -132,8 +132,8 @@
    "matchCount": 21,
    "matchRate": 11.5,
    "minPrice": 3200,
-   "medianPrice": 7675,
-   "reviewAvgMean": 4.31
+   "medianPrice": 7700,
+   "reviewAvgMean": 4.3
   }
  ]
 }

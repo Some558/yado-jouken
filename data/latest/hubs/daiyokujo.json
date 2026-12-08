@@ -3,7 +3,7 @@
   "slug": "daiyokujo",
   "label": "大浴場"
  },
- "dataAsOf": "2026-12-05",
+ "dataAsOf": "2026-12-08",
  "areas": [
   {
    "area": {
@@ -15,8 +15,8 @@
    "matchCount": 64,
    "matchRate": 17.3,
    "minPrice": 5500,
-   "medianPrice": 14750,
-   "reviewAvgMean": 4.34
+   "medianPrice": 11850,
+   "reviewAvgMean": 4.33
   },
   {
    "area": {
@@ -28,7 +28,7 @@
    "matchCount": 29,
    "matchRate": 18.5,
    "minPrice": 3375,
-   "medianPrice": 12700,
+   "medianPrice": 12499,
    "reviewAvgMean": 4.32
   },
   {
@@ -40,9 +40,9 @@
    "slug": "daiyokujo--atami",
    "matchCount": 56,
    "matchRate": 20.1,
-   "minPrice": 3500,
+   "minPrice": 2500,
    "medianPrice": 11000,
-   "reviewAvgMean": 4.24
+   "reviewAvgMean": 4.25
   },
   {
    "area": {
@@ -54,8 +54,8 @@
    "matchCount": 33,
    "matchRate": 12.4,
    "minPrice": 2300,
-   "medianPrice": 8080,
-   "reviewAvgMean": 4.27
+   "medianPrice": 7700,
+   "reviewAvgMean": 4.23
   },
   {
    "area": {
@@ -66,9 +66,9 @@
    "slug": "daiyokujo--yufuin",
    "matchCount": 13,
    "matchRate": 4.0,
-   "minPrice": 12900,
-   "medianPrice": 29500,
-   "reviewAvgMean": 4.48
+   "minPrice": 6930,
+   "medianPrice": 27100,
+   "reviewAvgMean": 4.5
   },
   {
    "area": {
@@ -81,7 +81,7 @@
    "matchRate": 14.4,
    "minPrice": 3000,
    "medianPrice": 8900,
-   "reviewAvgMean": 4.19
+   "reviewAvgMean": 4.25
   },
   {
    "area": {
@@ -106,8 +106,8 @@
    "matchCount": 37,
    "matchRate": 10.4,
    "minPrice": 2110,
-   "medianPrice": 9102,
-   "reviewAvgMean": 4.34
+   "medianPrice": 9377,
+   "reviewAvgMean": 4.32
   },
   {
    "area": {
@@ -119,8 +119,8 @@
    "matchCount": 44,
    "matchRate": 15.5,
    "minPrice": 4500,
-   "medianPrice": 9790,
-   "reviewAvgMean": 4.31
+   "medianPrice": 10200,
+   "reviewAvgMean": 4.32
   },
   {
    "area": {
@@ -132,8 +132,8 @@
    "matchCount": 24,
    "matchRate": 13.2,
    "minPrice": 3200,
-   "medianPrice": 6030,
-   "reviewAvgMean": 4.28
+   "medianPrice": 7187,
+   "reviewAvgMean": 4.26
   }
  ]
 }

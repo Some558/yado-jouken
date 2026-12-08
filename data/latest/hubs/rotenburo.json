@@ -3,7 +3,7 @@
   "slug": "rotenburo",
   "label": "露天風呂"
  },
- "dataAsOf": "2026-12-05",
+ "dataAsOf": "2026-12-08",
  "areas": [
   {
    "area": {
@@ -12,11 +12,11 @@
     "officialName": "箱根"
    },
    "slug": "rotenburo--hakone",
-   "matchCount": 68,
-   "matchRate": 75.6,
+   "matchCount": 65,
+   "matchRate": 72.2,
    "minPrice": 6550,
-   "medianPrice": 16500,
-   "reviewAvgMean": 4.37
+   "medianPrice": 13750,
+   "reviewAvgMean": 4.38
   },
   {
    "area": {
@@ -28,7 +28,7 @@
    "matchCount": 38,
    "matchRate": 42.2,
    "minPrice": 3375,
-   "medianPrice": 13343,
+   "medianPrice": 12265,
    "reviewAvgMean": 4.37
   },
   {
@@ -42,7 +42,7 @@
    "matchRate": 73.3,
    "minPrice": 4840,
    "medianPrice": 11000,
-   "reviewAvgMean": 4.33
+   "reviewAvgMean": 4.32
   },
   {
    "area": {
@@ -51,10 +51,10 @@
     "officialName": "別府・日出"
    },
    "slug": "rotenburo--beppu",
-   "matchCount": 58,
-   "matchRate": 64.4,
+   "matchCount": 57,
+   "matchRate": 63.3,
    "minPrice": 3060,
-   "medianPrice": 11050,
+   "medianPrice": 10500,
    "reviewAvgMean": 4.37
   },
   {
@@ -64,11 +64,11 @@
     "officialName": "湯布院・湯平"
    },
    "slug": "rotenburo--yufuin",
-   "matchCount": 79,
-   "matchRate": 87.8,
+   "matchCount": 77,
+   "matchRate": 85.6,
    "minPrice": 6400,
-   "medianPrice": 18700,
-   "reviewAvgMean": 4.48
+   "medianPrice": 18900,
+   "reviewAvgMean": 4.46
   },
   {
    "area": {
@@ -81,7 +81,7 @@
    "matchRate": 28.9,
    "minPrice": 4400,
    "medianPrice": 16500,
-   "reviewAvgMean": 4.37
+   "reviewAvgMean": 4.35
   },
   {
    "area": {
@@ -93,7 +93,7 @@
    "matchCount": 36,
    "matchRate": 50.0,
    "minPrice": 4620,
-   "medianPrice": 9295,
+   "medianPrice": 9120,
    "reviewAvgMean": 4.24
   },
   {
@@ -103,11 +103,11 @@
     "officialName": "那須・板室・黒磯"
    },
    "slug": "rotenburo--nasu",
-   "matchCount": 52,
-   "matchRate": 57.8,
+   "matchCount": 51,
+   "matchRate": 56.7,
    "minPrice": 2110,
-   "medianPrice": 10025,
-   "reviewAvgMean": 4.39
+   "medianPrice": 10500,
+   "reviewAvgMean": 4.42
   },
   {
    "area": {
@@ -116,11 +116,11 @@
     "officialName": "軽井沢・佐久・小諸"
    },
    "slug": "rotenburo--karuizawa",
-   "matchCount": 21,
-   "matchRate": 23.3,
+   "matchCount": 20,
+   "matchRate": 22.2,
    "minPrice": 3700,
-   "medianPrice": 15390,
-   "reviewAvgMean": 4.4
+   "medianPrice": 15045,
+   "reviewAvgMean": 4.44
   },
   {
    "area": {

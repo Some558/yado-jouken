@@ -3,7 +3,7 @@
   "slug": "sauna",
   "label": "サウナ"
  },
- "dataAsOf": "2026-12-05",
+ "dataAsOf": "2026-12-08",
  "areas": [
   {
    "area": {
@@ -12,11 +12,11 @@
     "officialName": "箱根"
    },
    "slug": "sauna--hakone",
-   "matchCount": 42,
-   "matchRate": 46.7,
+   "matchCount": 40,
+   "matchRate": 44.4,
    "minPrice": 6013,
-   "medianPrice": 17000,
-   "reviewAvgMean": 4.37
+   "medianPrice": 14025,
+   "reviewAvgMean": 4.36
   },
   {
    "area": {
@@ -28,7 +28,7 @@
    "matchCount": 14,
    "matchRate": 15.6,
    "minPrice": 3375,
-   "medianPrice": 12375,
+   "medianPrice": 12100,
    "reviewAvgMean": 4.35
   },
   {
@@ -40,9 +40,9 @@
    "slug": "sauna--atami",
    "matchCount": 35,
    "matchRate": 38.9,
-   "minPrice": 3500,
+   "minPrice": 2500,
    "medianPrice": 11000,
-   "reviewAvgMean": 4.25
+   "reviewAvgMean": 4.24
   },
   {
    "area": {
@@ -51,11 +51,11 @@
     "officialName": "別府・日出"
    },
    "slug": "sauna--beppu",
-   "matchCount": 27,
-   "matchRate": 30.0,
+   "matchCount": 26,
+   "matchRate": 28.9,
    "minPrice": 2500,
-   "medianPrice": 10900,
-   "reviewAvgMean": 4.38
+   "medianPrice": 9650,
+   "reviewAvgMean": 4.37
   },
   {
    "area": {
@@ -77,11 +77,11 @@
     "officialName": "城崎温泉・豊岡・出石・神鍋"
    },
    "slug": "sauna--kinosaki",
-   "matchCount": 17,
-   "matchRate": 18.9,
+   "matchCount": 16,
+   "matchRate": 17.8,
    "minPrice": 3000,
-   "medianPrice": 12100,
-   "reviewAvgMean": 4.4
+   "medianPrice": 13050,
+   "reviewAvgMean": 4.43
   },
   {
    "area": {
@@ -93,7 +93,7 @@
    "matchCount": 21,
    "matchRate": 29.2,
    "minPrice": 4037,
-   "medianPrice": 9020,
+   "medianPrice": 8900,
    "reviewAvgMean": 4.25
   },
   {
@@ -103,11 +103,11 @@
     "officialName": "那須・板室・黒磯"
    },
    "slug": "sauna--nasu",
-   "matchCount": 22,
-   "matchRate": 24.4,
+   "matchCount": 21,
+   "matchRate": 23.3,
    "minPrice": 5461,
-   "medianPrice": 11122,
-   "reviewAvgMean": 4.38
+   "medianPrice": 10695,
+   "reviewAvgMean": 4.37
   },
   {
    "area": {
@@ -116,11 +116,11 @@
     "officialName": "軽井沢・佐久・小諸"
    },
    "slug": "sauna--karuizawa",
-   "matchCount": 19,
-   "matchRate": 21.1,
+   "matchCount": 20,
+   "matchRate": 22.2,
    "minPrice": 3700,
-   "medianPrice": 8666,
-   "reviewAvgMean": 4.4
+   "medianPrice": 13002,
+   "reviewAvgMean": 4.44
   },
   {
    "area": {
@@ -129,8 +129,8 @@
     "officialName": "松山・道後"
    },
    "slug": "sauna--dogo",
-   "matchCount": 29,
-   "matchRate": 32.2,
+   "matchCount": 28,
+   "matchRate": 31.1,
    "minPrice": 3500,
    "medianPrice": 6000,
    "reviewAvgMean": 4.31

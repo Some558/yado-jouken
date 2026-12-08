@@ -3,7 +3,7 @@
   "slug": "pet-ok",
   "label": "ペット同宿可"
  },
- "dataAsOf": "2026-12-05",
+ "dataAsOf": "2026-12-08",
  "areas": [
   {
    "area": {
@@ -12,11 +12,11 @@
     "officialName": "箱根"
    },
    "slug": "pet-ok--hakone",
-   "matchCount": 17,
-   "matchRate": 18.9,
-   "minPrice": 4800,
-   "medianPrice": 8500,
-   "reviewAvgMean": 4.27
+   "matchCount": 14,
+   "matchRate": 15.6,
+   "minPrice": 5600,
+   "medianPrice": 8000,
+   "reviewAvgMean": 4.21
   },
   {
    "area": {
@@ -25,11 +25,11 @@
     "officialName": "草津温泉・白根"
    },
    "slug": "pet-ok--kusatsu",
-   "matchCount": 6,
-   "matchRate": 6.7,
+   "matchCount": 5,
+   "matchRate": 5.6,
    "minPrice": 3375,
-   "medianPrice": 7275,
-   "reviewAvgMean": 4.03
+   "medianPrice": 6760,
+   "reviewAvgMean": 3.99
   },
   {
    "area": {
@@ -41,8 +41,8 @@
    "matchCount": 10,
    "matchRate": 11.1,
    "minPrice": 5472,
-   "medianPrice": 11059,
-   "reviewAvgMean": 4.36
+   "medianPrice": 10284,
+   "reviewAvgMean": 4.37
   },
   {
    "area": {
@@ -68,7 +68,7 @@
    "matchRate": 10.0,
    "minPrice": 11450,
    "medianPrice": 21000,
-   "reviewAvgMean": 4.49
+   "reviewAvgMean": 4.48
   },
   {
    "area": {
@@ -103,11 +103,11 @@
     "officialName": "那須・板室・黒磯"
    },
    "slug": "pet-ok--nasu",
-   "matchCount": 27,
-   "matchRate": 30.0,
+   "matchCount": 24,
+   "matchRate": 26.7,
    "minPrice": 1690,
-   "medianPrice": 9405,
-   "reviewAvgMean": 4.4
+   "medianPrice": 8827,
+   "reviewAvgMean": 4.42
   },
   {
    "area": {
@@ -116,11 +116,11 @@
     "officialName": "軽井沢・佐久・小諸"
    },
    "slug": "pet-ok--karuizawa",
-   "matchCount": 16,
-   "matchRate": 17.8,
+   "matchCount": 17,
+   "matchRate": 18.9,
    "minPrice": 2915,
-   "medianPrice": 8733,
-   "reviewAvgMean": 4.51
+   "medianPrice": 9855,
+   "reviewAvgMean": 4.54
   },
   {
    "area": {
@@ -131,7 +131,7 @@
    "slug": "pet-ok--dogo",
    "matchCount": 4,
    "matchRate": 4.4,
-   "minPrice": 7048,
+   "minPrice": 5350,
    "medianPrice": 12600,
    "reviewAvgMean": 4.39
   }

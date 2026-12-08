@@ -9,7 +9,7 @@
   "label": "道後",
   "officialName": "松山・道後"
  },
- "dataAsOf": "2026-12-05",
+ "dataAsOf": "2026-12-08",
  "detection": {
   "type": "facility"
  },
@@ -21,7 +21,7 @@
    "value": 90,
    "label": "当サイト掲載施設(人気上位)数"
   },
-  "minPrice": 7048,
+  "minPrice": 5350,
   "medianPrice": 12600,
   "reviewAvgMean": 4.39,
   "pricedCount": 4
@@ -33,7 +33,7 @@
    "kana": "ごんげんさんそう",
    "minCharge": 11450,
    "reviewAverage": 4.63,
-   "reviewCount": 606,
+   "reviewCount": 609,
    "access": "ＪＲ堀江駅より車で７分,松山駅より車で２０分",
    "address1": "愛媛県",
    "address2": "松山市権現町甲820",
@@ -66,8 +66,8 @@
    "name": "ホテル　ルナパーク　別邸やすらぎ",
    "kana": "るなぱーく　べっていやすらぎ",
    "minCharge": 13750,
-   "reviewAverage": 4.44,
-   "reviewCount": 194,
+   "reviewAverage": 4.43,
+   "reviewCount": 197,
    "access": "市電　道後温泉駅より徒歩にて約10分",
    "address1": "愛媛県",
    "address2": "松山市道後鷺谷町434-3",
@@ -82,9 +82,9 @@
    "hotelNo": 158312,
    "name": "リブマックスリゾート奥道後",
    "kana": "りぶまっくすりぞーとおくどうご",
-   "minCharge": 7048,
+   "minCharge": 5350,
    "reviewAverage": 3.92,
-   "reviewCount": 611,
+   "reviewCount": 615,
    "access": "松山駅からホテルまで車で25分　松山空港からホテルまで車で30分←飛行機のアクセスも便利です！！",
    "address1": "愛媛県",
    "address2": "松山市末町300-1",
