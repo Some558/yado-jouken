@@ -3,7 +3,7 @@
   "slug": "onsen",
   "label": "温泉"
  },
- "dataAsOf": "2026-12-08",
+ "dataAsOf": "2026-12-09",
  "areas": [
   {
    "area": {
@@ -14,7 +14,7 @@
    "slug": "onsen--hakone",
    "matchCount": 79,
    "matchRate": 21.4,
-   "minPrice": 5500,
+   "minPrice": 4800,
    "medianPrice": 11600,
    "reviewAvgMean": 4.36
   },
@@ -28,7 +28,7 @@
    "matchCount": 52,
    "matchRate": 33.1,
    "minPrice": 3375,
-   "medianPrice": 10725,
+   "medianPrice": 10500,
    "reviewAvgMean": 4.34
   },
   {
@@ -54,7 +54,7 @@
    "matchCount": 43,
    "matchRate": 16.2,
    "minPrice": 2300,
-   "medianPrice": 7930,
+   "medianPrice": 8480,
    "reviewAvgMean": 4.32
   },
   {
@@ -119,8 +119,8 @@
    "matchCount": 30,
    "matchRate": 10.6,
    "minPrice": 4598,
-   "medianPrice": 13090,
-   "reviewAvgMean": 4.44
+   "medianPrice": 12700,
+   "reviewAvgMean": 4.43
   },
   {
    "area": {

@@ -9,7 +9,7 @@
   "label": "熱海",
   "officialName": "熱海"
  },
- "dataAsOf": "2026-12-08",
+ "dataAsOf": "2026-12-09",
  "detection": {
   "type": "facility"
  },
@@ -99,7 +99,7 @@
    "hotelNo": 7669,
    "name": "横山大観ゆかりの宿　熱海　大観荘",
    "kana": "よこやまたいかんゆかりのやど　あたみ　たいかんそう",
-   "minCharge": 23100,
+   "minCharge": 19800,
    "reviewAverage": 4.62,
    "reviewCount": 549,
    "access": "ＪＲ熱海駅よりタクシーで３分（急坂あり）",
@@ -269,7 +269,7 @@
    "hotelNo": 1855,
    "name": "熱海・網代温泉　網代観光ホテル",
    "kana": "あたみあじろおんせん　あじろかんこうほてる",
-   "minCharge": 15780,
+   "minCharge": 12780,
    "reviewAverage": 4.36,
    "reviewCount": 1455,
    "access": "ＪＲ伊東線網代駅徒歩４分",

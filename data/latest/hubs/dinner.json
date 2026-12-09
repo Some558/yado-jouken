@@ -3,7 +3,7 @@
   "slug": "dinner",
   "label": "夕食付きプラン"
  },
- "dataAsOf": "2026-12-08",
+ "dataAsOf": "2026-12-09",
  "areas": [
   {
    "area": {
@@ -14,7 +14,7 @@
    "slug": "dinner--hakone",
    "matchCount": 68,
    "matchRate": 18.4,
-   "minPrice": 5500,
+   "minPrice": 4800,
    "medianPrice": 11600,
    "reviewAvgMean": 4.36
   },
@@ -53,8 +53,8 @@
    "slug": "dinner--beppu",
    "matchCount": 34,
    "matchRate": 12.8,
-   "minPrice": 3000,
-   "medianPrice": 7654,
+   "minPrice": 2550,
+   "medianPrice": 7700,
    "reviewAvgMean": 4.26
   },
   {
@@ -66,7 +66,7 @@
    "slug": "dinner--yufuin",
    "matchCount": 26,
    "matchRate": 8.0,
-   "minPrice": 10500,
+   "minPrice": 10080,
    "medianPrice": 19012,
    "reviewAvgMean": 4.55
   },
@@ -119,8 +119,8 @@
    "matchCount": 69,
    "matchRate": 24.3,
    "minPrice": 2915,
-   "medianPrice": 10200,
-   "reviewAvgMean": 4.43
+   "medianPrice": 10100,
+   "reviewAvgMean": 4.44
   },
   {
    "area": {

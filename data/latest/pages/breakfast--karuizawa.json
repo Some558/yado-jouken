@@ -9,7 +9,7 @@
   "label": "軽井沢",
   "officialName": "軽井沢・佐久・小諸"
  },
- "dataAsOf": "2026-12-08",
+ "dataAsOf": "2026-12-09",
  "detection": {
   "type": "vacant",
   "checkinDate": "2026-12-05",
@@ -24,9 +24,9 @@
    "label": "軽井沢・佐久・小諸エリアの掲載施設数"
   },
   "minPrice": 2915,
-  "medianPrice": 8458,
+  "medianPrice": 8250,
   "reviewAvgMean": 4.38,
-  "pricedCount": 70
+  "pricedCount": 69
  },
  "hotels": [
   {
@@ -50,7 +50,7 @@
    "hotelNo": 187920,
    "name": "ふふ　軽井沢　ー陽光の風ー",
    "kana": "ふふ かるいざわ ようこうのかぜ",
-   "minCharge": 28306,
+   "minCharge": 32657,
    "reviewAverage": 4.89,
    "reviewCount": 60,
    "access": "軽井沢駅よりお車で約10分",
@@ -203,7 +203,7 @@
    "hotelNo": 167027,
    "name": "旧軽井沢ＫＩＫＹＯキュリオ・コレクションｂｙヒルトン",
    "kana": "きゅうかるいざわききょうきゅりおこれくしょんばいひるとん",
-   "minCharge": 20729,
+   "minCharge": 20926,
    "reviewAverage": 4.7,
    "reviewCount": 214,
    "access": "軽井沢駅より送迎車で約５分（無料送迎サービスはご宿泊者限定）／徒歩にて約１５分",
@@ -237,7 +237,7 @@
    "hotelNo": 25164,
    "name": "島崎藤村ゆかりの宿　中棚荘",
    "kana": "しまざきとうそんゆかりのやど　なかだなそう",
-   "minCharge": 15800,
+   "minCharge": 12700,
    "reviewAverage": 4.66,
    "reviewCount": 549,
    "access": "しなの鉄道「小諸駅」又はJR小海線「小諸駅」／上信越自動車道 小諸ＩＣより車で10分",
@@ -254,7 +254,7 @@
    "hotelNo": 168201,
    "name": "ホテル　ベルリネッタ軽井沢",
    "kana": "べるりねったかるいざわ",
-   "minCharge": 6050,
+   "minCharge": 5400,
    "reviewAverage": 4.65,
    "reviewCount": 378,
    "access": "お車｜軽井沢駅 約10分・中軽井沢駅 約5分　　徒歩｜塩沢バス停 3分・軽井沢タリアセン（塩沢湖）10分",
@@ -305,7 +305,7 @@
    "hotelNo": 188079,
    "name": "アクアホテルプレミアム",
    "kana": "あくあほてるぷれみあむ",
-   "minCharge": 5730,
+   "minCharge": 5950,
    "reviewAverage": 4.63,
    "reviewCount": 1140,
    "access": "北陸新幹線佐久平駅　蓼科口より徒歩1分　　東京駅から７０分　軽井沢駅から１０分",
@@ -356,7 +356,7 @@
    "hotelNo": 67270,
    "name": "軽井沢浅間プリンスホテル",
    "kana": "かるいざわあさまぷりんすほてる",
-   "minCharge": 12915,
+   "minCharge": 12297,
    "reviewAverage": 4.61,
    "reviewCount": 460,
    "access": "上信越道　碓氷軽井沢Ｉ.Ｃ.から5ｋｍ（約6分）/ＪＲ軽井沢駅より7km.車にて約12分・（シャトルバスあり）",
@@ -370,5 +370,5 @@
    "special": "奥軽井沢での静寂の時間、浅間山を望みながら至福の時を"
   }
  ],
- "listedMatchCount": 70
+ "listedMatchCount": 69
 }

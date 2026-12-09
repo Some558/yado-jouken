@@ -9,7 +9,7 @@
   "label": "箱根",
   "officialName": "箱根"
  },
- "dataAsOf": "2026-12-08",
+ "dataAsOf": "2026-12-09",
  "detection": {
   "type": "facility"
  },
@@ -21,7 +21,7 @@
    "value": 90,
    "label": "当サイト掲載施設(人気上位)数"
   },
-  "minPrice": 5600,
+  "minPrice": 4800,
   "medianPrice": 8000,
   "reviewAvgMean": 4.21,
   "pricedCount": 14
@@ -167,7 +167,7 @@
    "hotelNo": 193942,
    "name": "Ｒａｋｕｔｅｎ　ＳＴＡＹ　箱根すすき草原",
    "kana": null,
-   "minCharge": 5600,
+   "minCharge": 4800,
    "reviewAverage": 4.19,
    "reviewCount": 252,
    "access": "箱根登山バス：仙石高原 から徒歩2分",
@@ -252,7 +252,7 @@
    "hotelNo": 161012,
    "name": "リブマックスリゾート箱根芦ノ湖",
    "kana": "りぶまっくすりぞーとはこねあしのこ",
-   "minCharge": 7000,
+   "minCharge": 6000,
    "reviewAverage": 3.51,
    "reviewCount": 665,
    "access": "ＪＲ「小田原駅」よりお車にて約46分　伊豆箱根バス「大石バス停」から徒歩１分",

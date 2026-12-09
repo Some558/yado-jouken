@@ -3,7 +3,7 @@
   "slug": "kashikiri-buro",
   "label": "貸切風呂・家族風呂"
  },
- "dataAsOf": "2026-12-08",
+ "dataAsOf": "2026-12-09",
  "areas": [
   {
    "area": {
@@ -14,8 +14,8 @@
    "slug": "kashikiri-buro--hakone",
    "matchCount": 24,
    "matchRate": 26.7,
-   "minPrice": 5600,
-   "medianPrice": 17780,
+   "minPrice": 4800,
+   "medianPrice": 16760,
    "reviewAvgMean": 4.44
   },
   {
@@ -80,7 +80,7 @@
    "matchCount": 41,
    "matchRate": 45.6,
    "minPrice": 6000,
-   "medianPrice": 17875,
+   "medianPrice": 17600,
    "reviewAvgMean": 4.45
   },
   {
@@ -116,11 +116,11 @@
     "officialName": "軽井沢・佐久・小諸"
    },
    "slug": "kashikiri-buro--karuizawa",
-   "matchCount": 6,
-   "matchRate": 6.7,
+   "matchCount": 7,
+   "matchRate": 7.8,
    "minPrice": 8250,
-   "medianPrice": 12900,
-   "reviewAvgMean": 4.47
+   "medianPrice": 10000,
+   "reviewAvgMean": 4.41
   },
   {
    "area": {

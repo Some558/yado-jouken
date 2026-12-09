@@ -9,7 +9,7 @@
   "label": "城崎",
   "officialName": "城崎温泉・豊岡・出石・神鍋"
  },
- "dataAsOf": "2026-12-08",
+ "dataAsOf": "2026-12-09",
  "detection": {
   "type": "vacant",
   "checkinDate": "2026-12-05",
@@ -24,7 +24,7 @@
    "label": "城崎温泉・豊岡・出石・神鍋エリアの掲載施設数"
   },
   "minPrice": 3900,
-  "medianPrice": 10175,
+  "medianPrice": 9900,
   "reviewAvgMean": 4.35,
   "pricedCount": 26
  },
@@ -135,7 +135,7 @@
    "hotelNo": 199940,
    "name": "Ｒａｋｕｔｅｎ　ＳＴＡＹ　ＴＥＲＲＡＣＥ　城崎リバーサイド",
    "kana": null,
-   "minCharge": 5760,
+   "minCharge": 5120,
    "reviewAverage": 4.64,
    "reviewCount": 117,
    "access": "城崎温泉駅から車で7分／コウノトリ但馬空港から車で21分／鳥取コナン空港から車で1時間15分",
@@ -152,7 +152,7 @@
    "hotelNo": 165044,
    "name": "城崎温泉　花小路　彩月",
    "kana": "きのさきおんせん　はなこうじ　さいげつ",
-   "minCharge": 22000,
+   "minCharge": 17600,
    "reviewAverage": 4.62,
    "reviewCount": 242,
    "access": "ＪＲ　城崎温泉駅より徒歩にて約３分",
@@ -203,7 +203,7 @@
    "hotelNo": 14575,
    "name": "山の家浄山　神鍋ハイランドホテル",
    "kana": "やまのいえじょうざん　かんなべはいらんどほてる",
-   "minCharge": 15050,
+   "minCharge": 8000,
    "reviewAverage": 4.47,
    "reviewCount": 77,
    "access": "JR江原駅から全但バスで『ゆとろぎ前』 下車、徒歩10分～15分 / 日高神鍋高原ＩＣより国道482号線経由",
@@ -339,7 +339,7 @@
    "hotelNo": 130498,
    "name": "大江戸温泉物語Ｐｒｅｍｉｕｍ　きのさき",
    "kana": "おおえどおんせんものがたりぷれみあむ　きのさき",
-   "minCharge": 16500,
+   "minCharge": 15700,
    "reviewAverage": 4.1,
    "reviewCount": 2674,
    "access": "城崎温泉駅⇒当館　旅館組合の送迎バス（詳しい出発時間は駅舎の係員にお尋ね下さい）",

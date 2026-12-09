@@ -9,7 +9,7 @@
   "label": "箱根",
   "officialName": "箱根"
  },
- "dataAsOf": "2026-12-08",
+ "dataAsOf": "2026-12-09",
  "detection": {
   "type": "vacant",
   "checkinDate": "2026-12-05",
@@ -23,7 +23,7 @@
    "value": 370,
    "label": "箱根エリアの掲載施設数"
   },
-  "minPrice": 5500,
+  "minPrice": 4800,
   "medianPrice": 12100,
   "reviewAvgMean": 4.39,
   "pricedCount": 41
@@ -33,7 +33,7 @@
    "hotelNo": 172961,
    "name": "ｂａｒ　ｈｏｔｅｌ　箱根香山",
    "kana": "ばーほてる　はこねかざん",
-   "minCharge": 27200,
+   "minCharge": 29750,
    "reviewAverage": 4.89,
    "reviewCount": 67,
    "access": "箱根湯本駅から箱根登山バスまたは伊豆箱根バスで「蓬莱園」バス停まで約20分／蓬莱園バス停から徒歩で約5分",
@@ -84,7 +84,7 @@
    "hotelNo": 165555,
    "name": "雪月花別邸　翠雲（共立リゾート）",
    "kana": "せつげっかべってい　すいうん",
-   "minCharge": 28380,
+   "minCharge": 27500,
    "reviewAverage": 4.75,
    "reviewCount": 923,
    "access": "箱根登山鉄道、強羅駅より徒歩7分。ケーブルカー「公園下」より徒歩1分。",
@@ -118,7 +118,7 @@
    "hotelNo": 49387,
    "name": "オーベルジュ　箱根フォンテーヌブロー仙石亭",
    "kana": "おーべるじゅ　はこね　ふぉんてーぬぶろー　せんごくてい",
-   "minCharge": 19800,
+   "minCharge": 20900,
    "reviewAverage": 4.7,
    "reviewCount": 699,
    "access": "箱根仙石原。お車で：東名御殿場ＩＣより車で３０分。ＪＲで：小田原駅下車湖尻桃源台行バス「箱根カントリー入口」下車",
@@ -152,7 +152,7 @@
    "hotelNo": 184430,
    "name": "ふふ　箱根",
    "kana": "ふふ 　はこね",
-   "minCharge": 46100,
+   "minCharge": 49950,
    "reviewAverage": 4.62,
    "reviewCount": 69,
    "access": "箱根登山鉄道 強羅駅よりお車にて約5分",

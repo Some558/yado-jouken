@@ -3,7 +3,7 @@
   "slug": "kinen",
   "label": "禁煙ルーム"
  },
- "dataAsOf": "2026-12-08",
+ "dataAsOf": "2026-12-09",
  "areas": [
   {
    "area": {
@@ -14,7 +14,7 @@
    "slug": "kinen--hakone",
    "matchCount": 114,
    "matchRate": 30.8,
-   "minPrice": 5500,
+   "minPrice": 4800,
    "medianPrice": 12100,
    "reviewAvgMean": 4.39
   },
@@ -28,7 +28,7 @@
    "matchCount": 56,
    "matchRate": 35.7,
    "minPrice": 3375,
-   "medianPrice": 10450,
+   "medianPrice": 10000,
    "reviewAvgMean": 4.35
   },
   {
@@ -54,7 +54,7 @@
    "matchCount": 65,
    "matchRate": 24.4,
    "minPrice": 2300,
-   "medianPrice": 7480,
+   "medianPrice": 7249,
    "reviewAvgMean": 4.31
   },
   {
@@ -120,7 +120,7 @@
    "matchRate": 47.5,
    "minPrice": 2915,
    "medianPrice": 7920,
-   "reviewAvgMean": 4.37
+   "reviewAvgMean": 4.36
   },
   {
    "area": {
