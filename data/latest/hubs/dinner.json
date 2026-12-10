@@ -3,7 +3,7 @@
   "slug": "dinner",
   "label": "夕食付きプラン"
  },
- "dataAsOf": "2026-12-09",
+ "dataAsOf": "2026-12-10",
  "areas": [
   {
    "area": {
@@ -15,7 +15,7 @@
    "matchCount": 68,
    "matchRate": 18.4,
    "minPrice": 4800,
-   "medianPrice": 11600,
+   "medianPrice": 11800,
    "reviewAvgMean": 4.36
   },
   {
@@ -40,8 +40,8 @@
    "slug": "dinner--atami",
    "matchCount": 66,
    "matchRate": 23.7,
-   "minPrice": 2500,
-   "medianPrice": 11135,
+   "minPrice": 3200,
+   "medianPrice": 10900,
    "reviewAvgMean": 4.28
   },
   {
@@ -67,7 +67,7 @@
    "matchCount": 26,
    "matchRate": 8.0,
    "minPrice": 10080,
-   "medianPrice": 19012,
+   "medianPrice": 24590,
    "reviewAvgMean": 4.55
   },
   {

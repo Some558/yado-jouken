@@ -9,7 +9,7 @@
   "label": "由布院",
   "officialName": "湯布院・湯平"
  },
- "dataAsOf": "2026-12-09",
+ "dataAsOf": "2026-12-10",
  "detection": {
   "type": "facility"
  },
@@ -22,9 +22,9 @@
    "label": "当サイト掲載施設(人気上位)数"
   },
   "minPrice": 6400,
-  "medianPrice": 18900,
+  "medianPrice": 19680,
   "reviewAvgMean": 4.46,
-  "pricedCount": 77
+  "pricedCount": 72
  },
  "hotels": [
   {
@@ -99,7 +99,7 @@
    "hotelNo": 187285,
    "name": "由布院温泉グランピング　風の響き",
    "kana": "ユフインオンセングランピング　カゼノヒビキ",
-   "minCharge": 18900,
+   "minCharge": 22080,
    "reviewAverage": 4.88,
    "reviewCount": 48,
    "access": "ＪＲ由布院駅よりお車にて約7分/金鱗湖から車で5分",
@@ -116,7 +116,7 @@
    "hotelNo": 198450,
    "name": "ＨＯＴＥＬ　ＭＯＤＡ",
    "kana": "ほてる もだ",
-   "minCharge": 35700,
+   "minCharge": 36800,
    "reviewAverage": 4.88,
    "reviewCount": 8,
    "access": "JR久大本線「由布院駅」から徒歩約30分～40分、またはタクシーで約5～10分。",
@@ -181,23 +181,6 @@
    "special": "夜空の星と二人だけの時間に包まれる高原の離れ宿。露天からの星空は絶景です"
   },
   {
-   "hotelNo": 76917,
-   "name": "草屋根の宿　龍のひげ／別邸　ゆむた",
-   "kana": "くさやねのやどりゅうのひげ　べっそう　ゆむた",
-   "minCharge": 20000,
-   "reviewAverage": 4.83,
-   "reviewCount": 392,
-   "access": "湯布院ＩＣからお車で3分。由布院駅からお車で10分程です。駅と宿の間で無料送迎あります（電話にて要予約）",
-   "address1": "大分県",
-   "address2": "由布市湯布院町川西1253-8",
-   "infoUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D76917",
-   "planUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FcHNRi%2F%3Ff_no%3D76917%26f_flg%3DPLAN",
-   "reviewUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FRmfmX%2F%3Ff_hotel_no%3D76917",
-   "thumbnail": "https://img.travel.rakuten.co.jp/HIMG/90/76917.jpg",
-   "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/76917/76917.jpg",
-   "special": "■約２万３千坪という広大な敷地の和モダン宿。おおいた和牛を中心に山里ならではの夕食をお楽しみ下さい。"
-  },
-  {
    "hotelNo": 144993,
    "name": "湯平温泉　癒しの宿　鷹勝",
    "kana": "いやしのやど　たかしょう",
@@ -213,6 +196,23 @@
    "thumbnail": "https://img.travel.rakuten.co.jp/HIMG/90/144993.jpg",
    "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/144993/144993.jpg",
    "special": "秘湯・秘境＜湯平温泉＞福岡市内・銀座に生け簀料理店と会員制寿司店を構える鷹勝の「和風旅館」。"
+  },
+  {
+   "hotelNo": 76917,
+   "name": "草屋根の宿　龍のひげ／別邸　ゆむた",
+   "kana": "くさやねのやどりゅうのひげ　べっそう　ゆむた",
+   "minCharge": 21000,
+   "reviewAverage": 4.83,
+   "reviewCount": 392,
+   "access": "湯布院ＩＣからお車で3分。由布院駅からお車で10分程です。駅と宿の間で無料送迎あります（電話にて要予約）",
+   "address1": "大分県",
+   "address2": "由布市湯布院町川西1253-8",
+   "infoUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D76917",
+   "planUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FcHNRi%2F%3Ff_no%3D76917%26f_flg%3DPLAN",
+   "reviewUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FRmfmX%2F%3Ff_hotel_no%3D76917",
+   "thumbnail": "https://img.travel.rakuten.co.jp/HIMG/90/76917.jpg",
+   "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/76917/76917.jpg",
+   "special": "■約２万３千坪という広大な敷地の和モダン宿。おおいた和牛を中心に山里ならではの夕食をお楽しみ下さい。"
   },
   {
    "hotelNo": 78074,
@@ -303,7 +303,7 @@
    "hotelNo": 56821,
    "name": "由布院温泉　癒しの里　観布亭",
    "kana": "ゆふいんおんせん　いやしのさと　かんぷてい",
-   "minCharge": 27600,
+   "minCharge": null,
    "reviewAverage": 4.77,
    "reviewCount": 280,
    "access": "由布院駅より車で５分／湯布院ＩＣより車で１０分",

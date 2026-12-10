@@ -9,7 +9,7 @@
   "label": "草津",
   "officialName": "草津温泉・白根"
  },
- "dataAsOf": "2026-12-09",
+ "dataAsOf": "2026-12-10",
  "detection": {
   "type": "facility"
  },
@@ -21,7 +21,7 @@
    "value": 90,
    "label": "当サイト掲載施設(人気上位)数"
   },
-  "minPrice": 3375,
+  "minPrice": 3516,
   "medianPrice": 6760,
   "reviewAvgMean": 3.99,
   "pricedCount": 5
@@ -48,7 +48,7 @@
    "hotelNo": 199396,
    "name": "Ｂ／Ｃ　ＨＯＴＥＬ　草津",
    "kana": "びーばいしーほてるくさつ",
-   "minCharge": 3375,
+   "minCharge": 3516,
    "reviewAverage": 4.17,
    "reviewCount": 185,
    "access": "JR長野原草津口駅→バス約25分→草津温泉BT→徒歩約10分（無料送迎あり）",

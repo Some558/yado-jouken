@@ -4,7 +4,7 @@
   "label": "由布院",
   "officialName": "湯布院・湯平"
  },
- "dataAsOf": "2026-12-09",
+ "dataAsOf": "2026-12-10",
  "recordCount": 324,
  "conditions": [
   {
@@ -144,7 +144,7 @@
    "hotelNo": 187285,
    "name": "由布院温泉グランピング　風の響き",
    "kana": "ユフインオンセングランピング　カゼノヒビキ",
-   "minCharge": 18900,
+   "minCharge": 22080,
    "reviewAverage": 4.88,
    "reviewCount": 48,
    "access": "ＪＲ由布院駅よりお車にて約7分/金鱗湖から車で5分",
@@ -168,7 +168,7 @@
    "hotelNo": 198450,
    "name": "ＨＯＴＥＬ　ＭＯＤＡ",
    "kana": "ほてる もだ",
-   "minCharge": 35700,
+   "minCharge": 36800,
    "reviewAverage": 4.88,
    "reviewCount": 8,
    "access": "JR久大本線「由布院駅」から徒歩約30分～40分、またはタクシーで約5～10分。",
@@ -257,27 +257,6 @@
    ]
   },
   {
-   "hotelNo": 76917,
-   "name": "草屋根の宿　龍のひげ／別邸　ゆむた",
-   "kana": "くさやねのやどりゅうのひげ　べっそう　ゆむた",
-   "minCharge": 20000,
-   "reviewAverage": 4.83,
-   "reviewCount": 392,
-   "access": "湯布院ＩＣからお車で3分。由布院駅からお車で10分程です。駅と宿の間で無料送迎あります（電話にて要予約）",
-   "address1": "大分県",
-   "address2": "由布市湯布院町川西1253-8",
-   "infoUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D76917",
-   "planUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FcHNRi%2F%3Ff_no%3D76917%26f_flg%3DPLAN",
-   "reviewUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FRmfmX%2F%3Ff_hotel_no%3D76917",
-   "thumbnail": "https://img.travel.rakuten.co.jp/HIMG/90/76917.jpg",
-   "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/76917/76917.jpg",
-   "special": "■約２万３千坪という広大な敷地の和モダン宿。おおいた和牛を中心に山里ならではの夕食をお楽しみ下さい。",
-   "conditions": [
-    "rotenburo",
-    "kashikiri-buro"
-   ]
-  },
-  {
    "hotelNo": 144993,
    "name": "湯平温泉　癒しの宿　鷹勝",
    "kana": "いやしのやど　たかしょう",
@@ -298,6 +277,27 @@
     "sauna",
     "kashikiri-buro",
     "pet-ok"
+   ]
+  },
+  {
+   "hotelNo": 76917,
+   "name": "草屋根の宿　龍のひげ／別邸　ゆむた",
+   "kana": "くさやねのやどりゅうのひげ　べっそう　ゆむた",
+   "minCharge": 21000,
+   "reviewAverage": 4.83,
+   "reviewCount": 392,
+   "access": "湯布院ＩＣからお車で3分。由布院駅からお車で10分程です。駅と宿の間で無料送迎あります（電話にて要予約）",
+   "address1": "大分県",
+   "address2": "由布市湯布院町川西1253-8",
+   "infoUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D76917",
+   "planUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FcHNRi%2F%3Ff_no%3D76917%26f_flg%3DPLAN",
+   "reviewUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FRmfmX%2F%3Ff_hotel_no%3D76917",
+   "thumbnail": "https://img.travel.rakuten.co.jp/HIMG/90/76917.jpg",
+   "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/76917/76917.jpg",
+   "special": "■約２万３千坪という広大な敷地の和モダン宿。おおいた和牛を中心に山里ならではの夕食をお楽しみ下さい。",
+   "conditions": [
+    "rotenburo",
+    "kashikiri-buro"
    ]
   },
   {
@@ -434,7 +434,7 @@
    "hotelNo": 56821,
    "name": "由布院温泉　癒しの里　観布亭",
    "kana": "ゆふいんおんせん　いやしのさと　かんぷてい",
-   "minCharge": 27600,
+   "minCharge": null,
    "reviewAverage": 4.77,
    "reviewCount": 280,
    "access": "由布院駅より車で５分／湯布院ＩＣより車で１０分",
@@ -821,7 +821,7 @@
    "hotelNo": 14835,
    "name": "由布院温泉　旅館光の家",
    "kana": "ゆふいんおんせん　りょかんひかりのいえ",
-   "minCharge": 9900,
+   "minCharge": 12100,
    "reviewAverage": 4.6,
    "reviewCount": 122,
    "access": "由布院駅より車で５分／湯布院ＩＣから１０分",
@@ -1052,26 +1052,6 @@
    ]
   },
   {
-   "hotelNo": 54134,
-   "name": "源泉掛け流しの離れ宿　由布院別邸　風の森",
-   "kana": "げんせんかけながしのはなれやど　ゆふいんべってい　かぜのもり",
-   "minCharge": 24200,
-   "reviewAverage": 4.5,
-   "reviewCount": 133,
-   "access": "◆ 由布院駅より徒歩15分　",
-   "address1": "大分県",
-   "address2": "由布市湯布院町川南371-1",
-   "infoUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D54134",
-   "planUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FcHNRi%2F%3Ff_no%3D54134%26f_flg%3DPLAN",
-   "reviewUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FRmfmX%2F%3Ff_hotel_no%3D54134",
-   "thumbnail": "https://img.travel.rakuten.co.jp/HIMG/90/54134.jpg",
-   "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/54134/54134.jpg",
-   "special": "【大人の隠れ家を体験したいアナタへ】絶品料理・全室離れ・トロりとした露天内湯付き",
-   "conditions": [
-    "rotenburo"
-   ]
-  },
-  {
    "hotelNo": 68226,
    "name": "湯布院温泉　御宿　由府両築",
    "kana": "おんやど　ゆふりょうちく",
@@ -1090,6 +1070,26 @@
    "conditions": [
     "rotenburo",
     "kashikiri-buro"
+   ]
+  },
+  {
+   "hotelNo": 54134,
+   "name": "源泉掛け流しの離れ宿　由布院別邸　風の森",
+   "kana": "げんせんかけながしのはなれやど　ゆふいんべってい　かぜのもり",
+   "minCharge": 31970,
+   "reviewAverage": 4.5,
+   "reviewCount": 133,
+   "access": "◆ 由布院駅より徒歩15分　",
+   "address1": "大分県",
+   "address2": "由布市湯布院町川南371-1",
+   "infoUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D54134",
+   "planUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FcHNRi%2F%3Ff_no%3D54134%26f_flg%3DPLAN",
+   "reviewUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FRmfmX%2F%3Ff_hotel_no%3D54134",
+   "thumbnail": "https://img.travel.rakuten.co.jp/HIMG/90/54134.jpg",
+   "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/54134/54134.jpg",
+   "special": "【大人の隠れ家を体験したいアナタへ】絶品料理・全室離れ・トロりとした露天内湯付き",
+   "conditions": [
+    "rotenburo"
    ]
   },
   {
@@ -1114,7 +1114,7 @@
    "hotelNo": 41833,
    "name": "由布院温泉　山荘　四季庵",
    "kana": "ゆふいんおんせん　さんそう　しきあん",
-   "minCharge": 15400,
+   "minCharge": null,
    "reviewAverage": 4.49,
    "reviewCount": 762,
    "access": "湯布院駅より車で１５分／湯布院ＩＣより車で２５分",
@@ -1176,7 +1176,7 @@
    "hotelNo": 41838,
    "name": "由布院温泉　御宿　ゆふいん亭",
    "kana": "ゆふいんおんせん　おやど　ゆふいんてい",
-   "minCharge": 22000,
+   "minCharge": null,
    "reviewAverage": 4.47,
    "reviewCount": 860,
    "access": "由布院駅よりタクシーで５分／由布院ＩＣより車で１０分　",
@@ -1196,7 +1196,7 @@
    "hotelNo": 20453,
    "name": "由布院温泉　柚富の郷　彩岳館",
    "kana": "ゆふいんおんせん　ゆふのごう　さいがくかん",
-   "minCharge": 25300,
+   "minCharge": 27500,
    "reviewAverage": 4.46,
    "reviewCount": 364,
    "access": "ＪＲ由布院駅より車で５分。14：30から17：30まで無料送迎有（駅着後要TEL）／大分自動車道湯布院ＩＣより車で１２分",
@@ -1460,7 +1460,7 @@
    "hotelNo": 41834,
    "name": "由布院温泉　旅館　ほたるの宿　仙洞",
    "kana": "ゆふいんおんせん　りょかん　ほたるのやど　せんどう",
-   "minCharge": 11500,
+   "minCharge": null,
    "reviewAverage": 4.32,
    "reviewCount": 946,
    "access": "由布院駅より車で５分／湯布院ＩＣより車で１０分",
@@ -1506,7 +1506,7 @@
    "hotelNo": 180079,
    "name": "由布院　玉の湯",
    "kana": "ゆふいん　たまのゆ",
-   "minCharge": 37650,
+   "minCharge": 35120,
    "reviewAverage": 4.3,
    "reviewCount": 38,
    "access": "ＪＲ　由布院駅よりお車にて約３分",
@@ -1547,7 +1547,7 @@
    "hotelNo": 178981,
    "name": "湯布院　星の里",
    "kana": "ゆふいん　ほしのさと",
-   "minCharge": 5800,
+   "minCharge": 6800,
    "reviewAverage": 4.25,
    "reviewCount": 21,
    "access": "由布院駅より徒歩にて約30分／お車にて約7分",
@@ -1614,26 +1614,6 @@
    ]
   },
   {
-   "hotelNo": 41835,
-   "name": "由布院温泉　和の宿　狭霧亭",
-   "kana": "ゆふいんおんせん　わのやど　さぎりてい",
-   "minCharge": 17600,
-   "reviewAverage": 4.2,
-   "reviewCount": 486,
-   "access": "湯布院駅より車で５分／湯布院ＩＣより車で１５分",
-   "address1": "大分県",
-   "address2": "由布市湯布院町川上811-1",
-   "infoUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D41835",
-   "planUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FcHNRi%2F%3Ff_no%3D41835%26f_flg%3DPLAN",
-   "reviewUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FRmfmX%2F%3Ff_hotel_no%3D41835",
-   "thumbnail": "https://img.travel.rakuten.co.jp/HIMG/90/41835.jpg",
-   "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/41835/41835.jpg",
-   "special": "湯布院にひっそりと佇む、大人限定の純和風旅館。",
-   "conditions": [
-    "rotenburo"
-   ]
-  },
-  {
    "hotelNo": 43844,
    "name": "由布院温泉　ほてい屋",
    "kana": "ゆふいんおんせん　ほていや",
@@ -1649,6 +1629,26 @@
    "thumbnail": "https://img.travel.rakuten.co.jp/HIMG/90/43844.jpg",
    "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/43844/43844.jpg",
    "special": "◆◇「大人の隠れ家」◆◇完全離れの客室でゆったりとした時間をお過ごしください",
+   "conditions": [
+    "rotenburo"
+   ]
+  },
+  {
+   "hotelNo": 41835,
+   "name": "由布院温泉　和の宿　狭霧亭",
+   "kana": "ゆふいんおんせん　わのやど　さぎりてい",
+   "minCharge": null,
+   "reviewAverage": 4.2,
+   "reviewCount": 486,
+   "access": "湯布院駅より車で５分／湯布院ＩＣより車で１５分",
+   "address1": "大分県",
+   "address2": "由布市湯布院町川上811-1",
+   "infoUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D41835",
+   "planUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FcHNRi%2F%3Ff_no%3D41835%26f_flg%3DPLAN",
+   "reviewUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FRmfmX%2F%3Ff_hotel_no%3D41835",
+   "thumbnail": "https://img.travel.rakuten.co.jp/HIMG/90/41835.jpg",
+   "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/41835/41835.jpg",
+   "special": "湯布院にひっそりと佇む、大人限定の純和風旅館。",
    "conditions": [
     "rotenburo"
    ]

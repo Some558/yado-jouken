@@ -9,7 +9,7 @@
   "label": "由布院",
   "officialName": "湯布院・湯平"
  },
- "dataAsOf": "2026-12-09",
+ "dataAsOf": "2026-12-10",
  "detection": {
   "type": "vacant",
   "checkinDate": "2026-12-05",
@@ -24,9 +24,9 @@
    "label": "湯布院・湯平エリアの掲載施設数"
   },
   "minPrice": 4896,
-  "medianPrice": 15950,
+  "medianPrice": 18000,
   "reviewAvgMean": 4.52,
-  "pricedCount": 25
+  "pricedCount": 23
  },
  "hotels": [
   {
@@ -50,7 +50,7 @@
    "hotelNo": 187285,
    "name": "由布院温泉グランピング　風の響き",
    "kana": "ユフインオンセングランピング　カゼノヒビキ",
-   "minCharge": 18900,
+   "minCharge": 22080,
    "reviewAverage": 4.88,
    "reviewCount": 48,
    "access": "ＪＲ由布院駅よりお車にて約7分/金鱗湖から車で5分",
@@ -67,7 +67,7 @@
    "hotelNo": 198450,
    "name": "ＨＯＴＥＬ　ＭＯＤＡ",
    "kana": "ほてる もだ",
-   "minCharge": 35700,
+   "minCharge": 36800,
    "reviewAverage": 4.88,
    "reviewCount": 8,
    "access": "JR久大本線「由布院駅」から徒歩約30分～40分、またはタクシーで約5～10分。",
@@ -271,7 +271,7 @@
    "hotelNo": 41833,
    "name": "由布院温泉　山荘　四季庵",
    "kana": "ゆふいんおんせん　さんそう　しきあん",
-   "minCharge": 15400,
+   "minCharge": null,
    "reviewAverage": 4.49,
    "reviewCount": 762,
    "access": "湯布院駅より車で１５分／湯布院ＩＣより車で２５分",
@@ -288,7 +288,7 @@
    "hotelNo": 20453,
    "name": "由布院温泉　柚富の郷　彩岳館",
    "kana": "ゆふいんおんせん　ゆふのごう　さいがくかん",
-   "minCharge": 25300,
+   "minCharge": 27500,
    "reviewAverage": 4.46,
    "reviewCount": 364,
    "access": "ＪＲ由布院駅より車で５分。14：30から17：30まで無料送迎有（駅着後要TEL）／大分自動車道湯布院ＩＣより車で１２分",
@@ -356,7 +356,7 @@
    "hotelNo": 41834,
    "name": "由布院温泉　旅館　ほたるの宿　仙洞",
    "kana": "ゆふいんおんせん　りょかん　ほたるのやど　せんどう",
-   "minCharge": 11500,
+   "minCharge": null,
    "reviewAverage": 4.32,
    "reviewCount": 946,
    "access": "由布院駅より車で５分／湯布院ＩＣより車で１０分",

@@ -3,7 +3,7 @@
   "slug": "breakfast",
   "label": "朝食付きプラン"
  },
- "dataAsOf": "2026-12-09",
+ "dataAsOf": "2026-12-10",
  "areas": [
   {
    "area": {
@@ -15,7 +15,7 @@
    "matchCount": 74,
    "matchRate": 20.0,
    "minPrice": 4800,
-   "medianPrice": 11600,
+   "medianPrice": 11800,
    "reviewAvgMean": 4.36
   },
   {
@@ -40,8 +40,8 @@
    "slug": "breakfast--atami",
    "matchCount": 78,
    "matchRate": 28.0,
-   "minPrice": 2500,
-   "medianPrice": 11000,
+   "minPrice": 3200,
+   "medianPrice": 10950,
    "reviewAvgMean": 4.28
   },
   {
@@ -54,7 +54,7 @@
    "matchCount": 37,
    "matchRate": 13.9,
    "minPrice": 2300,
-   "medianPrice": 7930,
+   "medianPrice": 7700,
    "reviewAvgMean": 4.27
   },
   {
@@ -66,8 +66,8 @@
    "slug": "breakfast--yufuin",
    "matchCount": 29,
    "matchRate": 9.0,
-   "minPrice": 5800,
-   "medianPrice": 18900,
+   "minPrice": 6800,
+   "medianPrice": 22080,
    "reviewAvgMean": 4.56
   },
   {

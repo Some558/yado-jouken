@@ -9,7 +9,7 @@
   "label": "熱海",
   "officialName": "熱海"
  },
- "dataAsOf": "2026-12-09",
+ "dataAsOf": "2026-12-10",
  "detection": {
   "type": "facility"
  },
@@ -22,9 +22,9 @@
    "label": "当サイト掲載施設(人気上位)数"
   },
   "minPrice": 4840,
-  "medianPrice": 11000,
+  "medianPrice": 10950,
   "reviewAvgMean": 4.32,
-  "pricedCount": 65
+  "pricedCount": 64
  },
  "hotels": [
   {
@@ -48,7 +48,7 @@
    "hotelNo": 16668,
    "name": "熱海温泉　古屋旅館",
    "kana": "あたみおんせん　ふるやりょかん",
-   "minCharge": 39930,
+   "minCharge": 41030,
    "reviewAverage": 4.81,
    "reviewCount": 581,
    "access": "ＪＲ熱海駅からタクシーで５分。徒歩１３分。熱海サンビーチまでは徒歩３分♪",
@@ -286,7 +286,7 @@
    "hotelNo": 179717,
    "name": "ＩＳＨＩＮＯＹＡ熱海／石のや熱海｜ＪＡＰＡＮ　ＢＥＡＵＴＹ　ＲｅＦａ　ＲＯＯＭ",
    "kana": "いしのやあたみ｜じゃぱんびゅーてぃーりふぁるーむ",
-   "minCharge": 21780,
+   "minCharge": 22770,
    "reviewAverage": 4.56,
    "reviewCount": 347,
    "access": "ＪＲ東海道線・熱海駅より車で約10分・熱海駅より無料送迎あり",

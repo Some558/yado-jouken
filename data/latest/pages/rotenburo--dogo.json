@@ -9,7 +9,7 @@
   "label": "道後",
   "officialName": "松山・道後"
  },
- "dataAsOf": "2026-12-09",
+ "dataAsOf": "2026-12-10",
  "detection": {
   "type": "facility"
  },
@@ -31,7 +31,7 @@
    "hotelNo": 165194,
    "name": "道後御湯",
    "kana": "どうごみゆ",
-   "minCharge": 32750,
+   "minCharge": 30000,
    "reviewAverage": 4.93,
    "reviewCount": 339,
    "access": "伊予鉄道　道後温泉駅より徒歩にて約５分",
@@ -133,7 +133,7 @@
    "hotelNo": 142928,
    "name": "大和屋別荘",
    "kana": "やまとやべっそう",
-   "minCharge": 19300,
+   "minCharge": 21800,
    "reviewAverage": 4.64,
    "reviewCount": 222,
    "access": "市電　道後温泉駅にて下車、徒歩にて５分",

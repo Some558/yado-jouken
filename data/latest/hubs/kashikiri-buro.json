@@ -3,7 +3,7 @@
   "slug": "kashikiri-buro",
   "label": "貸切風呂・家族風呂"
  },
- "dataAsOf": "2026-12-09",
+ "dataAsOf": "2026-12-10",
  "areas": [
   {
    "area": {
@@ -54,7 +54,7 @@
    "matchCount": 35,
    "matchRate": 38.9,
    "minPrice": 2500,
-   "medianPrice": 10500,
+   "medianPrice": 10150,
    "reviewAvgMean": 4.42
   },
   {
@@ -67,7 +67,7 @@
    "matchCount": 36,
    "matchRate": 40.0,
    "minPrice": 4896,
-   "medianPrice": 17975,
+   "medianPrice": 18150,
    "reviewAvgMean": 4.39
   },
   {
@@ -93,7 +93,7 @@
    "matchCount": 20,
    "matchRate": 27.8,
    "minPrice": 5600,
-   "medianPrice": 9900,
+   "medianPrice": 9975,
    "reviewAvgMean": 4.33
   },
   {

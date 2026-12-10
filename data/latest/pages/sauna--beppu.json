@@ -9,7 +9,7 @@
   "label": "別府",
   "officialName": "別府・日出"
  },
- "dataAsOf": "2026-12-09",
+ "dataAsOf": "2026-12-10",
  "detection": {
   "type": "facility"
  },
@@ -22,9 +22,9 @@
    "label": "当サイト掲載施設(人気上位)数"
   },
   "minPrice": 2500,
-  "medianPrice": 9650,
+  "medianPrice": 8505,
   "reviewAvgMean": 4.37,
-  "pricedCount": 26
+  "pricedCount": 24
  },
  "hotels": [
   {
@@ -48,7 +48,7 @@
    "hotelNo": 41836,
    "name": "鉄輪温泉　湯けむりの里　東屋",
    "kana": "かんなわおんせん　ゆけむりのさと　あずまや",
-   "minCharge": 14000,
+   "minCharge": null,
    "reviewAverage": 4.7,
    "reviewCount": 570,
    "access": "別府駅より車で１５分／別府ＩＣより車で７分",
@@ -133,7 +133,7 @@
    "hotelNo": 172768,
    "name": "灯りの宿　燈月",
    "kana": "あかりのやど　とうげつ",
-   "minCharge": 11550,
+   "minCharge": 10400,
    "reviewAverage": 4.59,
    "reviewCount": 1018,
    "access": "別府駅より車で２０分",
@@ -201,7 +201,7 @@
    "hotelNo": 188238,
    "name": "別府八湯　御宿　野乃別府（ドーミーイン・御宿野乃　ホテルズグループ）",
    "kana": "べっぷはっとう　おんやどののべっぷ",
-   "minCharge": 10500,
+   "minCharge": 12075,
    "reviewAverage": 4.51,
    "reviewCount": 877,
    "access": "別府駅東口より徒歩約1分！",
@@ -218,7 +218,7 @@
    "hotelNo": 182800,
    "name": "アマネク別府ゆらり",
    "kana": "あまねくべっぷ　ゆらり",
-   "minCharge": 8465,
+   "minCharge": 8210,
    "reviewAverage": 4.41,
    "reviewCount": 497,
    "access": "JR線「別府駅」東口から徒歩3分",
@@ -252,7 +252,7 @@
    "hotelNo": 41837,
    "name": "鉄輪温泉　絶景の宿　さくら亭",
    "kana": "かんなわおんせん　ぜっけいのやど　さくらてい",
-   "minCharge": 11100,
+   "minCharge": null,
    "reviewAverage": 4.34,
    "reviewCount": 1061,
    "access": "ＪＲ　別府駅よりタクシーで１５分／別府ＩＣより車で７分　",

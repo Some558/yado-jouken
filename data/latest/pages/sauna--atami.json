@@ -9,7 +9,7 @@
   "label": "熱海",
   "officialName": "熱海"
  },
- "dataAsOf": "2026-12-09",
+ "dataAsOf": "2026-12-10",
  "detection": {
   "type": "facility"
  },
@@ -21,10 +21,10 @@
    "value": 90,
    "label": "当サイト掲載施設(人気上位)数"
   },
-  "minPrice": 2500,
-  "medianPrice": 11000,
+  "minPrice": 3200,
+  "medianPrice": 10945,
   "reviewAvgMean": 4.24,
-  "pricedCount": 35
+  "pricedCount": 34
  },
  "hotels": [
   {
@@ -167,7 +167,7 @@
    "hotelNo": 179717,
    "name": "ＩＳＨＩＮＯＹＡ熱海／石のや熱海｜ＪＡＰＡＮ　ＢＥＡＵＴＹ　ＲｅＦａ　ＲＯＯＭ",
    "kana": "いしのやあたみ｜じゃぱんびゅーてぃーりふぁるーむ",
-   "minCharge": 21780,
+   "minCharge": 22770,
    "reviewAverage": 4.56,
    "reviewCount": 347,
    "access": "ＪＲ東海道線・熱海駅より車で約10分・熱海駅より無料送迎あり",
@@ -184,7 +184,7 @@
    "hotelNo": 142952,
    "name": "ホテルグランバッハ熱海クレッシェンド",
    "kana": "ほてるぐらんばっはあたみくれっしぇんど",
-   "minCharge": 34650,
+   "minCharge": 37125,
    "reviewAverage": 4.52,
    "reviewCount": 85,
    "access": "ＪＲ熱海駅よりお車にて約１５分  タクシーで１,５００円程度　　　改装　：2024年8月1日リニューアルOPEN",
@@ -269,7 +269,7 @@
    "hotelNo": 193293,
    "name": "ゆるり熱海ｗｉｔｈＤＯＧＳ",
    "kana": "ゆるりあたみうぃずどっぐず",
-   "minCharge": 5500,
+   "minCharge": 7700,
    "reviewAverage": 4.33,
    "reviewCount": 214,
    "access": "お車：熱海駅より約20分／公共：熱海駅より七尾原循環バスで約20分",
@@ -286,7 +286,7 @@
    "hotelNo": 5417,
    "name": "ホテルニューアカオ",
    "kana": "ほてるにゅーあかお",
-   "minCharge": 14000,
+   "minCharge": null,
    "reviewAverage": 4.3,
    "reviewCount": 3813,
    "access": "宿泊棟によりフロントが異なります。【ホライゾン】⇒ホライゾン・ウイング【オーシャン】⇒オーシャン・ウイング",
@@ -320,7 +320,7 @@
    "hotelNo": 16527,
    "name": "熱海温泉　ＫＫＲホテル熱海（国家公務員共済組合連合会熱海共済会館）",
    "kana": "あたみおんせん　けーけーあーる　ほてる　あたみ",
-   "minCharge": 15000,
+   "minCharge": 16000,
    "reviewAverage": 4.23,
    "reviewCount": 840,
    "access": "熱海駅より徒歩７分、熱海駅バスターミナルより乗車路線バス「大学病院前」下車徒歩1分",

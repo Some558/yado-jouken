@@ -9,7 +9,7 @@
   "label": "熱海",
   "officialName": "熱海"
  },
- "dataAsOf": "2026-12-09",
+ "dataAsOf": "2026-12-10",
  "detection": {
   "type": "vacant",
   "checkinDate": "2026-12-05",
@@ -23,10 +23,10 @@
    "value": 279,
    "label": "熱海エリアの掲載施設数"
   },
-  "minPrice": 2500,
-  "medianPrice": 11271,
+  "minPrice": 3200,
+  "medianPrice": 11000,
   "reviewAvgMean": 4.3,
-  "pricedCount": 59
+  "pricedCount": 58
  },
  "hotels": [
   {
@@ -237,7 +237,7 @@
    "hotelNo": 75291,
    "name": "熱海倶楽部　迎賓館",
    "kana": "あたみくらぶ　げいひんかん",
-   "minCharge": 31130,
+   "minCharge": 41800,
    "reviewAverage": 4.55,
    "reviewCount": 4504,
    "access": "熱海駅より車で約８分。タクシーでお越しの場合は「熱海ゴルフ倶楽部」とお伝え下さい。",
@@ -288,7 +288,7 @@
    "hotelNo": 142952,
    "name": "ホテルグランバッハ熱海クレッシェンド",
    "kana": "ほてるぐらんばっはあたみくれっしぇんど",
-   "minCharge": 34650,
+   "minCharge": 37125,
    "reviewAverage": 4.52,
    "reviewCount": 85,
    "access": "ＪＲ熱海駅よりお車にて約１５分  タクシーで１,５００円程度　　　改装　：2024年8月1日リニューアルOPEN",

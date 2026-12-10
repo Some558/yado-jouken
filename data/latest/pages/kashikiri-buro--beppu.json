@@ -9,7 +9,7 @@
   "label": "別府",
   "officialName": "別府・日出"
  },
- "dataAsOf": "2026-12-09",
+ "dataAsOf": "2026-12-10",
  "detection": {
   "type": "facility"
  },
@@ -22,9 +22,9 @@
    "label": "当サイト掲載施設(人気上位)数"
   },
   "minPrice": 2500,
-  "medianPrice": 10500,
+  "medianPrice": 10150,
   "reviewAvgMean": 4.42,
-  "pricedCount": 35
+  "pricedCount": 32
  },
  "hotels": [
   {
@@ -133,7 +133,7 @@
    "hotelNo": 41836,
    "name": "鉄輪温泉　湯けむりの里　東屋",
    "kana": "かんなわおんせん　ゆけむりのさと　あずまや",
-   "minCharge": 14000,
+   "minCharge": null,
    "reviewAverage": 4.7,
    "reviewCount": 570,
    "access": "別府駅より車で１５分／別府ＩＣより車で７分",
@@ -184,7 +184,7 @@
    "hotelNo": 172768,
    "name": "灯りの宿　燈月",
    "kana": "あかりのやど　とうげつ",
-   "minCharge": 11550,
+   "minCharge": 10400,
    "reviewAverage": 4.59,
    "reviewCount": 1018,
    "access": "別府駅より車で２０分",
@@ -252,7 +252,7 @@
    "hotelNo": 188238,
    "name": "別府八湯　御宿　野乃別府（ドーミーイン・御宿野乃　ホテルズグループ）",
    "kana": "べっぷはっとう　おんやどののべっぷ",
-   "minCharge": 10500,
+   "minCharge": 12075,
    "reviewAverage": 4.51,
    "reviewCount": 877,
    "access": "別府駅東口より徒歩約1分！",
@@ -286,7 +286,7 @@
    "hotelNo": 135400,
    "name": "別府鉄輪温泉　和の宿　夢月（なごみのやど　むつき）",
    "kana": "べっぷかんなわおんせん　なごみのやど　むつき",
-   "minCharge": 9500,
+   "minCharge": null,
    "reviewAverage": 4.49,
    "reviewCount": 802,
    "access": "大分空港からバスで約１時間　別府インターから車で３分　別府駅から車で１５分",
@@ -320,7 +320,7 @@
    "hotelNo": 28628,
    "name": "別府温泉　天空湯房　清海荘",
    "kana": "べっぷおんせん　てんくうとうぼう　せいかいそう",
-   "minCharge": 6600,
+   "minCharge": 7150,
    "reviewAverage": 4.39,
    "reviewCount": 649,
    "access": "ＪＲ別府駅～徒歩１5分／別府ＩＣ～お車で１５分",
