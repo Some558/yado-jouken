@@ -9,7 +9,7 @@
   "label": "箱根",
   "officialName": "箱根"
  },
- "dataAsOf": "2026-12-10",
+ "dataAsOf": "2026-12-11",
  "detection": {
   "type": "facility"
  },
@@ -22,7 +22,7 @@
    "label": "当サイト掲載施設(人気上位)数"
   },
   "minPrice": 6000,
-  "medianPrice": 13750,
+  "medianPrice": 13464,
   "reviewAvgMean": 4.38,
   "pricedCount": 65
  },
@@ -116,7 +116,7 @@
    "hotelNo": 165555,
    "name": "雪月花別邸　翠雲（共立リゾート）",
    "kana": "せつげっかべってい　すいうん",
-   "minCharge": 27500,
+   "minCharge": 26400,
    "reviewAverage": 4.75,
    "reviewCount": 923,
    "access": "箱根登山鉄道、強羅駅より徒歩7分。ケーブルカー「公園下」より徒歩1分。",

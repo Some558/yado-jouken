@@ -9,7 +9,7 @@
   "label": "熱海",
   "officialName": "熱海"
  },
- "dataAsOf": "2026-12-10",
+ "dataAsOf": "2026-12-11",
  "detection": {
   "type": "facility"
  },
@@ -21,10 +21,10 @@
    "value": 90,
    "label": "当サイト掲載施設(人気上位)数"
   },
-  "minPrice": 3200,
-  "medianPrice": 10945,
+  "minPrice": 2500,
+  "medianPrice": 11000,
   "reviewAvgMean": 4.24,
-  "pricedCount": 34
+  "pricedCount": 35
  },
  "hotels": [
   {
@@ -184,7 +184,7 @@
    "hotelNo": 142952,
    "name": "ホテルグランバッハ熱海クレッシェンド",
    "kana": "ほてるぐらんばっはあたみくれっしぇんど",
-   "minCharge": 37125,
+   "minCharge": 36300,
    "reviewAverage": 4.52,
    "reviewCount": 85,
    "access": "ＪＲ熱海駅よりお車にて約１５分  タクシーで１,５００円程度　　　改装　：2024年8月1日リニューアルOPEN",
@@ -201,7 +201,7 @@
    "hotelNo": 196679,
    "name": "ラビスタ熱海テラス（共立リゾート）",
    "kana": "らびすたあたみてらす",
-   "minCharge": 12500,
+   "minCharge": 12900,
    "reviewAverage": 4.49,
    "reviewCount": 304,
    "access": "JR熱海駅より徒歩8分",
@@ -286,7 +286,7 @@
    "hotelNo": 5417,
    "name": "ホテルニューアカオ",
    "kana": "ほてるにゅーあかお",
-   "minCharge": null,
+   "minCharge": 14000,
    "reviewAverage": 4.3,
    "reviewCount": 3813,
    "access": "宿泊棟によりフロントが異なります。【ホライゾン】⇒ホライゾン・ウイング【オーシャン】⇒オーシャン・ウイング",
@@ -303,7 +303,7 @@
    "hotelNo": 198719,
    "name": "ヴィラージュ熱海",
    "kana": "ヴぃらーじゅあたみ",
-   "minCharge": 14193,
+   "minCharge": 13788,
    "reviewAverage": 4.24,
    "reviewCount": 173,
    "access": "【JR】東海道線「熱海駅」徒歩14分、【JR】伊東線「来宮駅」徒歩12分",

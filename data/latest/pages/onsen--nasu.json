@@ -9,7 +9,7 @@
   "label": "那須",
   "officialName": "那須・板室・黒磯"
  },
- "dataAsOf": "2026-12-10",
+ "dataAsOf": "2026-12-11",
  "detection": {
   "type": "vacant",
   "checkinDate": "2026-12-05",
@@ -24,7 +24,7 @@
    "label": "那須・板室・黒磯エリアの掲載施設数"
   },
   "minPrice": 2110,
-  "medianPrice": 10695,
+  "medianPrice": 10500,
   "reviewAvgMean": 4.38,
   "pricedCount": 47
  },
@@ -254,7 +254,7 @@
    "hotelNo": 167732,
    "name": "ホテル四季の館那須",
    "kana": "ほてるしきのやかたなす",
-   "minCharge": 11445,
+   "minCharge": 6195,
    "reviewAverage": 4.58,
    "reviewCount": 91,
    "access": "【お車】東北自動車道 那須ICより10分、【電車】東北新幹線 那須塩原駅より無料送迎バスにて30分（要予約）",

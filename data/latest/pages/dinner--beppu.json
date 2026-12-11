@@ -9,7 +9,7 @@
   "label": "別府",
   "officialName": "別府・日出"
  },
- "dataAsOf": "2026-12-10",
+ "dataAsOf": "2026-12-11",
  "detection": {
   "type": "vacant",
   "checkinDate": "2026-12-05",
@@ -26,7 +26,7 @@
   "minPrice": 2550,
   "medianPrice": 7700,
   "reviewAvgMean": 4.26,
-  "pricedCount": 28
+  "pricedCount": 29
  },
  "hotels": [
   {
@@ -135,7 +135,7 @@
    "hotelNo": 135400,
    "name": "別府鉄輪温泉　和の宿　夢月（なごみのやど　むつき）",
    "kana": "べっぷかんなわおんせん　なごみのやど　むつき",
-   "minCharge": null,
+   "minCharge": 8000,
    "reviewAverage": 4.49,
    "reviewCount": 802,
    "access": "大分空港からバスで約１時間　別府インターから車で３分　別府駅から車で１５分",

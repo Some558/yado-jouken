@@ -9,7 +9,7 @@
   "label": "熱海",
   "officialName": "熱海"
  },
- "dataAsOf": "2026-12-10",
+ "dataAsOf": "2026-12-11",
  "detection": {
   "type": "vacant",
   "checkinDate": "2026-12-05",
@@ -23,10 +23,10 @@
    "value": 279,
    "label": "熱海エリアの掲載施設数"
   },
-  "minPrice": 3200,
-  "medianPrice": 10900,
+  "minPrice": 2500,
+  "medianPrice": 10950,
   "reviewAvgMean": 4.26,
-  "pricedCount": 55
+  "pricedCount": 56
  },
  "hotels": [
   {
@@ -214,7 +214,7 @@
    "reviewUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FRmfmX%2F%3Ff_hotel_no%3D7666",
    "thumbnail": "https://img.travel.rakuten.co.jp/HIMG/90/7666.jpg",
    "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/7666/7666.jpg",
-   "special": "【旅館甲子園優勝の宿】12/9〜12/12空室わずか！海と夜景を望む温泉宿【基本お部屋食】"
+   "special": "【旅館甲子園優勝の宿】12/13〜14空室わずか！海と夜景を望む温泉宿【基本お部屋食】"
   },
   {
    "hotelNo": 1854,
@@ -237,7 +237,7 @@
    "hotelNo": 142952,
    "name": "ホテルグランバッハ熱海クレッシェンド",
    "kana": "ほてるぐらんばっはあたみくれっしぇんど",
-   "minCharge": 37125,
+   "minCharge": 36300,
    "reviewAverage": 4.52,
    "reviewCount": 85,
    "access": "ＪＲ熱海駅よりお車にて約１５分  タクシーで１,５００円程度　　　改装　：2024年8月1日リニューアルOPEN",
@@ -288,7 +288,7 @@
    "hotelNo": 1970,
    "name": "源泉湯宿　大成館（ＴＡＩＳＥＩＫＡＮ）",
    "kana": "たいせいかん",
-   "minCharge": 9230,
+   "minCharge": 8000,
    "reviewAverage": 4.45,
    "reviewCount": 640,
    "access": "電車：ＪＲ熱海駅から３駅目（約１５分）〜ＪＲ伊東線・網代駅徒歩３分　／　車：熱海中心地から約１５分",

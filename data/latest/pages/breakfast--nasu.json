@@ -9,7 +9,7 @@
   "label": "那須",
   "officialName": "那須・板室・黒磯"
  },
- "dataAsOf": "2026-12-10",
+ "dataAsOf": "2026-12-11",
  "detection": {
   "type": "vacant",
   "checkinDate": "2026-12-05",
@@ -24,7 +24,7 @@
    "label": "那須・板室・黒磯エリアの掲載施設数"
   },
   "minPrice": 1690,
-  "medianPrice": 8500,
+  "medianPrice": 8400,
   "reviewAvgMean": 4.39,
   "pricedCount": 71
  },
@@ -353,21 +353,21 @@
    "special": "ペンションタムは楽しさいっぱいの宿です！"
   },
   {
-   "hotelNo": 198714,
-   "name": "那須りんどう湖ファミリー牧場グランピング＆ヴィラ",
-   "kana": "なすりんどうこふぁみりーぼくじょうぐらんぴんぐあんどヴぃら",
-   "minCharge": 8940,
+   "hotelNo": 167732,
+   "name": "ホテル四季の館那須",
+   "kana": "ほてるしきのやかたなす",
+   "minCharge": 6195,
    "reviewAverage": 4.58,
-   "reviewCount": 45,
-   "access": "車：那須ICから10分那須塩原駅から約30分黒磯駅から約20分　土日予約制バス、関東バス：約40分",
+   "reviewCount": 91,
+   "access": "【お車】東北自動車道 那須ICより10分、【電車】東北新幹線 那須塩原駅より無料送迎バスにて30分（要予約）",
    "address1": "栃木県",
-   "address2": "那須郡那須町高久丙414-2",
-   "infoUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D198714",
-   "planUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FcHNRi%2F%3Ff_no%3D198714%26f_flg%3DPLAN",
-   "reviewUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FRmfmX%2F%3Ff_hotel_no%3D198714",
-   "thumbnail": "https://img.travel.rakuten.co.jp/HIMG/90/198714.jpg",
-   "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/198714/198714.jpg",
-   "special": "那須高原唯一の湖「りんどう湖」と大自然や那須連山を望む抜群の景観の中で非日常の世界をご体感ください。"
+   "address2": "那須郡那須町高久丙1179-2",
+   "infoUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D167732",
+   "planUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FcHNRi%2F%3Ff_no%3D167732%26f_flg%3DPLAN",
+   "reviewUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FRmfmX%2F%3Ff_hotel_no%3D167732",
+   "thumbnail": "https://img.travel.rakuten.co.jp/HIMG/90/167732.jpg",
+   "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/167732/167732.jpg",
+   "special": "森の中に佇む隠れ家のような離れ宿。源泉かけ流しの湯、旬の食材を活かした本格フレンチをご堪能ください。"
   }
  ],
  "listedMatchCount": 71

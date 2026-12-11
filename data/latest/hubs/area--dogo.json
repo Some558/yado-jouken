@@ -4,7 +4,7 @@
   "label": "道後",
   "officialName": "松山・道後"
  },
- "dataAsOf": "2026-12-10",
+ "dataAsOf": "2026-12-11",
  "recordCount": 182,
  "conditions": [
   {
@@ -102,7 +102,7 @@
    "hotelNo": 166206,
    "name": "道後温泉　八千代",
    "kana": "どうごおんせん　やちよ",
-   "minCharge": 23100,
+   "minCharge": 27500,
    "reviewAverage": 4.8,
    "reviewCount": 544,
    "access": "道後温泉駅より徒歩にて約5分 松山空港から車で35分！",
@@ -1233,7 +1233,7 @@
    "hotelNo": 168297,
    "name": "ホテルたいよう農園　二番町",
    "kana": "たいようのうえん　にばんちょう",
-   "minCharge": 4000,
+   "minCharge": 5000,
    "reviewAverage": 4.17,
    "reviewCount": 1020,
    "access": "大街道駅から徒歩６分／松山ICから車で１５分／JR松山駅から車で１３分／コンビニ飲食店すぐ",
@@ -1727,7 +1727,7 @@
    "hotelNo": 7520,
    "name": "道後温泉　ホテルルナパーク",
    "kana": "どうごおんせん　るなぱーく",
-   "minCharge": 9817,
+   "minCharge": 7700,
    "reviewAverage": 3.88,
    "reviewCount": 669,
    "access": "JR松山駅から私鉄乗り継ぎ伊予鉄道後温泉駅下車、徒歩5分。",

@@ -9,7 +9,7 @@
   "label": "軽井沢",
   "officialName": "軽井沢・佐久・小諸"
  },
- "dataAsOf": "2026-12-10",
+ "dataAsOf": "2026-12-11",
  "detection": {
   "type": "vacant",
   "checkinDate": "2026-12-05",
@@ -17,10 +17,10 @@
  },
  "stats": {
   "matchCount": 135,
-  "matchRate": 47.5,
+  "matchRate": 47.7,
   "denominator": {
    "type": "area_total",
-   "value": 284,
+   "value": 283,
    "label": "軽井沢・佐久・小諸エリアの掲載施設数"
   },
   "minPrice": 2915,

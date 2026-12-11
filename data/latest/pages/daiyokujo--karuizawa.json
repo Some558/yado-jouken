@@ -9,7 +9,7 @@
   "label": "軽井沢",
   "officialName": "軽井沢・佐久・小諸"
  },
- "dataAsOf": "2026-12-10",
+ "dataAsOf": "2026-12-11",
  "detection": {
   "type": "vacant",
   "checkinDate": "2026-12-05",
@@ -20,10 +20,10 @@
   "matchRate": 15.5,
   "denominator": {
    "type": "area_total",
-   "value": 284,
+   "value": 283,
    "label": "軽井沢・佐久・小諸エリアの掲載施設数"
   },
-  "minPrice": 4500,
+  "minPrice": 4250,
   "medianPrice": 9845,
   "reviewAvgMean": 4.31,
   "pricedCount": 34
@@ -288,7 +288,7 @@
    "hotelNo": 181343,
    "name": "軽井沢プリンスホテル　イースト",
    "kana": "かるいざわぷりんすほてるいーすと",
-   "minCharge": 16273,
+   "minCharge": 18373,
    "reviewAverage": 4.4,
    "reviewCount": 247,
    "access": "軽井沢駅南口より8：00～21：00時の間、約30分間隔にて無料シャトルバスを随時運行☆",

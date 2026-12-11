@@ -3,7 +3,7 @@
   "slug": "dinner",
   "label": "夕食付きプラン"
  },
- "dataAsOf": "2026-12-10",
+ "dataAsOf": "2026-12-11",
  "areas": [
   {
    "area": {
@@ -27,7 +27,7 @@
    "slug": "dinner--kusatsu",
    "matchCount": 32,
    "matchRate": 20.4,
-   "minPrice": 5600,
+   "minPrice": 6000,
    "medianPrice": 13289,
    "reviewAvgMean": 4.4
   },
@@ -40,8 +40,8 @@
    "slug": "dinner--atami",
    "matchCount": 66,
    "matchRate": 23.7,
-   "minPrice": 3200,
-   "medianPrice": 10900,
+   "minPrice": 2500,
+   "medianPrice": 10950,
    "reviewAvgMean": 4.28
   },
   {
@@ -67,7 +67,7 @@
    "matchCount": 26,
    "matchRate": 8.0,
    "minPrice": 10080,
-   "medianPrice": 24590,
+   "medianPrice": 20602,
    "reviewAvgMean": 4.55
   },
   {
@@ -106,7 +106,7 @@
    "matchCount": 103,
    "matchRate": 29.0,
    "minPrice": 1690,
-   "medianPrice": 9325,
+   "medianPrice": 9120,
    "reviewAvgMean": 4.43
   },
   {
@@ -117,7 +117,7 @@
    },
    "slug": "dinner--karuizawa",
    "matchCount": 69,
-   "matchRate": 24.3,
+   "matchRate": 24.4,
    "minPrice": 2915,
    "medianPrice": 10100,
    "reviewAvgMean": 4.44

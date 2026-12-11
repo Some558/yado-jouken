@@ -9,7 +9,7 @@
   "label": "由布院",
   "officialName": "湯布院・湯平"
  },
- "dataAsOf": "2026-12-10",
+ "dataAsOf": "2026-12-11",
  "detection": {
   "type": "vacant",
   "checkinDate": "2026-12-05",
@@ -24,9 +24,9 @@
    "label": "湯布院・湯平エリアの掲載施設数"
   },
   "minPrice": 4896,
-  "medianPrice": 18700,
+  "medianPrice": 15950,
   "reviewAvgMean": 4.55,
-  "pricedCount": 23
+  "pricedCount": 25
  },
  "hotels": [
   {
@@ -67,7 +67,7 @@
    "hotelNo": 198450,
    "name": "ＨＯＴＥＬ　ＭＯＤＡ",
    "kana": "ほてる もだ",
-   "minCharge": 36800,
+   "minCharge": 31100,
    "reviewAverage": 4.88,
    "reviewCount": 8,
    "access": "JR久大本線「由布院駅」から徒歩約30分～40分、またはタクシーで約5～10分。",
@@ -186,7 +186,7 @@
    "hotelNo": 198983,
    "name": "エンゼルグランヴィラ由布院（旧ときリゾート由布院別邸）",
    "kana": "えんぜるぐらんヴぃらゆふいん",
-   "minCharge": 13942,
+   "minCharge": 14932,
    "reviewAverage": 4.68,
    "reviewCount": 40,
    "access": "大分空港より車にて約５０分　JR由布院駅から車にて1０分　大分自動車道湯布院ＩＣより３分",
@@ -288,7 +288,7 @@
    "hotelNo": 41833,
    "name": "由布院温泉　山荘　四季庵",
    "kana": "ゆふいんおんせん　さんそう　しきあん",
-   "minCharge": null,
+   "minCharge": 15400,
    "reviewAverage": 4.49,
    "reviewCount": 762,
    "access": "湯布院駅より車で１５分／湯布院ＩＣより車で２５分",
