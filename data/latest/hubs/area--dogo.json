@@ -4,7 +4,7 @@
   "label": "道後",
   "officialName": "松山・道後"
  },
- "dataAsOf": "2026-12-11",
+ "dataAsOf": "2026-12-12",
  "recordCount": 182,
  "conditions": [
   {
@@ -307,7 +307,7 @@
    "hotelNo": 13429,
    "name": "道後温泉　大和屋本店",
    "kana": "どうごおんせん　やまとやほんてん",
-   "minCharge": 15369,
+   "minCharge": 18785,
    "reviewAverage": 4.59,
    "reviewCount": 2411,
    "access": "ＪＲ『松山駅』より車で約20分・松山ＩＣより車で約２０分／松山空港より車で約３０分",
@@ -519,7 +519,7 @@
    "hotelNo": 80639,
    "name": "東道後のそらともり",
    "kana": "ひがしどうごのそらともり",
-   "minCharge": 13200,
+   "minCharge": 14300,
    "reviewAverage": 4.49,
    "reviewCount": 739,
    "access": "伊予鉄バス１０番線「日尾公園前」バス停から徒歩０分／伊予鉄・郊外電車横河原線「久米駅」より徒歩３分",
@@ -1009,7 +1009,7 @@
    "hotelNo": 180563,
    "name": "コンフォートホテル松山",
    "kana": "こんふぉーとほてる　まつやま",
-   "minCharge": 4350,
+   "minCharge": 3950,
    "reviewAverage": 4.22,
    "reviewCount": 1328,
    "access": "伊予鉄「松山市駅」徒歩約４分◆松山空港リムジンバス約30分◆松山自動車道「松山IC」車約20分◆",
@@ -1190,28 +1190,10 @@
    "conditions": []
   },
   {
-   "hotelNo": 68295,
-   "name": "スマイルホテル松山",
-   "kana": "すまいるほてるまつやま　",
-   "minCharge": 2500,
-   "reviewAverage": 4.17,
-   "reviewCount": 2028,
-   "access": "ＪＲ松山駅より市電約15分。「勝山町電停」より徒歩1分。松山空港よりリムジンバスで約30分。",
-   "address1": "愛媛県",
-   "address2": "松山市勝山町1-18-1",
-   "infoUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D68295",
-   "planUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FcHNRi%2F%3Ff_no%3D68295%26f_flg%3DPLAN",
-   "reviewUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FRmfmX%2F%3Ff_hotel_no%3D68295",
-   "thumbnail": "https://img.travel.rakuten.co.jp/HIMG/90/68295.jpg",
-   "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/68295/68295.jpg",
-   "special": "国道１１号線に面し道後温泉まで市電で約１０分、松山城・大街道にも近くビジネス・観光の拠点に最適♪",
-   "conditions": []
-  },
-  {
    "hotelNo": 166482,
    "name": "ホテルたいよう農園　松山古三津",
    "kana": "たいようのうえん　まつやまふるみつ",
-   "minCharge": 3000,
+   "minCharge": 2000,
    "reviewAverage": 4.17,
    "reviewCount": 644,
    "access": "松山空港より車10分／ＪＲ松山駅より車15分／松山観光港より車10分／ＪＲ三津浜駅より徒歩10分／松山ＩＣより車30分",
@@ -1228,6 +1210,24 @@
     "breakfast",
     "dinner"
    ]
+  },
+  {
+   "hotelNo": 68295,
+   "name": "スマイルホテル松山",
+   "kana": "すまいるほてるまつやま　",
+   "minCharge": 2500,
+   "reviewAverage": 4.17,
+   "reviewCount": 2028,
+   "access": "ＪＲ松山駅より市電約15分。「勝山町電停」より徒歩1分。松山空港よりリムジンバスで約30分。",
+   "address1": "愛媛県",
+   "address2": "松山市勝山町1-18-1",
+   "infoUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D68295",
+   "planUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FcHNRi%2F%3Ff_no%3D68295%26f_flg%3DPLAN",
+   "reviewUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FRmfmX%2F%3Ff_hotel_no%3D68295",
+   "thumbnail": "https://img.travel.rakuten.co.jp/HIMG/90/68295.jpg",
+   "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/68295/68295.jpg",
+   "special": "国道１１号線に面し道後温泉まで市電で約１０分、松山城・大街道にも近くビジネス・観光の拠点に最適♪",
+   "conditions": []
   },
   {
    "hotelNo": 168297,

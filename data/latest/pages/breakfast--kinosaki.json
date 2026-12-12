@@ -9,7 +9,7 @@
   "label": "城崎",
   "officialName": "城崎温泉・豊岡・出石・神鍋"
  },
- "dataAsOf": "2026-12-11",
+ "dataAsOf": "2026-12-12",
  "detection": {
   "type": "vacant",
   "checkinDate": "2026-12-05",
@@ -24,7 +24,7 @@
    "label": "城崎温泉・豊岡・出石・神鍋エリアの掲載施設数"
   },
   "minPrice": 3900,
-  "medianPrice": 9900,
+  "medianPrice": 9669,
   "reviewAvgMean": 4.35,
   "pricedCount": 26
  },
@@ -288,7 +288,7 @@
    "hotelNo": 147633,
    "name": "あつみ旅苑",
    "kana": "あつみりょえん",
-   "minCharge": 10450,
+   "minCharge": 9350,
    "reviewAverage": 4.17,
    "reviewCount": 36,
    "access": "城崎温泉駅よりお車にて約７分",

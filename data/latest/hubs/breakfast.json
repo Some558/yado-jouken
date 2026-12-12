@@ -3,7 +3,7 @@
   "slug": "breakfast",
   "label": "朝食付きプラン"
  },
- "dataAsOf": "2026-12-11",
+ "dataAsOf": "2026-12-12",
  "areas": [
   {
    "area": {
@@ -80,7 +80,7 @@
    "matchCount": 41,
    "matchRate": 25.6,
    "minPrice": 3900,
-   "medianPrice": 9900,
+   "medianPrice": 9669,
    "reviewAvgMean": 4.35
   },
   {
@@ -106,7 +106,7 @@
    "matchCount": 111,
    "matchRate": 31.3,
    "minPrice": 1690,
-   "medianPrice": 8400,
+   "medianPrice": 8500,
    "reviewAvgMean": 4.39
   },
   {

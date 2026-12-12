@@ -9,7 +9,7 @@
   "label": "由布院",
   "officialName": "湯布院・湯平"
  },
- "dataAsOf": "2026-12-11",
+ "dataAsOf": "2026-12-12",
  "detection": {
   "type": "facility"
  },
@@ -21,7 +21,7 @@
    "value": 90,
    "label": "当サイト掲載施設(人気上位)数"
   },
-  "minPrice": 9000,
+  "minPrice": 8800,
   "medianPrice": 11400,
   "reviewAvgMean": 4.44,
   "pricedCount": 9
@@ -116,7 +116,7 @@
    "hotelNo": 1678,
    "name": "由布院温泉　ゆふいん山水館",
    "kana": "ゆふいんおんせん　ゆふいんさんすいかん",
-   "minCharge": 11000,
+   "minCharge": 8800,
    "reviewAverage": 4.34,
    "reviewCount": 928,
    "access": "ＪＲ由布院駅より徒歩約８分。大分自動車道湯布院ＩＣより車で約１５分。",

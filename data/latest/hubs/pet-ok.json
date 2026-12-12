@@ -3,7 +3,7 @@
   "slug": "pet-ok",
   "label": "ペット同宿可"
  },
- "dataAsOf": "2026-12-11",
+ "dataAsOf": "2026-12-12",
  "areas": [
   {
    "area": {
@@ -15,7 +15,7 @@
    "matchCount": 14,
    "matchRate": 15.6,
    "minPrice": 4800,
-   "medianPrice": 8400,
+   "medianPrice": 8000,
    "reviewAvgMean": 4.21
   },
   {
@@ -106,7 +106,7 @@
    "matchCount": 24,
    "matchRate": 26.7,
    "minPrice": 1690,
-   "medianPrice": 7782,
+   "medianPrice": 8525,
    "reviewAvgMean": 4.42
   },
   {

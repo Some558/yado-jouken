@@ -3,7 +3,7 @@
   "slug": "rotenburo",
   "label": "露天風呂"
  },
- "dataAsOf": "2026-12-11",
+ "dataAsOf": "2026-12-12",
  "areas": [
   {
    "area": {
@@ -53,7 +53,7 @@
    "slug": "rotenburo--beppu",
    "matchCount": 57,
    "matchRate": 63.3,
-   "minPrice": 3000,
+   "minPrice": 1250,
    "medianPrice": 10400,
    "reviewAvgMean": 4.37
   },

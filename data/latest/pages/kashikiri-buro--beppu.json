@@ -9,7 +9,7 @@
   "label": "別府",
   "officialName": "別府・日出"
  },
- "dataAsOf": "2026-12-11",
+ "dataAsOf": "2026-12-12",
  "detection": {
   "type": "facility"
  },
@@ -21,7 +21,7 @@
    "value": 90,
    "label": "当サイト掲載施設(人気上位)数"
   },
-  "minPrice": 2500,
+  "minPrice": 1250,
   "medianPrice": 10400,
   "reviewAvgMean": 4.42,
   "pricedCount": 35
@@ -320,7 +320,7 @@
    "hotelNo": 28628,
    "name": "別府温泉　天空湯房　清海荘",
    "kana": "べっぷおんせん　てんくうとうぼう　せいかいそう",
-   "minCharge": 7700,
+   "minCharge": 1250,
    "reviewAverage": 4.39,
    "reviewCount": 649,
    "access": "ＪＲ別府駅～徒歩１5分／別府ＩＣ～お車で１５分",
@@ -337,7 +337,7 @@
    "hotelNo": 683,
    "name": "別府温泉　野上本館",
    "kana": "べっぷおんせん　のがみほんかん",
-   "minCharge": 3344,
+   "minCharge": 2821,
    "reviewAverage": 4.38,
    "reviewCount": 1401,
    "access": "ＪＲ＝別府駅下車、徒歩８分。大分空港から＝空港特急バス「別府北浜」下車、徒歩３分。",

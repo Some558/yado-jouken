@@ -3,7 +3,7 @@
   "slug": "dinner",
   "label": "夕食付きプラン"
  },
- "dataAsOf": "2026-12-11",
+ "dataAsOf": "2026-12-12",
  "areas": [
   {
    "area": {
@@ -131,7 +131,7 @@
    "slug": "dinner--dogo",
    "matchCount": 17,
    "matchRate": 9.3,
-   "minPrice": 3000,
+   "minPrice": 2000,
    "medianPrice": 5315,
    "reviewAvgMean": 4.22
   }
