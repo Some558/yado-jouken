@@ -3,7 +3,7 @@
   "slug": "dinner",
   "label": "夕食付きプラン"
  },
- "dataAsOf": "2026-12-12",
+ "dataAsOf": "2026-12-13",
  "areas": [
   {
    "area": {
@@ -12,11 +12,11 @@
     "officialName": "箱根"
    },
    "slug": "dinner--hakone",
-   "matchCount": 68,
-   "matchRate": 18.4,
+   "matchCount": 103,
+   "matchRate": 27.8,
    "minPrice": 4800,
-   "medianPrice": 11800,
-   "reviewAvgMean": 4.36
+   "medianPrice": 11650,
+   "reviewAvgMean": 4.32
   },
   {
    "area": {
@@ -25,11 +25,11 @@
     "officialName": "草津温泉・白根"
    },
    "slug": "dinner--kusatsu",
-   "matchCount": 32,
-   "matchRate": 20.4,
-   "minPrice": 6000,
-   "medianPrice": 13289,
-   "reviewAvgMean": 4.4
+   "matchCount": 43,
+   "matchRate": 27.4,
+   "minPrice": 5061,
+   "medianPrice": 12107,
+   "reviewAvgMean": 4.42
   },
   {
    "area": {
@@ -38,11 +38,11 @@
     "officialName": "熱海"
    },
    "slug": "dinner--atami",
-   "matchCount": 66,
-   "matchRate": 23.7,
+   "matchCount": 59,
+   "matchRate": 21.1,
    "minPrice": 2500,
-   "medianPrice": 10950,
-   "reviewAvgMean": 4.28
+   "medianPrice": 10500,
+   "reviewAvgMean": 4.29
   },
   {
    "area": {
@@ -51,11 +51,11 @@
     "officialName": "別府・日出"
    },
    "slug": "dinner--beppu",
-   "matchCount": 34,
-   "matchRate": 12.8,
+   "matchCount": 36,
+   "matchRate": 13.5,
    "minPrice": 2550,
    "medianPrice": 7700,
-   "reviewAvgMean": 4.26
+   "reviewAvgMean": 4.27
   },
   {
    "area": {
@@ -64,11 +64,11 @@
     "officialName": "湯布院・湯平"
    },
    "slug": "dinner--yufuin",
-   "matchCount": 26,
-   "matchRate": 8.0,
-   "minPrice": 10080,
-   "medianPrice": 20602,
-   "reviewAvgMean": 4.55
+   "matchCount": 45,
+   "matchRate": 13.9,
+   "minPrice": 8800,
+   "medianPrice": 21050,
+   "reviewAvgMean": 4.46
   },
   {
    "area": {
@@ -77,11 +77,11 @@
     "officialName": "城崎温泉・豊岡・出石・神鍋"
    },
    "slug": "dinner--kinosaki",
-   "matchCount": 38,
-   "matchRate": 23.8,
+   "matchCount": 54,
+   "matchRate": 33.8,
    "minPrice": 3900,
-   "medianPrice": 9900,
-   "reviewAvgMean": 4.36
+   "medianPrice": 14000,
+   "reviewAvgMean": 4.34
   },
   {
    "area": {
@@ -94,7 +94,7 @@
    "matchRate": 29.2,
    "minPrice": 5000,
    "medianPrice": 8800,
-   "reviewAvgMean": 4.16
+   "reviewAvgMean": 4.1
   },
   {
    "area": {
@@ -103,11 +103,11 @@
     "officialName": "那須・板室・黒磯"
    },
    "slug": "dinner--nasu",
-   "matchCount": 103,
-   "matchRate": 29.0,
-   "minPrice": 1690,
-   "medianPrice": 9120,
-   "reviewAvgMean": 4.43
+   "matchCount": 107,
+   "matchRate": 30.1,
+   "minPrice": 2110,
+   "medianPrice": 8940,
+   "reviewAvgMean": 4.44
   },
   {
    "area": {
@@ -116,11 +116,11 @@
     "officialName": "軽井沢・佐久・小諸"
    },
    "slug": "dinner--karuizawa",
-   "matchCount": 69,
-   "matchRate": 24.4,
+   "matchCount": 60,
+   "matchRate": 21.2,
    "minPrice": 2915,
-   "medianPrice": 10100,
-   "reviewAvgMean": 4.44
+   "medianPrice": 11215,
+   "reviewAvgMean": 4.43
   },
   {
    "area": {
@@ -129,11 +129,11 @@
     "officialName": "松山・道後"
    },
    "slug": "dinner--dogo",
-   "matchCount": 17,
-   "matchRate": 9.3,
-   "minPrice": 2000,
-   "medianPrice": 5315,
-   "reviewAvgMean": 4.22
+   "matchCount": 27,
+   "matchRate": 14.8,
+   "minPrice": 3000,
+   "medianPrice": 8325,
+   "reviewAvgMean": 4.35
   }
  ]
 }

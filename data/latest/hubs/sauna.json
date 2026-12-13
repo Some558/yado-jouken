@@ -3,7 +3,7 @@
   "slug": "sauna",
   "label": "サウナ"
  },
- "dataAsOf": "2026-12-12",
+ "dataAsOf": "2026-12-13",
  "areas": [
   {
    "area": {
@@ -12,11 +12,11 @@
     "officialName": "箱根"
    },
    "slug": "sauna--hakone",
-   "matchCount": 40,
-   "matchRate": 44.4,
+   "matchCount": 41,
+   "matchRate": 45.6,
    "minPrice": 6000,
-   "medianPrice": 14025,
-   "reviewAvgMean": 4.36
+   "medianPrice": 13750,
+   "reviewAvgMean": 4.37
   },
   {
    "area": {
@@ -25,10 +25,10 @@
     "officialName": "草津温泉・白根"
    },
    "slug": "sauna--kusatsu",
-   "matchCount": 14,
-   "matchRate": 15.6,
-   "minPrice": 3516,
-   "medianPrice": 12100,
+   "matchCount": 15,
+   "matchRate": 16.7,
+   "minPrice": 4753,
+   "medianPrice": 11000,
    "reviewAvgMean": 4.35
   },
   {
@@ -42,7 +42,7 @@
    "matchRate": 38.9,
    "minPrice": 2500,
    "medianPrice": 11000,
-   "reviewAvgMean": 4.24
+   "reviewAvgMean": 4.25
   },
   {
    "area": {
@@ -51,11 +51,11 @@
     "officialName": "別府・日出"
    },
    "slug": "sauna--beppu",
-   "matchCount": 26,
-   "matchRate": 28.9,
+   "matchCount": 27,
+   "matchRate": 30.0,
    "minPrice": 2500,
-   "medianPrice": 9600,
-   "reviewAvgMean": 4.37
+   "medianPrice": 8800,
+   "reviewAvgMean": 4.32
   },
   {
    "area": {
@@ -68,7 +68,7 @@
    "matchRate": 10.0,
    "minPrice": 8800,
    "medianPrice": 11400,
-   "reviewAvgMean": 4.44
+   "reviewAvgMean": 4.45
   },
   {
    "area": {

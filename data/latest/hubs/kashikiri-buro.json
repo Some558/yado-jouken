@@ -3,7 +3,7 @@
   "slug": "kashikiri-buro",
   "label": "貸切風呂・家族風呂"
  },
- "dataAsOf": "2026-12-12",
+ "dataAsOf": "2026-12-13",
  "areas": [
   {
    "area": {
@@ -25,10 +25,10 @@
     "officialName": "草津温泉・白根"
    },
    "slug": "kashikiri-buro--kusatsu",
-   "matchCount": 37,
-   "matchRate": 41.1,
+   "matchCount": 38,
+   "matchRate": 42.2,
    "minPrice": 5000,
-   "medianPrice": 11900,
+   "medianPrice": 11697,
    "reviewAvgMean": 4.44
   },
   {
@@ -53,9 +53,9 @@
    "slug": "kashikiri-buro--beppu",
    "matchCount": 35,
    "matchRate": 38.9,
-   "minPrice": 1250,
-   "medianPrice": 10400,
-   "reviewAvgMean": 4.42
+   "minPrice": 2500,
+   "medianPrice": 9900,
+   "reviewAvgMean": 4.43
   },
   {
    "area": {
@@ -64,11 +64,11 @@
     "officialName": "湯布院・湯平"
    },
    "slug": "kashikiri-buro--yufuin",
-   "matchCount": 36,
-   "matchRate": 40.0,
+   "matchCount": 37,
+   "matchRate": 41.1,
    "minPrice": 4896,
-   "medianPrice": 17975,
-   "reviewAvgMean": 4.39
+   "medianPrice": 17800,
+   "reviewAvgMean": 4.38
   },
   {
    "area": {
@@ -80,8 +80,8 @@
    "matchCount": 41,
    "matchRate": 45.6,
    "minPrice": 6000,
-   "medianPrice": 17600,
-   "reviewAvgMean": 4.45
+   "medianPrice": 17050,
+   "reviewAvgMean": 4.46
   },
   {
    "area": {
@@ -93,7 +93,7 @@
    "matchCount": 20,
    "matchRate": 27.8,
    "minPrice": 5600,
-   "medianPrice": 9900,
+   "medianPrice": 9350,
    "reviewAvgMean": 4.33
   },
   {
@@ -103,11 +103,11 @@
     "officialName": "那須・板室・黒磯"
    },
    "slug": "kashikiri-buro--nasu",
-   "matchCount": 27,
-   "matchRate": 30.0,
+   "matchCount": 29,
+   "matchRate": 32.2,
    "minPrice": 1690,
-   "medianPrice": 9900,
-   "reviewAvgMean": 4.49
+   "medianPrice": 11000,
+   "reviewAvgMean": 4.53
   },
   {
    "area": {
@@ -116,9 +116,9 @@
     "officialName": "軽井沢・佐久・小諸"
    },
    "slug": "kashikiri-buro--karuizawa",
-   "matchCount": 7,
-   "matchRate": 7.8,
-   "minPrice": 8250,
+   "matchCount": 9,
+   "matchRate": 10.0,
+   "minPrice": 6500,
    "medianPrice": 10000,
    "reviewAvgMean": 4.41
   },
@@ -133,7 +133,7 @@
    "matchRate": 13.3,
    "minPrice": 3500,
    "medianPrice": 9295,
-   "reviewAvgMean": 4.48
+   "reviewAvgMean": 4.47
   }
  ]
 }

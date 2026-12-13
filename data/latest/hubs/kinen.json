@@ -3,7 +3,7 @@
   "slug": "kinen",
   "label": "禁煙ルーム"
  },
- "dataAsOf": "2026-12-12",
+ "dataAsOf": "2026-12-13",
  "areas": [
   {
    "area": {
@@ -12,11 +12,11 @@
     "officialName": "箱根"
    },
    "slug": "kinen--hakone",
-   "matchCount": 114,
-   "matchRate": 30.8,
+   "matchCount": 166,
+   "matchRate": 44.9,
    "minPrice": 4800,
-   "medianPrice": 12100,
-   "reviewAvgMean": 4.39
+   "medianPrice": 11800,
+   "reviewAvgMean": 4.33
   },
   {
    "area": {
@@ -25,11 +25,11 @@
     "officialName": "草津温泉・白根"
    },
    "slug": "kinen--kusatsu",
-   "matchCount": 56,
-   "matchRate": 35.7,
-   "minPrice": 3516,
-   "medianPrice": 9900,
-   "reviewAvgMean": 4.35
+   "matchCount": 62,
+   "matchRate": 39.5,
+   "minPrice": 4753,
+   "medianPrice": 11000,
+   "reviewAvgMean": 4.39
   },
   {
    "area": {
@@ -38,10 +38,10 @@
     "officialName": "熱海"
    },
    "slug": "kinen--atami",
-   "matchCount": 114,
-   "matchRate": 40.9,
+   "matchCount": 107,
+   "matchRate": 38.4,
    "minPrice": 2500,
-   "medianPrice": 11000,
+   "medianPrice": 10500,
    "reviewAvgMean": 4.3
   },
   {
@@ -53,9 +53,9 @@
    "slug": "kinen--beppu",
    "matchCount": 65,
    "matchRate": 24.4,
-   "minPrice": 2300,
-   "medianPrice": 7700,
-   "reviewAvgMean": 4.31
+   "minPrice": 2550,
+   "medianPrice": 7675,
+   "reviewAvgMean": 4.29
   },
   {
    "area": {
@@ -64,11 +64,11 @@
     "officialName": "湯布院・湯平"
    },
    "slug": "kinen--yufuin",
-   "matchCount": 48,
-   "matchRate": 14.8,
-   "minPrice": 4896,
-   "medianPrice": 15950,
-   "reviewAvgMean": 4.52
+   "matchCount": 71,
+   "matchRate": 21.9,
+   "minPrice": 8800,
+   "medianPrice": 19050,
+   "reviewAvgMean": 4.45
   },
   {
    "area": {
@@ -77,10 +77,10 @@
     "officialName": "城崎温泉・豊岡・出石・神鍋"
    },
    "slug": "kinen--kinosaki",
-   "matchCount": 42,
-   "matchRate": 26.2,
+   "matchCount": 56,
+   "matchRate": 35.0,
    "minPrice": 3000,
-   "medianPrice": 9350,
+   "medianPrice": 10700,
    "reviewAvgMean": 4.31
   },
   {
@@ -90,11 +90,11 @@
     "officialName": "伊香保温泉・渋川"
    },
    "slug": "kinen--ikaho",
-   "matchCount": 23,
-   "matchRate": 31.9,
+   "matchCount": 26,
+   "matchRate": 36.1,
    "minPrice": 3600,
    "medianPrice": 8800,
-   "reviewAvgMean": 4.22
+   "reviewAvgMean": 4.18
   },
   {
    "area": {
@@ -103,11 +103,11 @@
     "officialName": "那須・板室・黒磯"
    },
    "slug": "kinen--nasu",
-   "matchCount": 146,
-   "matchRate": 41.1,
-   "minPrice": 1690,
-   "medianPrice": 8940,
-   "reviewAvgMean": 4.4
+   "matchCount": 156,
+   "matchRate": 43.9,
+   "minPrice": 2110,
+   "medianPrice": 8970,
+   "reviewAvgMean": 4.42
   },
   {
    "area": {
@@ -116,11 +116,11 @@
     "officialName": "軽井沢・佐久・小諸"
    },
    "slug": "kinen--karuizawa",
-   "matchCount": 135,
-   "matchRate": 47.7,
+   "matchCount": 123,
+   "matchRate": 43.5,
    "minPrice": 2915,
-   "medianPrice": 7920,
-   "reviewAvgMean": 4.36
+   "medianPrice": 8250,
+   "reviewAvgMean": 4.38
   },
   {
    "area": {
@@ -129,11 +129,11 @@
     "officialName": "松山・道後"
    },
    "slug": "kinen--dogo",
-   "matchCount": 65,
-   "matchRate": 35.7,
+   "matchCount": 80,
+   "matchRate": 44.0,
    "minPrice": 1850,
-   "medianPrice": 5000,
-   "reviewAvgMean": 4.18
+   "medianPrice": 5300,
+   "reviewAvgMean": 4.23
   }
  ]
 }

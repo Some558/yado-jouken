@@ -3,7 +3,7 @@
   "slug": "pet-ok",
   "label": "ペット同宿可"
  },
- "dataAsOf": "2026-12-12",
+ "dataAsOf": "2026-12-13",
  "areas": [
   {
    "area": {
@@ -27,7 +27,7 @@
    "slug": "pet-ok--kusatsu",
    "matchCount": 5,
    "matchRate": 5.6,
-   "minPrice": 3516,
+   "minPrice": 4753,
    "medianPrice": 6760,
    "reviewAvgMean": 3.99
   },
@@ -42,7 +42,7 @@
    "matchRate": 11.1,
    "minPrice": 5472,
    "medianPrice": 11600,
-   "reviewAvgMean": 4.37
+   "reviewAvgMean": 4.36
   },
   {
    "area": {
@@ -55,7 +55,7 @@
    "matchRate": 4.4,
    "minPrice": 1500,
    "medianPrice": 6550,
-   "reviewAvgMean": 4.05
+   "reviewAvgMean": 4.06
   },
   {
    "area": {
@@ -77,11 +77,11 @@
     "officialName": "城崎温泉・豊岡・出石・神鍋"
    },
    "slug": "pet-ok--kinosaki",
-   "matchCount": 6,
-   "matchRate": 6.7,
+   "matchCount": 7,
+   "matchRate": 7.8,
    "minPrice": 3500,
-   "medianPrice": 5560,
-   "reviewAvgMean": 4.15
+   "medianPrice": 6000,
+   "reviewAvgMean": 4.1
   },
   {
    "area": {
@@ -106,8 +106,8 @@
    "matchCount": 24,
    "matchRate": 26.7,
    "minPrice": 1690,
-   "medianPrice": 8525,
-   "reviewAvgMean": 4.42
+   "medianPrice": 9102,
+   "reviewAvgMean": 4.43
   },
   {
    "area": {
@@ -116,10 +116,10 @@
     "officialName": "軽井沢・佐久・小諸"
    },
    "slug": "pet-ok--karuizawa",
-   "matchCount": 17,
-   "matchRate": 18.9,
+   "matchCount": 18,
+   "matchRate": 20.0,
    "minPrice": 2915,
-   "medianPrice": 9855,
+   "medianPrice": 9602,
    "reviewAvgMean": 4.54
   },
   {
@@ -133,7 +133,7 @@
    "matchRate": 4.4,
    "minPrice": 5350,
    "medianPrice": 12600,
-   "reviewAvgMean": 4.39
+   "reviewAvgMean": 4.38
   }
  ]
 }
