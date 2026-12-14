@@ -3,7 +3,7 @@
   "slug": "pet-ok",
   "label": "ペット同宿可"
  },
- "dataAsOf": "2026-12-13",
+ "dataAsOf": "2026-12-14",
  "areas": [
   {
    "area": {
@@ -12,11 +12,11 @@
     "officialName": "箱根"
    },
    "slug": "pet-ok--hakone",
-   "matchCount": 14,
-   "matchRate": 15.6,
+   "matchCount": 15,
+   "matchRate": 16.7,
    "minPrice": 4800,
    "medianPrice": 8000,
-   "reviewAvgMean": 4.21
+   "reviewAvgMean": 4.23
   },
   {
    "area": {
@@ -54,7 +54,7 @@
    "matchCount": 4,
    "matchRate": 4.4,
    "minPrice": 1500,
-   "medianPrice": 6550,
+   "medianPrice": 7300,
    "reviewAvgMean": 4.06
   },
   {
@@ -67,7 +67,7 @@
    "matchCount": 9,
    "matchRate": 10.0,
    "minPrice": 10080,
-   "medianPrice": 21000,
+   "medianPrice": 20900,
    "reviewAvgMean": 4.48
   },
   {
@@ -106,7 +106,7 @@
    "matchCount": 24,
    "matchRate": 26.7,
    "minPrice": 1690,
-   "medianPrice": 9102,
+   "medianPrice": 9212,
    "reviewAvgMean": 4.43
   },
   {

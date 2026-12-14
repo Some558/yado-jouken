@@ -3,7 +3,7 @@
   "slug": "kinen",
   "label": "禁煙ルーム"
  },
- "dataAsOf": "2026-12-13",
+ "dataAsOf": "2026-12-14",
  "areas": [
   {
    "area": {
@@ -15,7 +15,7 @@
    "matchCount": 166,
    "matchRate": 44.9,
    "minPrice": 4800,
-   "medianPrice": 11800,
+   "medianPrice": 11374,
    "reviewAvgMean": 4.33
   },
   {
@@ -39,9 +39,9 @@
    },
    "slug": "kinen--atami",
    "matchCount": 107,
-   "matchRate": 38.4,
+   "matchRate": 38.5,
    "minPrice": 2500,
-   "medianPrice": 10500,
+   "medianPrice": 10299,
    "reviewAvgMean": 4.3
   },
   {
@@ -54,7 +54,7 @@
    "matchCount": 65,
    "matchRate": 24.4,
    "minPrice": 2550,
-   "medianPrice": 7675,
+   "medianPrice": 7825,
    "reviewAvgMean": 4.29
   },
   {
@@ -67,7 +67,7 @@
    "matchCount": 71,
    "matchRate": 21.9,
    "minPrice": 8800,
-   "medianPrice": 19050,
+   "medianPrice": 22000,
    "reviewAvgMean": 4.45
   },
   {
@@ -106,8 +106,8 @@
    "matchCount": 156,
    "matchRate": 43.9,
    "minPrice": 2110,
-   "medianPrice": 8970,
-   "reviewAvgMean": 4.42
+   "medianPrice": 9160,
+   "reviewAvgMean": 4.43
   },
   {
    "area": {
@@ -120,7 +120,7 @@
    "matchRate": 43.5,
    "minPrice": 2915,
    "medianPrice": 8250,
-   "reviewAvgMean": 4.38
+   "reviewAvgMean": 4.37
   },
   {
    "area": {

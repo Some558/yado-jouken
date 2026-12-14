@@ -9,7 +9,7 @@
   "label": "箱根",
   "officialName": "箱根"
  },
- "dataAsOf": "2026-12-13",
+ "dataAsOf": "2026-12-14",
  "detection": {
   "type": "vacant",
   "checkinDate": "2026-12-19",
@@ -24,7 +24,7 @@
    "label": "箱根エリアの掲載施設数"
   },
   "minPrice": 5500,
-  "medianPrice": 12100,
+  "medianPrice": 11724,
   "reviewAvgMean": 4.3,
   "pricedCount": 53
  },
@@ -118,7 +118,7 @@
    "hotelNo": 179644,
    "name": "箱根・強羅　佳ら久（オリックスホテルズ＆リゾーツ）",
    "kana": "はこね・ごうら　からく（おりっくすほてるず＆りぞーと）",
-   "minCharge": 55800,
+   "minCharge": 34680,
    "reviewAverage": 4.59,
    "reviewCount": 126,
    "access": "強羅駅より徒歩約3分／箱根湯本駅よりタクシー約20分",
@@ -152,7 +152,7 @@
    "hotelNo": 19786,
    "name": "箱根湯本温泉　女性に優しい癒しの宿　ホテルマイユクール祥月",
    "kana": "はこねゆもとおんせん　じょせいにやさしいいやしのやど　ほてるまいゆくーるしょうげつ",
-   "minCharge": 11500,
+   "minCharge": 9500,
    "reviewAverage": 4.54,
    "reviewCount": 6807,
    "access": "箱根湯本駅下車徒歩１２分／小田原厚木道路箱根口ＩＣから2ｋｍ　箱根神社約40分／箱根ターンパイク約10分",
@@ -288,7 +288,7 @@
    "hotelNo": 50826,
    "name": "水の音（共立リゾート）",
    "kana": "みずのと（きょうりつりぞーと）",
-   "minCharge": 19250,
+   "minCharge": 18150,
    "reviewAverage": 4.42,
    "reviewCount": 2399,
    "access": "箱根湯本駅より箱根登山鉄道小涌谷駅下車、無料送迎約5分。小田原厚木道路箱根口ICより国道1号線を芦ノ湖方面へ約30分",

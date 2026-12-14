@@ -3,7 +3,7 @@
   "slug": "sauna",
   "label": "サウナ"
  },
- "dataAsOf": "2026-12-13",
+ "dataAsOf": "2026-12-14",
  "areas": [
   {
    "area": {
@@ -38,11 +38,11 @@
     "officialName": "熱海"
    },
    "slug": "sauna--atami",
-   "matchCount": 35,
-   "matchRate": 38.9,
+   "matchCount": 36,
+   "matchRate": 40.0,
    "minPrice": 2500,
-   "medianPrice": 11000,
-   "reviewAvgMean": 4.25
+   "medianPrice": 11825,
+   "reviewAvgMean": 4.26
   },
   {
    "area": {
@@ -54,7 +54,7 @@
    "matchCount": 27,
    "matchRate": 30.0,
    "minPrice": 2500,
-   "medianPrice": 8800,
+   "medianPrice": 9500,
    "reviewAvgMean": 4.32
   },
   {

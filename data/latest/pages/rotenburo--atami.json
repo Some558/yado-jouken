@@ -9,7 +9,7 @@
   "label": "熱海",
   "officialName": "熱海"
  },
- "dataAsOf": "2026-12-13",
+ "dataAsOf": "2026-12-14",
  "detection": {
   "type": "facility"
  },
@@ -23,7 +23,7 @@
   },
   "minPrice": 4840,
   "medianPrice": 11000,
-  "reviewAvgMean": 4.32,
+  "reviewAvgMean": 4.33,
   "pricedCount": 65
  },
  "hotels": [
@@ -43,6 +43,23 @@
    "thumbnail": "https://img.travel.rakuten.co.jp/HIMG/90/199079.jpg",
    "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/199079/199079.jpg",
    "special": "2026年7月18日リニューアルオープン！全室海一望温泉露天風呂付、全8室大人の隠れ宿"
+  },
+  {
+   "hotelNo": 196361,
+   "name": "ＮＩＰＰＯＮ　ＲＥＳＯＲＴ　無為自然－ＡＴＡＭＩ－",
+   "kana": "にっぽん　りぞーと　むいしぜん　あたみ",
+   "minCharge": 70000,
+   "reviewAverage": 4.93,
+   "reviewCount": 21,
+   "access": "JR熱海駅経由　JR伊東線「網代」駅下車、タクシー約10分",
+   "address1": "静岡県",
+   "address2": "熱海市網代591-38",
+   "infoUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D196361",
+   "planUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FcHNRi%2F%3Ff_no%3D196361%26f_flg%3DPLAN",
+   "reviewUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FRmfmX%2F%3Ff_hotel_no%3D196361",
+   "thumbnail": "https://img.travel.rakuten.co.jp/HIMG/90/196361.jpg",
+   "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/196361/196361.jpg",
+   "special": "森、海、静けさ。 喧騒を忘れ、あるがままの自然に、あるがままの自分と向き合う。"
   },
   {
    "hotelNo": 198716,
@@ -269,7 +286,7 @@
    "hotelNo": 179729,
    "name": "ＳＯＫＩ　ＡＴＡＭＩ（そき　あたみ）",
    "kana": "そき　あたみ",
-   "minCharge": 20875,
+   "minCharge": 20468,
    "reviewAverage": 4.58,
    "reviewCount": 360,
    "access": "JR熱海駅よりお車・タクシーで約１０分",
@@ -349,23 +366,6 @@
    "thumbnail": "https://img.travel.rakuten.co.jp/HIMG/90/7666.jpg",
    "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/7666/7666.jpg",
    "special": "【旅館甲子園優勝の宿】12/13〜14空室わずか！海と夜景を望む温泉宿【基本お部屋食】"
-  },
-  {
-   "hotelNo": 1854,
-   "name": "熱海温泉　湯の宿　平鶴（ひらつる）",
-   "kana": "あたみおんせん　ゆのやど　ひらつる　",
-   "minCharge": 8200,
-   "reviewAverage": 4.52,
-   "reviewCount": 1127,
-   "access": "国道１３５号線を熱海より伊東方面へ７ｋｍ　ＪＲ伊東線網代駅下車徒歩５分　海は目の前　国道よりも海よりの温泉旅館",
-   "address1": "静岡県",
-   "address2": "熱海市下多賀493",
-   "infoUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D1854",
-   "planUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FcHNRi%2F%3Ff_no%3D1854%26f_flg%3DPLAN",
-   "reviewUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FRmfmX%2F%3Ff_hotel_no%3D1854",
-   "thumbnail": "https://img.travel.rakuten.co.jp/HIMG/90/1854.jpg",
-   "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/1854/1854.jpg",
-   "special": "熱海で最も海に近い貸切露天風呂【アンケート★4.5以上】海に浮かぶ露天風呂と源泉掛流し温泉が人気"
   }
  ],
  "listedMatchCount": 66

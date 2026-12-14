@@ -9,7 +9,7 @@
   "label": "草津",
   "officialName": "草津温泉・白根"
  },
- "dataAsOf": "2026-12-13",
+ "dataAsOf": "2026-12-14",
  "detection": {
   "type": "vacant",
   "checkinDate": "2026-12-19",
@@ -26,7 +26,7 @@
   "minPrice": 4753,
   "medianPrice": 11000,
   "reviewAvgMean": 4.39,
-  "pricedCount": 49
+  "pricedCount": 48
  },
  "hotels": [
   {
@@ -203,7 +203,7 @@
    "hotelNo": 183529,
    "name": "川原湯温泉　山木館",
    "kana": "かわらゆおんせん　やまきかん",
-   "minCharge": 13680,
+   "minCharge": 14440,
    "reviewAverage": 4.61,
    "reviewCount": 68,
    "access": "川原湯温泉駅より徒歩15分(送迎バスあり）",
@@ -370,5 +370,5 @@
    "special": "露天風呂付客室は”湯畑源泉かけ流し”良質な温泉を存分に楽しめる。湯畑前の好立地、街歩きに最適。"
   }
  ],
- "listedMatchCount": 49
+ "listedMatchCount": 48
 }

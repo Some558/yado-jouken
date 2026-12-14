@@ -9,22 +9,22 @@
   "label": "由布院",
   "officialName": "湯布院・湯平"
  },
- "dataAsOf": "2026-12-13",
+ "dataAsOf": "2026-12-14",
  "detection": {
   "type": "facility"
  },
  "stats": {
-  "matchCount": 37,
-  "matchRate": 41.1,
+  "matchCount": 35,
+  "matchRate": 38.9,
   "denominator": {
    "type": "listed_top",
    "value": 90,
    "label": "当サイト掲載施設(人気上位)数"
   },
-  "minPrice": 4896,
-  "medianPrice": 17800,
-  "reviewAvgMean": 4.38,
-  "pricedCount": 37
+  "minPrice": 4032,
+  "medianPrice": 16500,
+  "reviewAvgMean": 4.39,
+  "pricedCount": 35
  },
  "hotels": [
   {
@@ -252,7 +252,7 @@
    "hotelNo": 28502,
    "name": "由布院温泉　榎屋旅館",
    "kana": "ゆふいんおんせん　えのきやりょかん",
-   "minCharge": 21120,
+   "minCharge": 14168,
    "reviewAverage": 4.62,
    "reviewCount": 294,
    "access": "ＪＲ由布院駅より徒歩１３分／大分空港より高速バスで５５分",
@@ -368,5 +368,5 @@
    "special": "九州で最大級のドッグランを備えたホテル。ワンちゃんと一緒に利用できる家族風呂もあります。"
   }
  ],
- "listedMatchCount": 37
+ "listedMatchCount": 35
 }

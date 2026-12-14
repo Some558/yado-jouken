@@ -9,13 +9,13 @@
   "label": "那須",
   "officialName": "那須・板室・黒磯"
  },
- "dataAsOf": "2026-12-13",
+ "dataAsOf": "2026-12-14",
  "detection": {
   "type": "facility"
  },
  "stats": {
-  "matchCount": 29,
-  "matchRate": 32.2,
+  "matchCount": 28,
+  "matchRate": 31.1,
   "denominator": {
    "type": "listed_top",
    "value": 90,
@@ -23,8 +23,8 @@
   },
   "minPrice": 1690,
   "medianPrice": 11000,
-  "reviewAvgMean": 4.53,
-  "pricedCount": 29
+  "reviewAvgMean": 4.52,
+  "pricedCount": 28
  },
  "hotels": [
   {
@@ -167,7 +167,7 @@
    "hotelNo": 109123,
    "name": "那須高原の宿　山水閣",
    "kana": "なすこうげんのやど　さんすいかく",
-   "minCharge": 20200,
+   "minCharge": 21300,
    "reviewAverage": 4.62,
    "reviewCount": 262,
    "access": "那須塩原駅から路線バス（関東バス）利用。那須湯本方面乗車、約４０分、山水閣入口バス停下車、徒歩５分",
@@ -215,23 +215,6 @@
    "special": "オリエンタルな空間に癒される特別な休日を。国産牛ステーキ＆豊富なドリンク類をお好きなだけどうぞ！"
   },
   {
-   "hotelNo": 29770,
-   "name": "那須高原の貸し切り温泉　ペンション　タム！（TAM！）",
-   "kana": "なすこうげんのかしきりおんせん　ぺんしょん　たむ！",
-   "minCharge": 5800,
-   "reviewAverage": 4.56,
-   "reviewCount": 385,
-   "access": "東北自動車道・那須ＩＣよりお車で２０分。那須湯本方面へ、一軒茶屋前交差点左折約３ｋｍ先右折。",
-   "address1": "栃木県",
-   "address2": "那須郡那須町湯本213-1428",
-   "infoUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D29770",
-   "planUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FcHNRi%2F%3Ff_no%3D29770%26f_flg%3DPLAN",
-   "reviewUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FRmfmX%2F%3Ff_hotel_no%3D29770",
-   "thumbnail": "https://img.travel.rakuten.co.jp/HIMG/90/29770.jpg",
-   "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/29770/29770.jpg",
-   "special": "ペンションタムは楽しさいっぱいの宿です！"
-  },
-  {
    "hotelNo": 165066,
    "name": "ＤＯＧ　ＳＰＡ　ＲＥＳＯＲＴ　アルトピアーノ",
    "kana": "どっぐ　すぱ　りぞーと　あるとぴあーの",
@@ -269,7 +252,7 @@
    "hotelNo": 197628,
    "name": "リブマックスリゾート那須高原",
    "kana": "リブマックスリゾートナスコウゲン",
-   "minCharge": 3400,
+   "minCharge": 4250,
    "reviewAverage": 4.51,
    "reviewCount": 119,
    "access": "JR那須塩原駅から 車：約40分 東北自動車道那須 I.C.から 約15km 約30分",
@@ -366,7 +349,24 @@
    "thumbnail": "https://img.travel.rakuten.co.jp/HIMG/90/73998.jpg",
    "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/73998/73998.jpg",
    "special": "大人たちの癒しの森　会員制ホテルに併設されたホテルハーヴェスト那須。ロイヤルリゾートへようこそ。"
+  },
+  {
+   "hotelNo": 32111,
+   "name": "新那須高原温泉　こころのおやど　自在荘",
+   "kana": "しんなすこうげんおんせん　こころのおやど　じざいそう",
+   "minCharge": 14300,
+   "reviewAverage": 4.42,
+   "reviewCount": 521,
+   "access": "那須高原黒磯駅／東北新幹線→那須高原→バス（新那須下車）徒歩５分",
+   "address1": "栃木県",
+   "address2": "那須郡那須町湯本206-98",
+   "infoUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D32111",
+   "planUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FcHNRi%2F%3Ff_no%3D32111%26f_flg%3DPLAN",
+   "reviewUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FRmfmX%2F%3Ff_hotel_no%3D32111",
+   "thumbnail": "https://img.travel.rakuten.co.jp/HIMG/90/32111.jpg",
+   "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/32111/32111.jpg",
+   "special": "楽天トラベルブロンズアワード2022を受賞！那須の源泉ととちぎ和牛の創作会席を愉しむ小さな湯宿です"
   }
  ],
- "listedMatchCount": 29
+ "listedMatchCount": 28
 }

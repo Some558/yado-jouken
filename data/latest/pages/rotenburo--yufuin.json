@@ -9,22 +9,22 @@
   "label": "由布院",
   "officialName": "湯布院・湯平"
  },
- "dataAsOf": "2026-12-13",
+ "dataAsOf": "2026-12-14",
  "detection": {
   "type": "facility"
  },
  "stats": {
-  "matchCount": 78,
-  "matchRate": 86.7,
+  "matchCount": 79,
+  "matchRate": 87.8,
   "denominator": {
    "type": "listed_top",
    "value": 90,
    "label": "当サイト掲載施設(人気上位)数"
   },
   "minPrice": 6400,
-  "medianPrice": 19030,
-  "reviewAvgMean": 4.46,
-  "pricedCount": 78
+  "medianPrice": 18150,
+  "reviewAvgMean": 4.47,
+  "pricedCount": 79
  },
  "hotels": [
   {
@@ -82,7 +82,7 @@
    "hotelNo": 176658,
    "name": "由布院温泉　御宿　田　離宮",
    "kana": "ゆふいんおんせん　おんやど　でん　りきゅう",
-   "minCharge": 35000,
+   "minCharge": 33000,
    "reviewAverage": 4.89,
    "reviewCount": 63,
    "access": "ＪＲ　由布院駅より徒歩にて約１０分／大分自動車道　湯布院ＩＣよりお車にて約５分",
@@ -286,7 +286,7 @@
    "hotelNo": 181856,
    "name": "由布院温泉　旅館　はちすの糸",
    "kana": "ゆふいんおんせん　りょかん　はちすのいと",
-   "minCharge": 12900,
+   "minCharge": 17900,
    "reviewAverage": 4.76,
    "reviewCount": 56,
    "access": "湯布院I.Cから車で約5分、JR「由布院駅」より徒歩12分、「由布院駅前バスセンター」より徒歩12分",
@@ -368,5 +368,5 @@
    "special": "2026年4月OPEN！由布岳を望む別邸ヴィラ、源泉かけ流し温泉風呂付"
   }
  ],
- "listedMatchCount": 78
+ "listedMatchCount": 79
 }

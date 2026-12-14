@@ -4,8 +4,8 @@
   "label": "熱海",
   "officialName": "熱海"
  },
- "dataAsOf": "2026-12-13",
- "recordCount": 279,
+ "dataAsOf": "2026-12-14",
+ "recordCount": 278,
  "conditions": [
   {
    "condition": "onsen",
@@ -76,6 +76,27 @@
     "breakfast",
     "dinner",
     "rotenburo"
+   ]
+  },
+  {
+   "hotelNo": 196361,
+   "name": "ＮＩＰＰＯＮ　ＲＥＳＯＲＴ　無為自然－ＡＴＡＭＩ－",
+   "kana": "にっぽん　りぞーと　むいしぜん　あたみ",
+   "minCharge": 70000,
+   "reviewAverage": 4.93,
+   "reviewCount": 21,
+   "access": "JR熱海駅経由　JR伊東線「網代」駅下車、タクシー約10分",
+   "address1": "静岡県",
+   "address2": "熱海市網代591-38",
+   "infoUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D196361",
+   "planUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FcHNRi%2F%3Ff_no%3D196361%26f_flg%3DPLAN",
+   "reviewUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FRmfmX%2F%3Ff_hotel_no%3D196361",
+   "thumbnail": "https://img.travel.rakuten.co.jp/HIMG/90/196361.jpg",
+   "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/196361/196361.jpg",
+   "special": "森、海、静けさ。 喧騒を忘れ、あるがままの自然に、あるがままの自分と向き合う。",
+   "conditions": [
+    "rotenburo",
+    "sauna"
    ]
   },
   {
@@ -241,7 +262,7 @@
    "hotelNo": 197709,
    "name": "熱海　ホテル渚館",
    "kana": "あたみ　ほてるなぎさかん",
-   "minCharge": 15246,
+   "minCharge": 13721,
    "reviewAverage": 4.67,
    "reviewCount": 125,
    "access": "熱海駅3・6・7番乗り場から乗車し、7分ほどの「銀座(海岸)」バス停にて下車、徒歩1分",
@@ -456,7 +477,7 @@
    "hotelNo": 179729,
    "name": "ＳＯＫＩ　ＡＴＡＭＩ（そき　あたみ）",
    "kana": "そき　あたみ",
-   "minCharge": 20875,
+   "minCharge": 20468,
    "reviewAverage": 4.58,
    "reviewCount": 360,
    "access": "JR熱海駅よりお車・タクシーで約１０分",
@@ -779,7 +800,7 @@
    "hotelNo": 1970,
    "name": "源泉湯宿　大成館（ＴＡＩＳＥＩＫＡＮ）",
    "kana": "たいせいかん",
-   "minCharge": 8000,
+   "minCharge": 9230,
    "reviewAverage": 4.43,
    "reviewCount": 642,
    "access": "電車：ＪＲ熱海駅から３駅目（約１５分）〜ＪＲ伊東線・網代駅徒歩３分　／　車：熱海中心地から約１５分",
@@ -1087,31 +1108,6 @@
    "conditions": [
     "rotenburo",
     "sauna"
-   ]
-  },
-  {
-   "hotelNo": 18976,
-   "name": "熱海温泉　ほり多",
-   "kana": "あたみおんせん　ほりた",
-   "minCharge": 16500,
-   "reviewAverage": 4.34,
-   "reviewCount": 216,
-   "access": "熱海駅より伊東線来宮駅（二分）下車、来宮神社方向に徒歩５分。",
-   "address1": "静岡県",
-   "address2": "熱海市西山町5-13",
-   "infoUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D18976",
-   "planUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FcHNRi%2F%3Ff_no%3D18976%26f_flg%3DPLAN",
-   "reviewUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FRmfmX%2F%3Ff_hotel_no%3D18976",
-   "thumbnail": "https://img.travel.rakuten.co.jp/HIMG/90/18976.jpg",
-   "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/18976/18976.jpg",
-   "special": "来宮神社さん側の宿で、パワースポットの大楠近くより湧き出る天然温泉楠の湯を使用しています",
-   "conditions": [
-    "onsen",
-    "kinen",
-    "breakfast",
-    "dinner",
-    "rotenburo",
-    "kashikiri-buro"
    ]
   },
   {
@@ -1433,7 +1429,7 @@
    "hotelNo": 199464,
    "name": "熱海御宿　夢のや（２０２６年８月１日グランドオープン）",
    "kana": "あたみおんやど　ゆめのや",
-   "minCharge": 16000,
+   "minCharge": 19000,
    "reviewAverage": 4.17,
    "reviewCount": 6,
    "access": "熱海駅から徒歩25分、来宮駅から徒歩10分。駐車場完備・送迎あり。熱海市文化財「起雲閣」隣です",
@@ -1812,7 +1808,7 @@
    "hotelNo": 139461,
    "name": "ウィスタリアンライフクラブ熱海",
    "kana": "うぃすたりあんらいふくらぶあたみ",
-   "minCharge": 6000,
+   "minCharge": 5900,
    "reviewAverage": 3.97,
    "reviewCount": 626,
    "access": "JR熱海駅より徒歩12分または路線バス乗車「大学病院前」下車",

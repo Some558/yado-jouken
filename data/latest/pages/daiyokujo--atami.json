@@ -9,7 +9,7 @@
   "label": "熱海",
   "officialName": "熱海"
  },
- "dataAsOf": "2026-12-13",
+ "dataAsOf": "2026-12-14",
  "detection": {
   "type": "vacant",
   "checkinDate": "2026-12-19",
@@ -20,7 +20,7 @@
   "matchRate": 18.3,
   "denominator": {
    "type": "area_total",
-   "value": 279,
+   "value": 278,
    "label": "熱海エリアの掲載施設数"
   },
   "minPrice": 2500,
@@ -50,7 +50,7 @@
    "hotelNo": 197709,
    "name": "熱海　ホテル渚館",
    "kana": "あたみ　ほてるなぎさかん",
-   "minCharge": 15246,
+   "minCharge": 13721,
    "reviewAverage": 4.67,
    "reviewCount": 125,
    "access": "熱海駅3・6・7番乗り場から乗車し、7分ほどの「銀座(海岸)」バス停にて下車、徒歩1分",
@@ -152,7 +152,7 @@
    "hotelNo": 179729,
    "name": "ＳＯＫＩ　ＡＴＡＭＩ（そき　あたみ）",
    "kana": "そき　あたみ",
-   "minCharge": 20875,
+   "minCharge": 20468,
    "reviewAverage": 4.58,
    "reviewCount": 360,
    "access": "JR熱海駅よりお車・タクシーで約１０分",
@@ -271,7 +271,7 @@
    "hotelNo": 1970,
    "name": "源泉湯宿　大成館（ＴＡＩＳＥＩＫＡＮ）",
    "kana": "たいせいかん",
-   "minCharge": 8000,
+   "minCharge": 9230,
    "reviewAverage": 4.43,
    "reviewCount": 642,
    "access": "電車：ＪＲ熱海駅から３駅目（約１５分）〜ＪＲ伊東線・網代駅徒歩３分　／　車：熱海中心地から約１５分",

@@ -9,22 +9,22 @@
   "label": "熱海",
   "officialName": "熱海"
  },
- "dataAsOf": "2026-12-13",
+ "dataAsOf": "2026-12-14",
  "detection": {
   "type": "facility"
  },
  "stats": {
-  "matchCount": 29,
-  "matchRate": 32.2,
+  "matchCount": 28,
+  "matchRate": 31.1,
   "denominator": {
    "type": "listed_top",
    "value": 90,
    "label": "当サイト掲載施設(人気上位)数"
   },
   "minPrice": 4840,
-  "medianPrice": 10500,
+  "medianPrice": 10250,
   "reviewAvgMean": 4.33,
-  "pricedCount": 29
+  "pricedCount": 28
  },
  "hotels": [
   {
@@ -283,23 +283,6 @@
    "special": "全館畳敷きの純和風旅館。活魚料理（お食事は部屋食）と天然温泉の掛け流し（露天風呂付客室あり）が自慢。"
   },
   {
-   "hotelNo": 18976,
-   "name": "熱海温泉　ほり多",
-   "kana": "あたみおんせん　ほりた",
-   "minCharge": 16500,
-   "reviewAverage": 4.34,
-   "reviewCount": 216,
-   "access": "熱海駅より伊東線来宮駅（二分）下車、来宮神社方向に徒歩５分。",
-   "address1": "静岡県",
-   "address2": "熱海市西山町5-13",
-   "infoUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D18976",
-   "planUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FcHNRi%2F%3Ff_no%3D18976%26f_flg%3DPLAN",
-   "reviewUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FRmfmX%2F%3Ff_hotel_no%3D18976",
-   "thumbnail": "https://img.travel.rakuten.co.jp/HIMG/90/18976.jpg",
-   "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/18976/18976.jpg",
-   "special": "来宮神社さん側の宿で、パワースポットの大楠近くより湧き出る天然温泉楠の湯を使用しています"
-  },
-  {
    "hotelNo": 72796,
    "name": "あたみ石亭",
    "kana": "あたみせきてい",
@@ -366,7 +349,24 @@
    "thumbnail": "https://img.travel.rakuten.co.jp/HIMG/90/72738.jpg",
    "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/72738/72738.jpg",
    "special": "2013年全室リニューアル完了！更に快適になった客室は全室オーシャンビュー！貸切風呂のご利用は無料！"
+  },
+  {
+   "hotelNo": 7646,
+   "name": "熱海温泉　湯宿一番地",
+   "kana": "あたみおんせん　ゆやどいちばんち",
+   "minCharge": 11000,
+   "reviewAverage": 4.15,
+   "reviewCount": 1235,
+   "access": "熱海駅から左前方の仲見世商店街抜けて徒歩2分。",
+   "address1": "静岡県",
+   "address2": "熱海市春日町1-2",
+   "infoUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D7646",
+   "planUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FcHNRi%2F%3Ff_no%3D7646%26f_flg%3DPLAN",
+   "reviewUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FRmfmX%2F%3Ff_hotel_no%3D7646",
+   "thumbnail": "https://img.travel.rakuten.co.jp/HIMG/90/7646.jpg",
+   "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/7646/7646.jpg",
+   "special": "平成25年7月オープン！ 熱海駅から徒歩2分「懐かしの湯宿」がテーマの浴衣で楽しめる宿"
   }
  ],
- "listedMatchCount": 29
+ "listedMatchCount": 28
 }

@@ -9,7 +9,7 @@
   "label": "軽井沢",
   "officialName": "軽井沢・佐久・小諸"
  },
- "dataAsOf": "2026-12-13",
+ "dataAsOf": "2026-12-14",
  "detection": {
   "type": "vacant",
   "checkinDate": "2026-12-19",
@@ -24,7 +24,7 @@
    "label": "軽井沢・佐久・小諸エリアの掲載施設数"
   },
   "minPrice": 4598,
-  "medianPrice": 13895,
+  "medianPrice": 13446,
   "reviewAvgMean": 4.45,
   "pricedCount": 20
  },
@@ -50,7 +50,7 @@
    "hotelNo": 181982,
    "name": "ＴＨＥ　ＨＩＲＡＭＡＴＳＵ　軽井沢　御代田",
    "kana": "ざ　ひらまつ　かるいざわ　みよた",
-   "minCharge": 32100,
+   "minCharge": 31000,
    "reviewAverage": 4.86,
    "reviewCount": 109,
    "access": "上信越自動車道「佐久IC」から車で20分、北陸新幹線「佐久平駅」から車で25分",
@@ -67,7 +67,7 @@
    "hotelNo": 187919,
    "name": "ふふ　旧軽井沢　ー静養の森ー",
    "kana": "ふふ かるいざわ せいようのもり",
-   "minCharge": 62700,
+   "minCharge": 66550,
    "reviewAverage": 4.73,
    "reviewCount": 19,
    "access": "軽井沢駅よりお車にて約5分",
@@ -186,7 +186,7 @@
    "hotelNo": 67500,
    "name": "ザ・プリンス軽井沢",
    "kana": "ざ・ぷりんすかるいざわ",
-   "minCharge": 14837,
+   "minCharge": 13802,
    "reviewAverage": 4.56,
    "reviewCount": 341,
    "access": "軽井沢駅南口より8：00～21：00時の間、約30分間隔にて無料シャトルバスを随時運行。",
@@ -254,7 +254,7 @@
    "hotelNo": 177441,
    "name": "ホテルハーヴェスト軽井沢",
    "kana": "はーヴぇすとかるいざわ",
-   "minCharge": 19900,
+   "minCharge": 19400,
    "reviewAverage": 4.38,
    "reviewCount": 271,
    "access": "軽井沢駅よりお車にて約１５分",

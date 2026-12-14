@@ -9,7 +9,7 @@
   "label": "道後",
   "officialName": "松山・道後"
  },
- "dataAsOf": "2026-12-13",
+ "dataAsOf": "2026-12-14",
  "detection": {
   "type": "facility"
  },
@@ -286,7 +286,7 @@
    "hotelNo": 140784,
    "name": "たかのこのホテル",
    "kana": "たかのこのほてる",
-   "minCharge": 3500,
+   "minCharge": 4000,
    "reviewAverage": 4.47,
    "reviewCount": 2346,
    "access": "伊予鉄道横河原線　久米より徒歩にて１０分",
@@ -354,7 +354,7 @@
    "hotelNo": 165105,
    "name": "天然温泉　石手の湯　ドーミーイン松山（ドーミーイン・御宿野乃　ホテルズグループ）",
    "kana": "てんねんおんせん　いしてのゆ　どーみーいんまつやま",
-   "minCharge": 7187,
+   "minCharge": 6250,
    "reviewAverage": 4.39,
    "reviewCount": 1577,
    "access": "伊予鉄城南線「大街道」徒歩2分／伊予鉄「松山市駅」徒歩13分／空港リムジンバス30分／松山自動車道「松山ＩＣ」より25分",
