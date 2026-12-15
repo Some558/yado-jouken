@@ -9,7 +9,7 @@
   "label": "軽井沢",
   "officialName": "軽井沢・佐久・小諸"
  },
- "dataAsOf": "2026-12-14",
+ "dataAsOf": "2026-12-15",
  "detection": {
   "type": "facility"
  },
@@ -22,7 +22,7 @@
    "label": "当サイト掲載施設(人気上位)数"
   },
   "minPrice": 2915,
-  "medianPrice": 9602,
+  "medianPrice": 9101,
   "reviewAvgMean": 4.54,
   "pricedCount": 18
  },
@@ -48,7 +48,7 @@
    "hotelNo": 44294,
    "name": "オーベルジュ・ド・プリマヴェーラ",
    "kana": "ぷりまう゛ぇーら",
-   "minCharge": 9855,
+   "minCharge": 5855,
    "reviewAverage": 4.79,
    "reviewCount": 136,
    "access": "北陸新幹線　軽井沢駅より徒歩７分",
@@ -303,7 +303,7 @@
    "hotelNo": 178462,
    "name": "ＳＯＲＡ　ＨＯＴＥＬ　ＫＡＲＵＩＺＡＷＡ　ＯＵＴＬＥＴ",
    "kana": "そら　ほてる　かるいざわ　あうとれっと",
-   "minCharge": 6300,
+   "minCharge": 6100,
    "reviewAverage": 4.21,
    "reviewCount": 163,
    "access": "長野新幹線　軽井沢駅よりお車にて約５分",

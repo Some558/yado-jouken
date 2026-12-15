@@ -9,7 +9,7 @@
   "label": "熱海",
   "officialName": "熱海"
  },
- "dataAsOf": "2026-12-14",
+ "dataAsOf": "2026-12-15",
  "detection": {
   "type": "facility"
  },
@@ -22,7 +22,7 @@
    "label": "当サイト掲載施設(人気上位)数"
   },
   "minPrice": 4840,
-  "medianPrice": 10250,
+  "medianPrice": 10750,
   "reviewAvgMean": 4.33,
   "pricedCount": 28
  },
@@ -31,7 +31,7 @@
    "hotelNo": 198716,
    "name": "珀－ＨａＫｕ－熱海来宮　〜夜を愉しむ湯宿〜",
    "kana": "はくあたみきのみや　よるをたのしむゆやど",
-   "minCharge": 10000,
+   "minCharge": 12400,
    "reviewAverage": 4.82,
    "reviewCount": 11,
    "access": "来宮駅より700m  ■徒歩15分上り坂　■タクシー3分の為タクシー推奨",
@@ -235,7 +235,7 @@
    "hotelNo": 859,
    "name": "熱海温泉　月の栖　熱海聚楽ホテル",
    "kana": "あたみおんせん　つきのす　あたみじゅらくほてる",
-   "minCharge": 20570,
+   "minCharge": 21780,
    "reviewAverage": 4.41,
    "reviewCount": 2676,
    "access": "ＪＲ東海道線「熱海駅」～仲見世通り商店街を抜けて徒歩３分。高台に建つ和風旅館。海と街の景色が人気。露天風呂付客室3室有り",

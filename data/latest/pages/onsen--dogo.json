@@ -9,7 +9,7 @@
   "label": "道後",
   "officialName": "松山・道後"
  },
- "dataAsOf": "2026-12-14",
+ "dataAsOf": "2026-12-15",
  "detection": {
   "type": "vacant",
   "checkinDate": "2026-12-19",
@@ -24,7 +24,7 @@
    "label": "松山・道後エリアの掲載施設数"
   },
   "minPrice": 3200,
-  "medianPrice": 8875,
+  "medianPrice": 9125,
   "reviewAvgMean": 4.33,
   "pricedCount": 28
  },
@@ -152,7 +152,7 @@
    "hotelNo": 13429,
    "name": "道後温泉　大和屋本店",
    "kana": "どうごおんせん　やまとやほんてん",
-   "minCharge": 15369,
+   "minCharge": 17077,
    "reviewAverage": 4.58,
    "reviewCount": 2424,
    "access": "ＪＲ『松山駅』より車で約20分・松山ＩＣより車で約２０分／松山空港より車で約３０分",
@@ -203,7 +203,7 @@
    "hotelNo": 80639,
    "name": "東道後のそらともり",
    "kana": "ひがしどうごのそらともり",
-   "minCharge": 14300,
+   "minCharge": 14200,
    "reviewAverage": 4.47,
    "reviewCount": 741,
    "access": "伊予鉄バス１０番線「日尾公園前」バス停から徒歩０分／伊予鉄・郊外電車横河原線「久米駅」より徒歩３分",
@@ -305,7 +305,7 @@
    "hotelNo": 130460,
    "name": "湯宿　砥邸－ＴＯＴＥＩ－（旧：南道後温泉ホテルていれぎ館）",
    "kana": "ゆやど　とてい",
-   "minCharge": 4070,
+   "minCharge": 4220,
    "reviewAverage": 4.24,
    "reviewCount": 662,
    "access": "松山ＩＣより砥部方面へ１０分砥部町拾町交差点より１００m伊予市方面へ。バスはＪＲ四国で２０分 伊予鉄で３０分、高尾田下車",

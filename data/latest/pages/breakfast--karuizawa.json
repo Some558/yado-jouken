@@ -9,7 +9,7 @@
   "label": "軽井沢",
   "officialName": "軽井沢・佐久・小諸"
  },
- "dataAsOf": "2026-12-14",
+ "dataAsOf": "2026-12-15",
  "detection": {
   "type": "vacant",
   "checkinDate": "2026-12-19",
@@ -24,7 +24,7 @@
    "label": "軽井沢・佐久・小諸エリアの掲載施設数"
   },
   "minPrice": 2915,
-  "medianPrice": 8800,
+  "medianPrice": 8666,
   "reviewAvgMean": 4.37,
   "pricedCount": 65
  },
@@ -84,7 +84,7 @@
    "hotelNo": 44294,
    "name": "オーベルジュ・ド・プリマヴェーラ",
    "kana": "ぷりまう゛ぇーら",
-   "minCharge": 9855,
+   "minCharge": 5855,
    "reviewAverage": 4.79,
    "reviewCount": 136,
    "access": "北陸新幹線　軽井沢駅より徒歩７分",

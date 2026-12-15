@@ -9,7 +9,7 @@
   "label": "箱根",
   "officialName": "箱根"
  },
- "dataAsOf": "2026-12-14",
+ "dataAsOf": "2026-12-15",
  "detection": {
   "type": "facility"
  },
@@ -22,7 +22,7 @@
    "label": "当サイト掲載施設(人気上位)数"
   },
   "minPrice": 6000,
-  "medianPrice": 13750,
+  "medianPrice": 13200,
   "reviewAvgMean": 4.37,
   "pricedCount": 41
  },

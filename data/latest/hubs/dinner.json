@@ -3,7 +3,7 @@
   "slug": "dinner",
   "label": "夕食付きプラン"
  },
- "dataAsOf": "2026-12-14",
+ "dataAsOf": "2026-12-15",
  "areas": [
   {
    "area": {
@@ -27,7 +27,7 @@
    "slug": "dinner--kusatsu",
    "matchCount": 43,
    "matchRate": 27.4,
-   "minPrice": 5061,
+   "minPrice": 5271,
    "medianPrice": 12107,
    "reviewAvgMean": 4.42
   },
@@ -41,7 +41,7 @@
    "matchCount": 59,
    "matchRate": 21.2,
    "minPrice": 2500,
-   "medianPrice": 10299,
+   "medianPrice": 10750,
    "reviewAvgMean": 4.29
   },
   {
@@ -79,7 +79,7 @@
    "slug": "dinner--kinosaki",
    "matchCount": 54,
    "matchRate": 33.8,
-   "minPrice": 3900,
+   "minPrice": 3400,
    "medianPrice": 14000,
    "reviewAvgMean": 4.34
   },
@@ -92,7 +92,7 @@
    "slug": "dinner--ikaho",
    "matchCount": 21,
    "matchRate": 29.2,
-   "minPrice": 5000,
+   "minPrice": 1500,
    "medianPrice": 8800,
    "reviewAvgMean": 4.1
   },
@@ -106,7 +106,7 @@
    "matchCount": 107,
    "matchRate": 30.1,
    "minPrice": 2110,
-   "medianPrice": 9300,
+   "medianPrice": 9160,
    "reviewAvgMean": 4.44
   },
   {
@@ -132,7 +132,7 @@
    "matchCount": 27,
    "matchRate": 14.8,
    "minPrice": 3000,
-   "medianPrice": 8325,
+   "medianPrice": 8575,
    "reviewAvgMean": 4.35
   }
  ]

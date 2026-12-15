@@ -9,7 +9,7 @@
   "label": "那須",
   "officialName": "那須・板室・黒磯"
  },
- "dataAsOf": "2026-12-14",
+ "dataAsOf": "2026-12-15",
  "detection": {
   "type": "vacant",
   "checkinDate": "2026-12-19",
@@ -24,9 +24,9 @@
    "label": "那須・板室・黒磯エリアの掲載施設数"
   },
   "minPrice": 2110,
-  "medianPrice": 9160,
+  "medianPrice": 9020,
   "reviewAvgMean": 4.43,
-  "pricedCount": 70
+  "pricedCount": 71
  },
  "hotels": [
   {
@@ -370,5 +370,5 @@
    "special": "那須高原の自然に包まれた宿。異なる趣の源泉掛流し露天付客室もあり、旬の素材を活かした料理が自慢。"
   }
  ],
- "listedMatchCount": 70
+ "listedMatchCount": 71
 }

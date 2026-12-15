@@ -9,7 +9,7 @@
   "label": "伊香保",
   "officialName": "伊香保温泉・渋川"
  },
- "dataAsOf": "2026-12-14",
+ "dataAsOf": "2026-12-15",
  "detection": {
   "type": "facility"
  },
@@ -21,8 +21,8 @@
    "value": 72,
    "label": "当サイト掲載施設(人気上位)数"
   },
-  "minPrice": 4620,
-  "medianPrice": 9120,
+  "minPrice": 1500,
+  "medianPrice": 9295,
   "reviewAvgMean": 4.24,
   "pricedCount": 32
  },
@@ -201,7 +201,7 @@
    "hotelNo": 7170,
    "name": "伊香保温泉　温泉宿　塚越屋七兵衛",
    "kana": "いかほおんせん　おんせんやど　つかごしやしちべえ",
-   "minCharge": 8855,
+   "minCharge": 9240,
    "reviewAverage": 4.36,
    "reviewCount": 966,
    "access": "関越自動車道 渋川・伊香保ICより車にて20分　※路線バス・高速バスをご利用の際はバス停送迎有（到着時連絡）",
@@ -269,7 +269,7 @@
    "hotelNo": 28606,
    "name": "伊香保温泉　福一",
    "kana": "いかほおんせん　ふくいち",
-   "minCharge": 9240,
+   "minCharge": 9900,
    "reviewAverage": 4.33,
    "reviewCount": 1759,
    "access": "渋川駅より伊香保温泉行きバス30分、終点伊香保温泉下車。新宿駅新南口発着の高速バス有※バス停から徒歩数分バス停まで送迎有",

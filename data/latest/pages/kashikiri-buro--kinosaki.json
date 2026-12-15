@@ -9,7 +9,7 @@
   "label": "城崎",
   "officialName": "城崎温泉・豊岡・出石・神鍋"
  },
- "dataAsOf": "2026-12-14",
+ "dataAsOf": "2026-12-15",
  "detection": {
   "type": "facility"
  },
@@ -22,7 +22,7 @@
    "label": "当サイト掲載施設(人気上位)数"
   },
   "minPrice": 6000,
-  "medianPrice": 16500,
+  "medianPrice": 17050,
   "reviewAvgMean": 4.46,
   "pricedCount": 40
  },
@@ -334,27 +334,10 @@
    "special": "いつでも「ただいま」と帰れるもうひとつの場所に。温泉街の路地奥、夫婦で営む小さな湯宿です。"
   },
   {
-   "hotelNo": 9429,
-   "name": "城崎温泉　新かめや",
-   "kana": "きのさきおんせん　しんかめや",
-   "minCharge": 16500,
-   "reviewAverage": 4.5,
-   "reviewCount": 140,
-   "access": "ＪＲ城崎温泉駅より徒歩７分／ 中国自動車道吉川IC～舞鶴自動車道～北近畿豊岡自動車～和田山ICより70分",
-   "address1": "兵庫県",
-   "address2": "豊岡市城崎町湯島279",
-   "infoUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D9429",
-   "planUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FcHNRi%2F%3Ff_no%3D9429%26f_flg%3DPLAN",
-   "reviewUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FRmfmX%2F%3Ff_hotel_no%3D9429",
-   "thumbnail": "https://img.travel.rakuten.co.jp/HIMG/90/9429.jpg",
-   "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/9429/9429.jpg",
-   "special": "家庭的サービスと料理自慢の宿　貸切可能な大小2つの家族風呂はカップルにご家族に大変人気です"
-  },
-  {
    "hotelNo": 70350,
    "name": "城崎温泉　心の宿　三國屋",
    "kana": "こころのやど　みくにや",
-   "minCharge": 18700,
+   "minCharge": 29700,
    "reviewAverage": 4.5,
    "reviewCount": 256,
    "access": "電車：京都・大阪より約2時間半。城崎温泉駅より徒歩３分　車：北近畿豊岡道但馬空港ICから30分　専用駐車場あり",
@@ -366,6 +349,23 @@
    "thumbnail": "https://img.travel.rakuten.co.jp/HIMG/90/70350.jpg",
    "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/70350/70350.jpg",
    "special": "客室12室のこじんまりした駅通りの隠れ宿。当館前にある人力車が目印の好立地な宿。"
+  },
+  {
+   "hotelNo": 9429,
+   "name": "城崎温泉　新かめや",
+   "kana": "きのさきおんせん　しんかめや",
+   "minCharge": 30800,
+   "reviewAverage": 4.5,
+   "reviewCount": 140,
+   "access": "ＪＲ城崎温泉駅より徒歩７分／ 中国自動車道吉川IC～舞鶴自動車道～北近畿豊岡自動車～和田山ICより70分",
+   "address1": "兵庫県",
+   "address2": "豊岡市城崎町湯島279",
+   "infoUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D9429",
+   "planUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FcHNRi%2F%3Ff_no%3D9429%26f_flg%3DPLAN",
+   "reviewUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FRmfmX%2F%3Ff_hotel_no%3D9429",
+   "thumbnail": "https://img.travel.rakuten.co.jp/HIMG/90/9429.jpg",
+   "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/9429/9429.jpg",
+   "special": "家庭的サービスと料理自慢の宿　貸切可能な大小2つの家族風呂はカップルにご家族に大変人気です"
   }
  ],
  "listedMatchCount": 41

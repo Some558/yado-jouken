@@ -9,7 +9,7 @@
   "label": "由布院",
   "officialName": "湯布院・湯平"
  },
- "dataAsOf": "2026-12-14",
+ "dataAsOf": "2026-12-15",
  "detection": {
   "type": "facility"
  },
@@ -116,7 +116,7 @@
    "hotelNo": 198450,
    "name": "ＨＯＴＥＬ　ＭＯＤＡ",
    "kana": "ほてる もだ",
-   "minCharge": 31100,
+   "minCharge": 26900,
    "reviewAverage": 4.88,
    "reviewCount": 8,
    "access": "JR久大本線「由布院駅」から徒歩約30分～40分、またはタクシーで約5～10分。",
@@ -286,7 +286,7 @@
    "hotelNo": 181856,
    "name": "由布院温泉　旅館　はちすの糸",
    "kana": "ゆふいんおんせん　りょかん　はちすのいと",
-   "minCharge": 17900,
+   "minCharge": 17400,
    "reviewAverage": 4.76,
    "reviewCount": 56,
    "access": "湯布院I.Cから車で約5分、JR「由布院駅」より徒歩12分、「由布院駅前バスセンター」より徒歩12分",

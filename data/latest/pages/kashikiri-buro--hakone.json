@@ -9,7 +9,7 @@
   "label": "箱根",
   "officialName": "箱根"
  },
- "dataAsOf": "2026-12-14",
+ "dataAsOf": "2026-12-15",
  "detection": {
   "type": "facility"
  },
@@ -252,7 +252,7 @@
    "hotelNo": 73891,
    "name": "ホテルハーヴェスト箱根甲子園",
    "kana": "はーヴぇすとはこねこうしえん",
-   "minCharge": 13750,
+   "minCharge": 13200,
    "reviewAverage": 4.37,
    "reviewCount": 754,
    "access": "小田原駅東口より箱根登山バス「桃源台行き」で約50分、箱根湯本駅より約30分、仙石案内所前下車徒歩約6分",
@@ -337,7 +337,7 @@
    "hotelNo": 172913,
    "name": "箱根　ゆとわ",
    "kana": "はこね　ゆとわ",
-   "minCharge": 9660,
+   "minCharge": 10235,
    "reviewAverage": 4.27,
    "reviewCount": 566,
    "access": "箱根登山鉄道　強羅駅より徒歩にて約５分",

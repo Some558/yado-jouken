@@ -9,7 +9,7 @@
   "label": "軽井沢",
   "officialName": "軽井沢・佐久・小諸"
  },
- "dataAsOf": "2026-12-14",
+ "dataAsOf": "2026-12-15",
  "detection": {
   "type": "facility"
  },
@@ -235,7 +235,7 @@
    "hotelNo": 177441,
    "name": "ホテルハーヴェスト軽井沢",
    "kana": "はーヴぇすとかるいざわ",
-   "minCharge": 19400,
+   "minCharge": 17600,
    "reviewAverage": 4.38,
    "reviewCount": 271,
    "access": "軽井沢駅よりお車にて約１５分",
@@ -286,7 +286,7 @@
    "hotelNo": 177042,
    "name": "ザ　グラン　リゾート　エレガンテ軽井沢",
    "kana": "ざ　ぐらん　りぞーと　えれがんて　かるいざわ",
-   "minCharge": 4700,
+   "minCharge": 5000,
    "reviewAverage": 4.09,
    "reviewCount": 303,
    "access": "軽井沢駅北口よりタクシーにて３分  徒歩で12分　　お車利用の場合は、軽井沢駅を目指してください。　",
@@ -354,7 +354,7 @@
    "hotelNo": 199165,
    "name": "ＨＡＣＩＥＮＤＡ　ＫＡＲＵＩＺＡＷＡ　ＨＯＴＥＬ（ハシェンダ　軽井沢　ホテル）",
    "kana": "はしぇんだ　かるいざわ　ほてる",
-   "minCharge": 34281,
+   "minCharge": 37440,
    "reviewAverage": null,
    "reviewCount": 3,
    "access": "軽井沢駅より徒歩1分（駅直結）",
