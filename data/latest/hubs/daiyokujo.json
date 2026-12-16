@@ -3,7 +3,7 @@
   "slug": "daiyokujo",
   "label": "大浴場"
  },
- "dataAsOf": "2026-12-15",
+ "dataAsOf": "2026-12-16",
  "areas": [
   {
    "area": {
@@ -14,8 +14,8 @@
    "slug": "daiyokujo--hakone",
    "matchCount": 100,
    "matchRate": 27.0,
-   "minPrice": 5500,
-   "medianPrice": 11724,
+   "minPrice": 4950,
+   "medianPrice": 11374,
    "reviewAvgMean": 4.3
   },
   {
@@ -27,8 +27,8 @@
    "slug": "daiyokujo--kusatsu",
    "matchCount": 38,
    "matchRate": 24.2,
-   "minPrice": 4501,
-   "medianPrice": 11550,
+   "minPrice": 4058,
+   "medianPrice": 11825,
    "reviewAvgMean": 4.32
   },
   {
@@ -39,7 +39,7 @@
    },
    "slug": "daiyokujo--atami",
    "matchCount": 51,
-   "matchRate": 18.3,
+   "matchRate": 18.4,
    "minPrice": 2500,
    "medianPrice": 10049,
    "reviewAvgMean": 4.24
@@ -54,7 +54,7 @@
    "matchCount": 34,
    "matchRate": 12.8,
    "minPrice": 2550,
-   "medianPrice": 8000,
+   "medianPrice": 7700,
    "reviewAvgMean": 4.23
   },
   {
@@ -65,7 +65,7 @@
    },
    "slug": "daiyokujo--yufuin",
    "matchCount": 18,
-   "matchRate": 5.6,
+   "matchRate": 5.5,
    "minPrice": 8800,
    "medianPrice": 23000,
    "reviewAvgMean": 4.41
@@ -78,7 +78,7 @@
    },
    "slug": "daiyokujo--kinosaki",
    "matchCount": 28,
-   "matchRate": 17.5,
+   "matchRate": 17.6,
    "minPrice": 3000,
    "medianPrice": 10000,
    "reviewAvgMean": 4.28

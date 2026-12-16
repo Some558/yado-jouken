@@ -9,7 +9,7 @@
   "label": "別府",
   "officialName": "別府・日出"
  },
- "dataAsOf": "2026-12-15",
+ "dataAsOf": "2026-12-16",
  "detection": {
   "type": "facility"
  },
@@ -22,7 +22,7 @@
    "label": "当サイト掲載施設(人気上位)数"
   },
   "minPrice": 2500,
-  "medianPrice": 9900,
+  "medianPrice": 10400,
   "reviewAvgMean": 4.43,
   "pricedCount": 35
  },
@@ -65,7 +65,7 @@
    "hotelNo": 153304,
    "name": "別府温泉　匠晴の宿　心庵",
    "kana": "しょうせいのやど　しんあん",
-   "minCharge": 11550,
+   "minCharge": 13310,
    "reviewAverage": 4.85,
    "reviewCount": 277,
    "access": "的ヶ浜公園前バス停より徒歩6分 別府駅より徒歩15分 別府ICより車で15分 別府駅より車で5分 大分空港より車で50分",
@@ -232,6 +232,23 @@
    "special": "別府湾の波先、高崎山の見事な稜線が広がる、「しおり」自慢の眺望に心を緩めてください。"
   },
   {
+   "hotelNo": 136033,
+   "name": "別府鉄輪温泉　割烹旅館　かんな和別邸",
+   "kana": "べっぷかんなわおんせん　かっぽうりょかん　かんなわべってい",
+   "minCharge": 18062,
+   "reviewAverage": 4.54,
+   "reviewCount": 224,
+   "access": "ＪＲ　別府駅より亀の井バスにて海地獄で降りてかんなわ交番側にくだる　",
+   "address1": "大分県",
+   "address2": "別府市火売1組",
+   "infoUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D136033",
+   "planUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FcHNRi%2F%3Ff_no%3D136033%26f_flg%3DPLAN",
+   "reviewUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FRmfmX%2F%3Ff_hotel_no%3D136033",
+   "thumbnail": "https://img.travel.rakuten.co.jp/HIMG/90/136033.jpg",
+   "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/136033/136033.jpg",
+   "special": "【PCページでご覧頂くとより見やすくなります。　】　木々に囲まれた全６室の静かな料理宿　"
+  },
+  {
    "hotelNo": 183153,
    "name": "鉄輪温泉　八葉",
    "kana": "かんなわおんせん　はちよう",
@@ -249,27 +266,10 @@
    "special": "【１日８室限定】湯けむりに佇む、関あじ・豊後牛など大分県産の食材をふんだんに使用した料理宿"
   },
   {
-   "hotelNo": 136033,
-   "name": "別府鉄輪温泉　割烹旅館　かんな和別邸",
-   "kana": "べっぷかんなわおんせん　かっぽうりょかん　かんなわべってい",
-   "minCharge": 35550,
-   "reviewAverage": 4.54,
-   "reviewCount": 224,
-   "access": "ＪＲ　別府駅より亀の井バスにて海地獄で降りてかんなわ交番側にくだる　",
-   "address1": "大分県",
-   "address2": "別府市火売1組",
-   "infoUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D136033",
-   "planUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FcHNRi%2F%3Ff_no%3D136033%26f_flg%3DPLAN",
-   "reviewUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FRmfmX%2F%3Ff_hotel_no%3D136033",
-   "thumbnail": "https://img.travel.rakuten.co.jp/HIMG/90/136033.jpg",
-   "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/136033/136033.jpg",
-   "special": "【PCページでご覧頂くとより見やすくなります。　】　木々に囲まれた全６室の静かな料理宿　"
-  },
-  {
    "hotelNo": 188238,
    "name": "別府八湯　御宿　野乃別府（ドーミーイン・御宿野乃　ホテルズグループ）",
    "kana": "べっぷはっとう　おんやどののべっぷ",
-   "minCharge": 9500,
+   "minCharge": 10925,
    "reviewAverage": 4.52,
    "reviewCount": 888,
    "access": "別府駅東口より徒歩約1分！",
@@ -303,7 +303,7 @@
    "hotelNo": 135400,
    "name": "別府鉄輪温泉　和の宿　夢月（なごみのやど　むつき）",
    "kana": "べっぷかんなわおんせん　なごみのやど　むつき",
-   "minCharge": 8000,
+   "minCharge": 6900,
    "reviewAverage": 4.5,
    "reviewCount": 806,
    "access": "大分空港からバスで約１時間　別府インターから車で３分　別府駅から車で１５分",
@@ -320,7 +320,7 @@
    "hotelNo": 72876,
    "name": "別府観海寺温泉　旅亭　松葉屋",
    "kana": "べっぷかんかいじおんせん　りょてい　まつばや",
-   "minCharge": 17550,
+   "minCharge": 16340,
    "reviewAverage": 4.45,
    "reviewCount": 407,
    "access": "別府駅よりお車にて７分",

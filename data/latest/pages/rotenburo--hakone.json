@@ -9,7 +9,7 @@
   "label": "箱根",
   "officialName": "箱根"
  },
- "dataAsOf": "2026-12-15",
+ "dataAsOf": "2026-12-16",
  "detection": {
   "type": "facility"
  },
@@ -21,7 +21,7 @@
    "value": 90,
    "label": "当サイト掲載施設(人気上位)数"
   },
-  "minPrice": 6000,
+  "minPrice": 4950,
   "medianPrice": 13100,
   "reviewAvgMean": 4.37,
   "pricedCount": 68
@@ -82,7 +82,7 @@
    "hotelNo": 28275,
    "name": "箱根芦ノ湖温泉　和心亭　豊月",
    "kana": "あしのこおんせん　わしんてい　ほうげつ",
-   "minCharge": 36500,
+   "minCharge": 33000,
    "reviewAverage": 4.8,
    "reviewCount": 399,
    "access": "小田急線・箱根湯本駅～バス、またはタクシー／「元箱根」または「元箱根港」バス停より送迎あり",
@@ -99,7 +99,7 @@
    "hotelNo": 151465,
    "name": "箱根・翠松園",
    "kana": "はこね・すいしょうえん",
-   "minCharge": 48400,
+   "minCharge": 50150,
    "reviewAverage": 4.78,
    "reviewCount": 96,
    "access": "箱根登山鉄道「小涌谷駅」より送迎（要予約）",
@@ -201,7 +201,7 @@
    "hotelNo": 107882,
    "name": "箱根湯本温泉　木もれびの宿　ふるさと",
    "kana": "はこねゆもとおんせん　こもれびのやど　ふるさと",
-   "minCharge": 9000,
+   "minCharge": 10700,
    "reviewAverage": 4.67,
    "reviewCount": 533,
    "access": "箱根湯本駅から箱根湯本温泉郷共同バスで約５分　※送迎サービスはございません",
@@ -218,7 +218,7 @@
    "hotelNo": 146841,
    "name": "強羅　月の泉",
    "kana": "ごうら　つきのいずみ",
-   "minCharge": 17300,
+   "minCharge": 18300,
    "reviewAverage": 4.59,
    "reviewCount": 421,
    "access": "強羅駅からはタクシー、またはケーブルカーで中強羅駅左側ホームを降り、徒歩約5分です。（当館では送迎を行っておりません。）",

@@ -4,7 +4,7 @@
   "label": "軽井沢",
   "officialName": "軽井沢・佐久・小諸"
  },
- "dataAsOf": "2026-12-15",
+ "dataAsOf": "2026-12-16",
  "recordCount": 283,
  "conditions": [
   {
@@ -55,6 +55,28 @@
  ],
  "hotels": [
   {
+   "hotelNo": 178384,
+   "name": "Ｖｉｌｌａ　Ｍｅｔｓａ　ＫＡＲＵＩＺＡＷＡ",
+   "kana": "ヴぃらめっさ　かるいざわ",
+   "minCharge": 16700,
+   "reviewAverage": 5.0,
+   "reviewCount": 6,
+   "access": "しなの鉄道　信濃追分駅よりお車にて約１０分",
+   "address1": "長野県",
+   "address2": "北佐久郡軽井沢町長倉大日向5595-1",
+   "infoUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D178384",
+   "planUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FcHNRi%2F%3Ff_no%3D178384%26f_flg%3DPLAN",
+   "reviewUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FRmfmX%2F%3Ff_hotel_no%3D178384",
+   "thumbnail": "https://img.travel.rakuten.co.jp/HIMG/90/178384.jpg",
+   "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/178384/178384.jpg",
+   "special": "軽井沢の自然の中で非日常を贅沢に愉しむ北欧風ヴィラ",
+   "conditions": [
+    "kinen",
+    "breakfast",
+    "dinner"
+   ]
+  },
+  {
    "hotelNo": 192929,
    "name": "ＧＬＡＭＤＡＹ　ＳＴＹＬＥ　ＨＯＴＥＬ　ＳＵＩＴＥ　山ノ麓",
    "kana": "グランディスタイル ホテルスイート ヤマノフモト",
@@ -73,28 +95,6 @@
    "conditions": [
     "sauna",
     "pet-ok"
-   ]
-  },
-  {
-   "hotelNo": 178384,
-   "name": "Ｖｉｌｌａ　Ｍｅｔｓａ　ＫＡＲＵＩＺＡＷＡ",
-   "kana": "ヴぃらめっさ　かるいざわ",
-   "minCharge": 20600,
-   "reviewAverage": 5.0,
-   "reviewCount": 6,
-   "access": "しなの鉄道　信濃追分駅よりお車にて約１０分",
-   "address1": "長野県",
-   "address2": "北佐久郡軽井沢町長倉大日向5595-1",
-   "infoUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D178384",
-   "planUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FcHNRi%2F%3Ff_no%3D178384%26f_flg%3DPLAN",
-   "reviewUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FRmfmX%2F%3Ff_hotel_no%3D178384",
-   "thumbnail": "https://img.travel.rakuten.co.jp/HIMG/90/178384.jpg",
-   "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/178384/178384.jpg",
-   "special": "軽井沢の自然の中で非日常を贅沢に愉しむ北欧風ヴィラ",
-   "conditions": [
-    "kinen",
-    "breakfast",
-    "dinner"
    ]
   },
   {
@@ -280,28 +280,6 @@
    ]
   },
   {
-   "hotelNo": 28308,
-   "name": "万平ホテル",
-   "kana": "まんぺいほてる",
-   "minCharge": 18594,
-   "reviewAverage": 4.71,
-   "reviewCount": 556,
-   "access": "JR北陸新幹線軽井沢駅よりタクシーで約5分／上信越道碓氷軽井沢ICより車で約20分",
-   "address1": "長野県",
-   "address2": "北佐久郡軽井沢町軽井沢925",
-   "infoUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D28308",
-   "planUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FcHNRi%2F%3Ff_no%3D28308%26f_flg%3DPLAN",
-   "reviewUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FRmfmX%2F%3Ff_hotel_no%3D28308",
-   "thumbnail": "https://img.travel.rakuten.co.jp/HIMG/90/28308.jpg",
-   "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/28308/28308.jpg",
-   "special": "軽井沢の歴史とともに歩み続けるクラシックホテル",
-   "conditions": [
-    "kinen",
-    "breakfast",
-    "dinner"
-   ]
-  },
-  {
    "hotelNo": 167023,
    "name": "ルグラン軽井沢ホテル＆リゾート（グランベルホテルズ＆リゾーツ）",
    "kana": "るぐらん　かるいざわほてる　あんど　りぞーと",
@@ -325,6 +303,28 @@
     "dinner",
     "rotenburo",
     "sauna"
+   ]
+  },
+  {
+   "hotelNo": 28308,
+   "name": "万平ホテル",
+   "kana": "まんぺいほてる",
+   "minCharge": 20113,
+   "reviewAverage": 4.71,
+   "reviewCount": 556,
+   "access": "JR北陸新幹線軽井沢駅よりタクシーで約5分／上信越道碓氷軽井沢ICより車で約20分",
+   "address1": "長野県",
+   "address2": "北佐久郡軽井沢町軽井沢925",
+   "infoUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D28308",
+   "planUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FcHNRi%2F%3Ff_no%3D28308%26f_flg%3DPLAN",
+   "reviewUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FRmfmX%2F%3Ff_hotel_no%3D28308",
+   "thumbnail": "https://img.travel.rakuten.co.jp/HIMG/90/28308.jpg",
+   "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/28308/28308.jpg",
+   "special": "軽井沢の歴史とともに歩み続けるクラシックホテル",
+   "conditions": [
+    "kinen",
+    "breakfast",
+    "dinner"
    ]
   },
   {
@@ -354,7 +354,7 @@
    "hotelNo": 167027,
    "name": "旧軽井沢ＫＩＫＹＯキュリオ・コレクションｂｙヒルトン",
    "kana": "きゅうかるいざわききょうきゅりおこれくしょんばいひるとん",
-   "minCharge": 21812,
+   "minCharge": 20729,
    "reviewAverage": 4.7,
    "reviewCount": 214,
    "access": "軽井沢駅より送迎車で約５分（無料送迎サービスはご宿泊者限定）／徒歩にて約１５分",
@@ -425,7 +425,7 @@
    "hotelNo": 25164,
    "name": "島崎藤村ゆかりの宿　中棚荘",
    "kana": "しまざきとうそんゆかりのやど　なかだなそう",
-   "minCharge": 14700,
+   "minCharge": 11700,
    "reviewAverage": 4.66,
    "reviewCount": 549,
    "access": "しなの鉄道「小諸駅」又はJR小海線「小諸駅」／上信越自動車道 小諸ＩＣより車で10分",
@@ -1343,7 +1343,7 @@
    "hotelNo": 178462,
    "name": "ＳＯＲＡ　ＨＯＴＥＬ　ＫＡＲＵＩＺＡＷＡ　ＯＵＴＬＥＴ",
    "kana": "そら　ほてる　かるいざわ　あうとれっと",
-   "minCharge": 6100,
+   "minCharge": 6000,
    "reviewAverage": 4.21,
    "reviewCount": 163,
    "access": "長野新幹線　軽井沢駅よりお車にて約５分",
@@ -1879,26 +1879,6 @@
    ]
   },
   {
-   "hotelNo": 79488,
-   "name": "軽井沢村ホテル",
-   "kana": "かるいざわむらほてる",
-   "minCharge": 4850,
-   "reviewAverage": 3.86,
-   "reviewCount": 294,
-   "access": "ＪＲ　軽井沢駅より車で３分            上信越自動車道　碓氷軽井沢ICより車で約８分",
-   "address1": "長野県",
-   "address2": "北佐久郡軽井沢町長倉10-86",
-   "infoUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D79488",
-   "planUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FcHNRi%2F%3Ff_no%3D79488%26f_flg%3DPLAN",
-   "reviewUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FRmfmX%2F%3Ff_hotel_no%3D79488",
-   "thumbnail": "https://img.travel.rakuten.co.jp/HIMG/90/79488.jpg",
-   "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/79488/79488.jpg",
-   "special": "アウトレット徒歩10分プリンス通 ミニキッチン付プチホテル　　　",
-   "conditions": [
-    "kinen"
-   ]
-  },
-  {
    "hotelNo": 139851,
    "name": "菱野温泉　上の湯　薬師館",
    "kana": "ひしのおんせん　かみのゆ　やくしかん",
@@ -2030,6 +2010,26 @@
    "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/76446/76446.jpg",
    "special": "軽井沢グリーンライン沿いにあるお洒落なホテル。観光スポットへの便利さと、インターネットOK.",
    "conditions": []
+  },
+  {
+   "hotelNo": 129421,
+   "name": "布引温泉　こもろ",
+   "kana": "ぬのびきおんせん　こもろ",
+   "minCharge": 10500,
+   "reviewAverage": null,
+   "reviewCount": null,
+   "access": "小諸駅よりお車で７分",
+   "address1": "長野県",
+   "address2": "小諸市大久保620-3",
+   "infoUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D129421",
+   "planUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FcHNRi%2F%3Ff_no%3D129421%26f_flg%3DPLAN",
+   "reviewUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FRmfmX%2F%3Ff_hotel_no%3D129421",
+   "thumbnail": "https://img.travel.rakuten.co.jp/HIMG/90/129421.jpg",
+   "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/129421/129421.jpg",
+   "special": "■牛に引かれて善光寺伝説発祥の地■浅間山の絶景を愛でながら湯浴み-信州食材を大切にした料理",
+   "conditions": [
+    "rotenburo"
+   ]
   },
   {
    "hotelNo": 199165,

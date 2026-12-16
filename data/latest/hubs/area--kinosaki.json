@@ -4,8 +4,8 @@
   "label": "城崎",
   "officialName": "城崎温泉・豊岡・出石・神鍋"
  },
- "dataAsOf": "2026-12-15",
- "recordCount": 160,
+ "dataAsOf": "2026-12-16",
+ "recordCount": 159,
  "conditions": [
   {
    "condition": "onsen",
@@ -456,7 +456,7 @@
    "hotelNo": 144559,
    "name": "城崎温泉　但馬牛極みの宿　小宿　縁",
    "kana": "きのさきおんせん　たじまうしきわみのやど　こやど　えん",
-   "minCharge": 15950,
+   "minCharge": 19250,
    "reviewAverage": 4.68,
    "reviewCount": 304,
    "access": "JR城崎温泉駅より徒歩で３分 。北近畿豊岡道但馬空港ICより国道３１２号線、県道３号線経由で城崎温泉まで約３０分。",
@@ -1144,7 +1144,7 @@
    "hotelNo": 56184,
    "name": "城崎温泉　つるや旅館",
    "kana": "きのさきおんせん　つるや",
-   "minCharge": 11000,
+   "minCharge": 8800,
    "reviewAverage": 4.4,
    "reviewCount": 168,
    "access": "ＪＲ城崎温泉駅より、徒歩１２分。",
@@ -1747,7 +1747,7 @@
    "hotelNo": 140777,
    "name": "城崎温泉　月本屋旅館",
    "kana": "きのさきおんせん　つきもとやりょかん",
-   "minCharge": 25300,
+   "minCharge": 24200,
    "reviewAverage": 4.0,
    "reviewCount": 108,
    "access": "ＪＲ：城崎温泉駅より徒歩にて約８分　お車：豊岡出石ICより20分",

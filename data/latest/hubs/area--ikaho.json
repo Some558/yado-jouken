@@ -4,7 +4,7 @@
   "label": "伊香保",
   "officialName": "伊香保温泉・渋川"
  },
- "dataAsOf": "2026-12-15",
+ "dataAsOf": "2026-12-16",
  "recordCount": 72,
  "conditions": [
   {
@@ -949,7 +949,7 @@
    "hotelNo": 68663,
    "name": "大江戸温泉物語Ｐｒｅｍｉｕｍ　伊香保",
    "kana": "おおえどおんせんものがたりぷれみあむ　いかほ",
-   "minCharge": 10500,
+   "minCharge": 9600,
    "reviewAverage": 4.01,
    "reviewCount": 1008,
    "access": "ＪＲ　渋川駅より関越交通バス伊香保榛名口行に乗車、終点下車で徒歩にて約1分",
@@ -1414,6 +1414,26 @@
    "conditions": []
   },
   {
+   "hotelNo": 7006,
+   "name": "伊香保温泉　大衆旅館　ふくぜん",
+   "kana": "いかほおんせん　たいしゅうりょかん　りょかんふくぜん",
+   "minCharge": null,
+   "reviewAverage": null,
+   "reviewCount": null,
+   "access": "関越自動車道の渋川伊香保ICより伊香保温泉方面へやく9km。高崎駅・前橋駅からも近く車で約40分程度で来れちゃいます♪",
+   "address1": "群馬県",
+   "address2": "渋川市伊香保町伊香保396-1",
+   "infoUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D7006",
+   "planUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FcHNRi%2F%3Ff_no%3D7006%26f_flg%3DPLAN",
+   "reviewUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FRmfmX%2F%3Ff_hotel_no%3D7006",
+   "thumbnail": "https://img.travel.rakuten.co.jp/HIMG/90/7006.jpg",
+   "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/7006/7006.jpg",
+   "special": "【部屋食で周りを気にせずのんびりお食事できるプラン多数あり】人気の露天風呂付き客室もオススメ！",
+   "conditions": [
+    "rotenburo"
+   ]
+  },
+  {
    "hotelNo": 7842,
    "name": "【はるな湖の隠れ家】オーベルジュ・セゾンドはるな",
    "kana": "せぞん　ど　はるな",
@@ -1542,26 +1562,6 @@
    "conditions": [
     "rotenburo",
     "sauna"
-   ]
-  },
-  {
-   "hotelNo": 7006,
-   "name": "伊香保温泉　大衆旅館　ふくぜん",
-   "kana": "いかほおんせん　たいしゅうりょかん　りょかんふくぜん",
-   "minCharge": null,
-   "reviewAverage": null,
-   "reviewCount": null,
-   "access": "関越自動車道の渋川伊香保ICより伊香保温泉方面へやく9km。高崎駅・前橋駅からも近く車で約40分程度で来れちゃいます♪",
-   "address1": "群馬県",
-   "address2": "渋川市伊香保町伊香保396-1",
-   "infoUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D7006",
-   "planUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FcHNRi%2F%3Ff_no%3D7006%26f_flg%3DPLAN",
-   "reviewUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FRmfmX%2F%3Ff_hotel_no%3D7006",
-   "thumbnail": "https://img.travel.rakuten.co.jp/HIMG/90/7006.jpg",
-   "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/7006/7006.jpg",
-   "special": "【部屋食で周りを気にせずのんびりお食事できるプラン多数あり】人気の露天風呂付き客室もオススメ！",
-   "conditions": [
-    "rotenburo"
    ]
   },
   {

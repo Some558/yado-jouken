@@ -9,7 +9,7 @@
   "label": "由布院",
   "officialName": "湯布院・湯平"
  },
- "dataAsOf": "2026-12-15",
+ "dataAsOf": "2026-12-16",
  "detection": {
   "type": "vacant",
   "checkinDate": "2026-12-19",
@@ -17,10 +17,10 @@
  },
  "stats": {
   "matchCount": 44,
-  "matchRate": 13.6,
+  "matchRate": 13.5,
   "denominator": {
    "type": "area_total",
-   "value": 324,
+   "value": 325,
    "label": "湯布院・湯平エリアの掲載施設数"
   },
   "minPrice": 8800,
@@ -237,7 +237,7 @@
    "hotelNo": 41833,
    "name": "由布院温泉　山荘　四季庵",
    "kana": "ゆふいんおんせん　さんそう　しきあん",
-   "minCharge": 15400,
+   "minCharge": 14300,
    "reviewAverage": 4.51,
    "reviewCount": 765,
    "access": "湯布院駅より車で１５分／湯布院ＩＣより車で２５分",

@@ -9,7 +9,7 @@
   "label": "熱海",
   "officialName": "熱海"
  },
- "dataAsOf": "2026-12-15",
+ "dataAsOf": "2026-12-16",
  "detection": {
   "type": "facility"
  },
@@ -22,7 +22,7 @@
    "label": "当サイト掲載施設(人気上位)数"
   },
   "minPrice": 4840,
-  "medianPrice": 11500,
+  "medianPrice": 11000,
   "reviewAvgMean": 4.33,
   "pricedCount": 65
  },
@@ -48,7 +48,7 @@
    "hotelNo": 196361,
    "name": "ＮＩＰＰＯＮ　ＲＥＳＯＲＴ　無為自然－ＡＴＡＭＩ－",
    "kana": "にっぽん　りぞーと　むいしぜん　あたみ",
-   "minCharge": 70000,
+   "minCharge": 74000,
    "reviewAverage": 4.93,
    "reviewCount": 21,
    "access": "JR熱海駅経由　JR伊東線「網代」駅下車、タクシー約10分",
@@ -269,7 +269,7 @@
    "hotelNo": 7616,
    "name": "熱海温泉　味と湯の宿　ニューとみよし",
    "kana": "あたみおんせん　あじとゆのやど　にゅーとみよし",
-   "minCharge": 27500,
+   "minCharge": 28600,
    "reviewAverage": 4.59,
    "reviewCount": 2360,
    "access": "国道１３５号線を熱海より伊東方面へ７ｋｍ、長浜海岸前",
@@ -286,7 +286,7 @@
    "hotelNo": 179729,
    "name": "ＳＯＫＩ　ＡＴＡＭＩ（そき　あたみ）",
    "kana": "そき　あたみ",
-   "minCharge": 20468,
+   "minCharge": 20875,
    "reviewAverage": 4.58,
    "reviewCount": 360,
    "access": "JR熱海駅よりお車・タクシーで約１０分",
@@ -337,7 +337,7 @@
    "hotelNo": 179717,
    "name": "ＩＳＨＩＮＯＹＡ熱海／石のや熱海｜ＪＡＰＡＮ　ＢＥＡＵＴＹ　ＲｅＦａ　ＲＯＯＭ",
    "kana": "いしのやあたみ｜じゃぱんびゅーてぃーりふぁるーむ",
-   "minCharge": 22770,
+   "minCharge": 23760,
    "reviewAverage": 4.56,
    "reviewCount": 349,
    "access": "ＪＲ東海道線・熱海駅より車で約10分・熱海駅より無料送迎あり",

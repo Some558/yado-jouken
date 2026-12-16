@@ -9,22 +9,22 @@
   "label": "軽井沢",
   "officialName": "軽井沢・佐久・小諸"
  },
- "dataAsOf": "2026-12-15",
+ "dataAsOf": "2026-12-16",
  "detection": {
   "type": "facility"
  },
  "stats": {
-  "matchCount": 20,
-  "matchRate": 22.2,
+  "matchCount": 21,
+  "matchRate": 23.3,
   "denominator": {
    "type": "listed_top",
    "value": 90,
    "label": "当サイト掲載施設(人気上位)数"
   },
   "minPrice": 3700,
-  "medianPrice": 14583,
+  "medianPrice": 13802,
   "reviewAvgMean": 4.42,
-  "pricedCount": 20
+  "pricedCount": 21
  },
  "hotels": [
   {
@@ -48,7 +48,7 @@
    "hotelNo": 25164,
    "name": "島崎藤村ゆかりの宿　中棚荘",
    "kana": "しまざきとうそんゆかりのやど　なかだなそう",
-   "minCharge": 14700,
+   "minCharge": 11700,
    "reviewAverage": 4.66,
    "reviewCount": 549,
    "access": "しなの鉄道「小諸駅」又はJR小海線「小諸駅」／上信越自動車道 小諸ＩＣより車で10分",
@@ -351,22 +351,22 @@
    "special": "☆8種類の浴槽と2種類のサウナが自慢の天然温泉☆信州佐久平の中心地☆駐車場200台完備（大型OK）"
   },
   {
-   "hotelNo": 199165,
-   "name": "ＨＡＣＩＥＮＤＡ　ＫＡＲＵＩＺＡＷＡ　ＨＯＴＥＬ（ハシェンダ　軽井沢　ホテル）",
-   "kana": "はしぇんだ　かるいざわ　ほてる",
-   "minCharge": 37440,
+   "hotelNo": 129421,
+   "name": "布引温泉　こもろ",
+   "kana": "ぬのびきおんせん　こもろ",
+   "minCharge": 10500,
    "reviewAverage": null,
-   "reviewCount": 3,
-   "access": "軽井沢駅より徒歩1分（駅直結）",
+   "reviewCount": null,
+   "access": "小諸駅よりお車で７分",
    "address1": "長野県",
-   "address2": "北佐久郡軽井沢町大字軽井沢字中谷地1178-1293",
-   "infoUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D199165",
-   "planUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FcHNRi%2F%3Ff_no%3D199165%26f_flg%3DPLAN",
-   "reviewUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FRmfmX%2F%3Ff_hotel_no%3D199165",
-   "thumbnail": "https://img.travel.rakuten.co.jp/HIMG/90/199165.jpg",
-   "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/199165/199165.jpg",
-   "special": "軽井沢駅直結のホテル。ザ・コンランショップ監修の特別な滞在"
+   "address2": "小諸市大久保620-3",
+   "infoUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D129421",
+   "planUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FcHNRi%2F%3Ff_no%3D129421%26f_flg%3DPLAN",
+   "reviewUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FRmfmX%2F%3Ff_hotel_no%3D129421",
+   "thumbnail": "https://img.travel.rakuten.co.jp/HIMG/90/129421.jpg",
+   "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/129421/129421.jpg",
+   "special": "■牛に引かれて善光寺伝説発祥の地■浅間山の絶景を愛でながら湯浴み-信州食材を大切にした料理"
   }
  ],
- "listedMatchCount": 20
+ "listedMatchCount": 21
 }

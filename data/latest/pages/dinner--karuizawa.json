@@ -9,7 +9,7 @@
   "label": "軽井沢",
   "officialName": "軽井沢・佐久・小諸"
  },
- "dataAsOf": "2026-12-15",
+ "dataAsOf": "2026-12-16",
  "detection": {
   "type": "vacant",
   "checkinDate": "2026-12-19",
@@ -24,7 +24,7 @@
    "label": "軽井沢・佐久・小諸エリアの掲載施設数"
   },
   "minPrice": 2915,
-  "medianPrice": 12230,
+  "medianPrice": 11700,
   "reviewAvgMean": 4.43,
   "pricedCount": 45
  },
@@ -33,7 +33,7 @@
    "hotelNo": 178384,
    "name": "Ｖｉｌｌａ　Ｍｅｔｓａ　ＫＡＲＵＩＺＡＷＡ",
    "kana": "ヴぃらめっさ　かるいざわ",
-   "minCharge": 20600,
+   "minCharge": 16700,
    "reviewAverage": 5.0,
    "reviewCount": 6,
    "access": "しなの鉄道　信濃追分駅よりお車にて約１０分",
@@ -149,23 +149,6 @@
    "special": "◆旅慣れた大人のリゾート軽井沢◆人気スポット雲場池まで徒歩10分◆愛犬と過ごす贅沢な時間"
   },
   {
-   "hotelNo": 28308,
-   "name": "万平ホテル",
-   "kana": "まんぺいほてる",
-   "minCharge": 18594,
-   "reviewAverage": 4.71,
-   "reviewCount": 556,
-   "access": "JR北陸新幹線軽井沢駅よりタクシーで約5分／上信越道碓氷軽井沢ICより車で約20分",
-   "address1": "長野県",
-   "address2": "北佐久郡軽井沢町軽井沢925",
-   "infoUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D28308",
-   "planUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FcHNRi%2F%3Ff_no%3D28308%26f_flg%3DPLAN",
-   "reviewUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FRmfmX%2F%3Ff_hotel_no%3D28308",
-   "thumbnail": "https://img.travel.rakuten.co.jp/HIMG/90/28308.jpg",
-   "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/28308/28308.jpg",
-   "special": "軽井沢の歴史とともに歩み続けるクラシックホテル"
-  },
-  {
    "hotelNo": 167023,
    "name": "ルグラン軽井沢ホテル＆リゾート（グランベルホテルズ＆リゾーツ）",
    "kana": "るぐらん　かるいざわほてる　あんど　りぞーと",
@@ -183,10 +166,27 @@
    "special": "【売れ筋ランキング第3位】7万坪の大自然と天然温泉、信州の贅を尽くしたフレンチも高評価"
   },
   {
+   "hotelNo": 28308,
+   "name": "万平ホテル",
+   "kana": "まんぺいほてる",
+   "minCharge": 20113,
+   "reviewAverage": 4.71,
+   "reviewCount": 556,
+   "access": "JR北陸新幹線軽井沢駅よりタクシーで約5分／上信越道碓氷軽井沢ICより車で約20分",
+   "address1": "長野県",
+   "address2": "北佐久郡軽井沢町軽井沢925",
+   "infoUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D28308",
+   "planUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FcHNRi%2F%3Ff_no%3D28308%26f_flg%3DPLAN",
+   "reviewUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FRmfmX%2F%3Ff_hotel_no%3D28308",
+   "thumbnail": "https://img.travel.rakuten.co.jp/HIMG/90/28308.jpg",
+   "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/28308/28308.jpg",
+   "special": "軽井沢の歴史とともに歩み続けるクラシックホテル"
+  },
+  {
    "hotelNo": 167027,
    "name": "旧軽井沢ＫＩＫＹＯキュリオ・コレクションｂｙヒルトン",
    "kana": "きゅうかるいざわききょうきゅりおこれくしょんばいひるとん",
-   "minCharge": 21812,
+   "minCharge": 20729,
    "reviewAverage": 4.7,
    "reviewCount": 214,
    "access": "軽井沢駅より送迎車で約５分（無料送迎サービスはご宿泊者限定）／徒歩にて約１５分",
@@ -237,7 +237,7 @@
    "hotelNo": 25164,
    "name": "島崎藤村ゆかりの宿　中棚荘",
    "kana": "しまざきとうそんゆかりのやど　なかだなそう",
-   "minCharge": 14700,
+   "minCharge": 11700,
    "reviewAverage": 4.66,
    "reviewCount": 549,
    "access": "しなの鉄道「小諸駅」又はJR小海線「小諸駅」／上信越自動車道 小諸ＩＣより車で10分",

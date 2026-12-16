@@ -9,7 +9,7 @@
   "label": "箱根",
   "officialName": "箱根"
  },
- "dataAsOf": "2026-12-15",
+ "dataAsOf": "2026-12-16",
  "detection": {
   "type": "facility"
  },
@@ -21,7 +21,7 @@
    "value": 90,
    "label": "当サイト掲載施設(人気上位)数"
   },
-  "minPrice": 6000,
+  "minPrice": 4950,
   "medianPrice": 13200,
   "reviewAvgMean": 4.37,
   "pricedCount": 41
@@ -65,7 +65,7 @@
    "hotelNo": 151465,
    "name": "箱根・翠松園",
    "kana": "はこね・すいしょうえん",
-   "minCharge": 48400,
+   "minCharge": 50150,
    "reviewAverage": 4.78,
    "reviewCount": 96,
    "access": "箱根登山鉄道「小涌谷駅」より送迎（要予約）",
@@ -235,7 +235,7 @@
    "hotelNo": 16106,
    "name": "小田急　山のホテル",
    "kana": "おだきゅう　やまのほてる",
-   "minCharge": 17600,
+   "minCharge": 15050,
    "reviewAverage": 4.47,
    "reviewCount": 1377,
    "access": "箱根湯本駅より路線バス箱根町行きにて約４０分、元箱根港下車。小田急バスタ新宿から直通高速バス有",
@@ -320,7 +320,7 @@
    "hotelNo": 19684,
    "name": "箱根湯本温泉　ホテル　おかだ",
    "kana": "はこねゆもとおんせん　おかだ",
-   "minCharge": 11800,
+   "minCharge": 11000,
    "reviewAverage": 4.39,
    "reviewCount": 1951,
    "access": "箱根湯本駅～徒歩２０分（温泉郷共同バス有料（詳細は公式ＨＰをご参照下さい）／小田原厚木道路・箱根口～国道１号線経由１５分",
