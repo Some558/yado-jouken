@@ -9,7 +9,7 @@
   "label": "軽井沢",
   "officialName": "軽井沢・佐久・小諸"
  },
- "dataAsOf": "2026-12-17",
+ "dataAsOf": "2026-12-18",
  "detection": {
   "type": "facility"
  },
@@ -22,7 +22,7 @@
    "label": "当サイト掲載施設(人気上位)数"
   },
   "minPrice": 2915,
-  "medianPrice": 9602,
+  "medianPrice": 10070,
   "reviewAvgMean": 4.54,
   "pricedCount": 18
  },
@@ -31,7 +31,7 @@
    "hotelNo": 192929,
    "name": "ＧＬＡＭＤＡＹ　ＳＴＹＬＥ　ＨＯＴＥＬ　ＳＵＩＴＥ　山ノ麓",
    "kana": "グランディスタイル ホテルスイート ヤマノフモト",
-   "minCharge": 17820,
+   "minCharge": 22660,
    "reviewAverage": 5.0,
    "reviewCount": 6,
    "access": "軽井沢駅よりお車で約２分、軽井沢ＩＣよりお車で約１５分",
@@ -252,7 +252,7 @@
    "hotelNo": 172066,
    "name": "ＭＯＲＩＨＡＫＵ",
    "kana": "もりはく",
-   "minCharge": 9350,
+   "minCharge": 10285,
    "reviewAverage": 4.43,
    "reviewCount": 19,
    "access": "軽井沢駅よりお車にて約9分",
@@ -303,7 +303,7 @@
    "hotelNo": 178462,
    "name": "ＳＯＲＡ　ＨＯＴＥＬ　ＫＡＲＵＩＺＡＷＡ　ＯＵＴＬＥＴ",
    "kana": "そら　ほてる　かるいざわ　あうとれっと",
-   "minCharge": 6000,
+   "minCharge": 6100,
    "reviewAverage": 4.21,
    "reviewCount": 163,
    "access": "長野新幹線　軽井沢駅よりお車にて約５分",

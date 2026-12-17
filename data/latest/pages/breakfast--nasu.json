@@ -9,7 +9,7 @@
   "label": "那須",
   "officialName": "那須・板室・黒磯"
  },
- "dataAsOf": "2026-12-17",
+ "dataAsOf": "2026-12-18",
  "detection": {
   "type": "vacant",
   "checkinDate": "2026-12-19",
@@ -17,10 +17,10 @@
  },
  "stats": {
   "matchCount": 115,
-  "matchRate": 32.4,
+  "matchRate": 32.6,
   "denominator": {
    "type": "area_total",
-   "value": 355,
+   "value": 353,
    "label": "那須・板室・黒磯エリアの掲載施設数"
   },
   "minPrice": 2110,
@@ -50,7 +50,7 @@
    "hotelNo": 18978,
    "name": "那須温泉　愛犬と泊まれる美味しいプチホテル　ザ・ハートフィールド・イン",
    "kana": "なすおんせん　あいけんととまれるおいしいぷちほてる　ざ・はーとふぃーるど・いん",
-   "minCharge": 18000,
+   "minCharge": 20000,
    "reviewAverage": 5.0,
    "reviewCount": 117,
    "access": "東北新幹線「那須塩原」駅・宇都宮線「黒磯」駅から車で35分／東北自動車道「那須IC」「白河IC」から車で20分",
@@ -305,7 +305,7 @@
    "hotelNo": 56935,
    "name": "那須温泉山楽",
    "kana": "なすおんせん　さんらく",
-   "minCharge": 28080,
+   "minCharge": 30240,
    "reviewAverage": 4.63,
    "reviewCount": 399,
    "access": "那須塩原駅より車で約３５分／東北自動車道　那須ＩＣより約１５分/無料送迎バスあり。要事前予約",

@@ -3,7 +3,7 @@
   "slug": "onsen",
   "label": "温泉"
  },
- "dataAsOf": "2026-12-17",
+ "dataAsOf": "2026-12-18",
  "areas": [
   {
    "area": {
@@ -13,7 +13,7 @@
    },
    "slug": "onsen--hakone",
    "matchCount": 118,
-   "matchRate": 31.9,
+   "matchRate": 32.0,
    "minPrice": 4800,
    "medianPrice": 11277,
    "reviewAvgMean": 4.33
@@ -26,7 +26,7 @@
    },
    "slug": "onsen--kusatsu",
    "matchCount": 60,
-   "matchRate": 38.2,
+   "matchRate": 38.5,
    "minPrice": 3812,
    "medianPrice": 11000,
    "reviewAvgMean": 4.36
@@ -40,7 +40,7 @@
    "slug": "onsen--atami",
    "matchCount": 68,
    "matchRate": 24.5,
-   "minPrice": 2500,
+   "minPrice": 2700,
    "medianPrice": 10700,
    "reviewAvgMean": 4.27
   },
@@ -67,7 +67,7 @@
    "matchCount": 49,
    "matchRate": 15.1,
    "minPrice": 8800,
-   "medianPrice": 21625,
+   "medianPrice": 20675,
    "reviewAvgMean": 4.45
   },
   {
@@ -78,7 +78,7 @@
    },
    "slug": "onsen--kinosaki",
    "matchCount": 33,
-   "matchRate": 20.8,
+   "matchRate": 20.9,
    "minPrice": 4400,
    "medianPrice": 15400,
    "reviewAvgMean": 4.35
@@ -91,7 +91,7 @@
    },
    "slug": "onsen--ikaho",
    "matchCount": 21,
-   "matchRate": 29.2,
+   "matchRate": 29.6,
    "minPrice": 1500,
    "medianPrice": 8250,
    "reviewAvgMean": 4.12
@@ -104,7 +104,7 @@
    },
    "slug": "onsen--nasu",
    "matchCount": 64,
-   "matchRate": 18.0,
+   "matchRate": 18.1,
    "minPrice": 2110,
    "medianPrice": 9975,
    "reviewAvgMean": 4.4
@@ -130,9 +130,9 @@
    },
    "slug": "onsen--dogo",
    "matchCount": 31,
-   "matchRate": 17.0,
+   "matchRate": 17.2,
    "minPrice": 3200,
-   "medianPrice": 8575,
+   "medianPrice": 8905,
    "reviewAvgMean": 4.33
   }
  ]

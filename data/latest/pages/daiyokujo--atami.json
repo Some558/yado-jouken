@@ -9,7 +9,7 @@
   "label": "熱海",
   "officialName": "熱海"
  },
- "dataAsOf": "2026-12-17",
+ "dataAsOf": "2026-12-18",
  "detection": {
   "type": "vacant",
   "checkinDate": "2026-12-19",
@@ -23,7 +23,7 @@
    "value": 277,
    "label": "熱海エリアの掲載施設数"
   },
-  "minPrice": 2500,
+  "minPrice": 2700,
   "medianPrice": 10149,
   "reviewAvgMean": 4.24,
   "pricedCount": 46
@@ -220,7 +220,7 @@
    "hotelNo": 142952,
    "name": "ホテルグランバッハ熱海クレッシェンド",
    "kana": "ほてるぐらんばっはあたみくれっしぇんど",
-   "minCharge": 36300,
+   "minCharge": 37125,
    "reviewAverage": 4.52,
    "reviewCount": 85,
    "access": "ＪＲ熱海駅よりお車にて約１５分  タクシーで１,５００円程度　　　改装　：2024年8月1日リニューアルOPEN",
@@ -339,7 +339,7 @@
    "hotelNo": 149439,
    "name": "絶景掛け流しの宿　熱海月右衛門",
    "kana": "ぜっけいかけながしのやど　あたみつきえもん",
-   "minCharge": 16800,
+   "minCharge": 16200,
    "reviewAverage": 4.35,
    "reviewCount": 8175,
    "access": "来宮駅よりタクシーで約5分です。 熱海駅よりタクシーで約10分です",

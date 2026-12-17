@@ -9,7 +9,7 @@
   "label": "道後",
   "officialName": "松山・道後"
  },
- "dataAsOf": "2026-12-17",
+ "dataAsOf": "2026-12-18",
  "detection": {
   "type": "vacant",
   "checkinDate": "2026-12-19",
@@ -17,16 +17,16 @@
  },
  "stats": {
   "matchCount": 80,
-  "matchRate": 44.0,
+  "matchRate": 44.4,
   "denominator": {
    "type": "area_total",
-   "value": 182,
+   "value": 180,
    "label": "松山・道後エリアの掲載施設数"
   },
   "minPrice": 1850,
-  "medianPrice": 5280,
+  "medianPrice": 5150,
   "reviewAvgMean": 4.23,
-  "pricedCount": 57
+  "pricedCount": 56
  },
  "hotels": [
   {
@@ -186,7 +186,7 @@
    "hotelNo": 8384,
    "name": "道後プリンスホテル〜旬華趣湯　あったらいいな、が湧く湯宿〜",
    "kana": "どうごおんせん　どうごぷりんすほてる",
-   "minCharge": 7700,
+   "minCharge": 8910,
    "reviewAverage": 4.51,
    "reviewCount": 2364,
    "access": "【車】松山道松山ICより30分。【リムジンバス】松山空港より40分。松山観光港より45分。道後温泉駅到着後、電話で送迎有",
@@ -271,7 +271,7 @@
    "hotelNo": 151213,
    "name": "ダイワロイネットホテル松山",
    "kana": "だいわろいねっとほてるまつやま",
-   "minCharge": 4420,
+   "minCharge": 4500,
    "reviewAverage": 4.4,
    "reviewCount": 2386,
    "access": "市内路面電車「大街道駅」より徒歩約1分の駅ちかホテル。松山空港からリムジンバス（約30分）大街道下車、徒歩約1分",

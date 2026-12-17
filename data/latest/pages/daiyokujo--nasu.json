@@ -9,7 +9,7 @@
   "label": "那須",
   "officialName": "那須・板室・黒磯"
  },
- "dataAsOf": "2026-12-17",
+ "dataAsOf": "2026-12-18",
  "detection": {
   "type": "vacant",
   "checkinDate": "2026-12-19",
@@ -17,10 +17,10 @@
  },
  "stats": {
   "matchCount": 41,
-  "matchRate": 11.5,
+  "matchRate": 11.6,
   "denominator": {
    "type": "area_total",
-   "value": 355,
+   "value": 353,
    "label": "那須・板室・黒磯エリアの掲載施設数"
   },
   "minPrice": 2110,
@@ -101,7 +101,7 @@
    "hotelNo": 56935,
    "name": "那須温泉山楽",
    "kana": "なすおんせん　さんらく",
-   "minCharge": 28080,
+   "minCharge": 30240,
    "reviewAverage": 4.63,
    "reviewCount": 399,
    "access": "那須塩原駅より車で約３５分／東北自動車道　那須ＩＣより約１５分/無料送迎バスあり。要事前予約",
@@ -254,7 +254,7 @@
    "hotelNo": 192854,
    "name": "那須温泉　森旬の籠／ヒューイットリゾート",
    "kana": "なすおんせん しんしゅんのかご／ひゅーいっとりぞーと",
-   "minCharge": 15300,
+   "minCharge": 18540,
    "reviewAverage": 4.47,
    "reviewCount": 37,
    "access": "那須塩原駅西口よりバスで約３５分「一軒茶屋」下車徒歩約１２分　那須ＩＣ東北自動車道より湯本・那須街道県道１７号を進む",

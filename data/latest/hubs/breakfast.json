@@ -3,7 +3,7 @@
   "slug": "breakfast",
   "label": "朝食付きプラン"
  },
- "dataAsOf": "2026-12-17",
+ "dataAsOf": "2026-12-18",
  "areas": [
   {
    "area": {
@@ -13,7 +13,7 @@
    },
    "slug": "breakfast--hakone",
    "matchCount": 113,
-   "matchRate": 30.5,
+   "matchRate": 30.6,
    "minPrice": 4800,
    "medianPrice": 11180,
    "reviewAvgMean": 4.32
@@ -26,9 +26,9 @@
    },
    "slug": "breakfast--kusatsu",
    "matchCount": 45,
-   "matchRate": 28.7,
+   "matchRate": 28.8,
    "minPrice": 5061,
-   "medianPrice": 11425,
+   "medianPrice": 11335,
    "reviewAvgMean": 4.41
   },
   {
@@ -40,7 +40,7 @@
    "slug": "breakfast--atami",
    "matchCount": 69,
    "matchRate": 24.9,
-   "minPrice": 2500,
+   "minPrice": 2700,
    "medianPrice": 11000,
    "reviewAvgMean": 4.3
   },
@@ -67,7 +67,7 @@
    "matchCount": 44,
    "matchRate": 13.5,
    "minPrice": 8800,
-   "medianPrice": 22000,
+   "medianPrice": 21250,
    "reviewAvgMean": 4.47
   },
   {
@@ -78,7 +78,7 @@
    },
    "slug": "breakfast--kinosaki",
    "matchCount": 58,
-   "matchRate": 36.5,
+   "matchRate": 36.7,
    "minPrice": 3400,
    "medianPrice": 12925,
    "reviewAvgMean": 4.32
@@ -91,7 +91,7 @@
    },
    "slug": "breakfast--ikaho",
    "matchCount": 27,
-   "matchRate": 37.5,
+   "matchRate": 38.0,
    "minPrice": 1500,
    "medianPrice": 8800,
    "reviewAvgMean": 4.11
@@ -104,7 +104,7 @@
    },
    "slug": "breakfast--nasu",
    "matchCount": 115,
-   "matchRate": 32.4,
+   "matchRate": 32.6,
    "minPrice": 2110,
    "medianPrice": 8720,
    "reviewAvgMean": 4.41
@@ -130,9 +130,9 @@
    },
    "slug": "breakfast--dogo",
    "matchCount": 55,
-   "matchRate": 30.2,
+   "matchRate": 30.6,
    "minPrice": 1850,
-   "medianPrice": 5290,
+   "medianPrice": 5300,
    "reviewAvgMean": 4.24
   }
  ]

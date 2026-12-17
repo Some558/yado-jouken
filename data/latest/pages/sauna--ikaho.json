@@ -9,16 +9,16 @@
   "label": "伊香保",
   "officialName": "伊香保温泉・渋川"
  },
- "dataAsOf": "2026-12-17",
+ "dataAsOf": "2026-12-18",
  "detection": {
   "type": "facility"
  },
  "stats": {
   "matchCount": 21,
-  "matchRate": 29.2,
+  "matchRate": 29.6,
   "denominator": {
    "type": "listed_top",
-   "value": 72,
+   "value": 71,
    "label": "当サイト掲載施設(人気上位)数"
   },
   "minPrice": 4037,

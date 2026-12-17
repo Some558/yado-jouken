@@ -9,20 +9,20 @@
   "label": "伊香保",
   "officialName": "伊香保温泉・渋川"
  },
- "dataAsOf": "2026-12-17",
+ "dataAsOf": "2026-12-18",
  "detection": {
   "type": "facility"
  },
  "stats": {
-  "matchCount": 36,
-  "matchRate": 50.0,
+  "matchCount": 35,
+  "matchRate": 49.3,
   "denominator": {
    "type": "listed_top",
-   "value": 72,
+   "value": 71,
    "label": "当サイト掲載施設(人気上位)数"
   },
   "minPrice": 1500,
-  "medianPrice": 9350,
+  "medianPrice": 9240,
   "reviewAvgMean": 4.24,
   "pricedCount": 33
  },
@@ -150,7 +150,7 @@
    "hotelNo": 15996,
    "name": "伊香保温泉　市川別館　晴観荘",
    "kana": "いかほおんせん　いちかわべっかん　せいかんそう",
-   "minCharge": 11000,
+   "minCharge": 7700,
    "reviewAverage": 4.49,
    "reviewCount": 969,
    "access": "ＪＲ渋川駅下車／関越自動車道　渋川・伊香保ＩＣより伊香保方面約２０分",
@@ -368,5 +368,5 @@
    "special": "静かでおだやかな空気,ゆっくりと流れる時間,ここで至福のひと時を。"
   }
  ],
- "listedMatchCount": 36
+ "listedMatchCount": 35
 }
