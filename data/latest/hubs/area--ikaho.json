@@ -4,7 +4,7 @@
   "label": "伊香保",
   "officialName": "伊香保温泉・渋川"
  },
- "dataAsOf": "2026-12-16",
+ "dataAsOf": "2026-12-17",
  "recordCount": 72,
  "conditions": [
   {
@@ -222,7 +222,7 @@
    "hotelNo": 147464,
    "name": "伊香保温泉　千明仁泉亭（ちぎらじんせんてい）",
    "kana": "いかほおんせん　ちぎらじんせんてい",
-   "minCharge": 13200,
+   "minCharge": 15400,
    "reviewAverage": 4.59,
    "reviewCount": 642,
    "access": "伊香保石段街から徒歩1分☆渋川伊香保IC〜車で約２５分♪東京方面からは新宿駅新南口より高速バス約2時間♪",
@@ -330,7 +330,7 @@
    "hotelNo": 15996,
    "name": "伊香保温泉　市川別館　晴観荘",
    "kana": "いかほおんせん　いちかわべっかん　せいかんそう",
-   "minCharge": 7700,
+   "minCharge": 11000,
    "reviewAverage": 4.49,
    "reviewCount": 969,
    "access": "ＪＲ渋川駅下車／関越自動車道　渋川・伊香保ＩＣより伊香保方面約２０分",
@@ -1285,6 +1285,26 @@
    ]
   },
   {
+   "hotelNo": 7006,
+   "name": "伊香保温泉　大衆旅館　ふくぜん",
+   "kana": "いかほおんせん　たいしゅうりょかん　りょかんふくぜん",
+   "minCharge": 6400,
+   "reviewAverage": null,
+   "reviewCount": null,
+   "access": "関越自動車道の渋川伊香保ICより伊香保温泉方面へやく9km。高崎駅・前橋駅からも近く車で約40分程度で来れちゃいます♪",
+   "address1": "群馬県",
+   "address2": "渋川市伊香保町伊香保396-1",
+   "infoUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D7006",
+   "planUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FcHNRi%2F%3Ff_no%3D7006%26f_flg%3DPLAN",
+   "reviewUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FRmfmX%2F%3Ff_hotel_no%3D7006",
+   "thumbnail": "https://img.travel.rakuten.co.jp/HIMG/90/7006.jpg",
+   "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/7006/7006.jpg",
+   "special": "【部屋食で周りを気にせずのんびりお食事できるプラン多数あり】人気の露天風呂付き客室もオススメ！",
+   "conditions": [
+    "rotenburo"
+   ]
+  },
+  {
    "hotelNo": 200094,
    "name": "くまさんのおうち／民泊",
    "kana": null,
@@ -1412,26 +1432,6 @@
    "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/189807/189807.jpg",
    "special": "群馬県のど真ん中、風光明媚で夜景が綺麗な場所。",
    "conditions": []
-  },
-  {
-   "hotelNo": 7006,
-   "name": "伊香保温泉　大衆旅館　ふくぜん",
-   "kana": "いかほおんせん　たいしゅうりょかん　りょかんふくぜん",
-   "minCharge": null,
-   "reviewAverage": null,
-   "reviewCount": null,
-   "access": "関越自動車道の渋川伊香保ICより伊香保温泉方面へやく9km。高崎駅・前橋駅からも近く車で約40分程度で来れちゃいます♪",
-   "address1": "群馬県",
-   "address2": "渋川市伊香保町伊香保396-1",
-   "infoUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D7006",
-   "planUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FcHNRi%2F%3Ff_no%3D7006%26f_flg%3DPLAN",
-   "reviewUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FRmfmX%2F%3Ff_hotel_no%3D7006",
-   "thumbnail": "https://img.travel.rakuten.co.jp/HIMG/90/7006.jpg",
-   "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/7006/7006.jpg",
-   "special": "【部屋食で周りを気にせずのんびりお食事できるプラン多数あり】人気の露天風呂付き客室もオススメ！",
-   "conditions": [
-    "rotenburo"
-   ]
   },
   {
    "hotelNo": 7842,

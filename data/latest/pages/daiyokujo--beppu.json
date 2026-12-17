@@ -9,7 +9,7 @@
   "label": "別府",
   "officialName": "別府・日出"
  },
- "dataAsOf": "2026-12-16",
+ "dataAsOf": "2026-12-17",
  "detection": {
   "type": "vacant",
   "checkinDate": "2026-12-19",
@@ -24,7 +24,7 @@
    "label": "別府・日出エリアの掲載施設数"
   },
   "minPrice": 2550,
-  "medianPrice": 7700,
+  "medianPrice": 8210,
   "reviewAvgMean": 4.23,
   "pricedCount": 31
  },
@@ -135,7 +135,7 @@
    "hotelNo": 135400,
    "name": "別府鉄輪温泉　和の宿　夢月（なごみのやど　むつき）",
    "kana": "べっぷかんなわおんせん　なごみのやど　むつき",
-   "minCharge": 6900,
+   "minCharge": 5700,
    "reviewAverage": 4.5,
    "reviewCount": 806,
    "access": "大分空港からバスで約１時間　別府インターから車で３分　別府駅から車で１５分",
@@ -183,23 +183,6 @@
    "special": "日出町の中心地に位置しとても利便性の良い立地です。ハーモニーランド8分"
   },
   {
-   "hotelNo": 28628,
-   "name": "別府温泉　天空湯房　清海荘",
-   "kana": "べっぷおんせん　てんくうとうぼう　せいかいそう",
-   "minCharge": 7700,
-   "reviewAverage": 4.39,
-   "reviewCount": 652,
-   "access": "ＪＲ別府駅～徒歩１5分／別府ＩＣ～お車で１５分",
-   "address1": "大分県",
-   "address2": "別府市北浜3丁目14-3",
-   "infoUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D28628",
-   "planUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FcHNRi%2F%3Ff_no%3D28628%26f_flg%3DPLAN",
-   "reviewUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FRmfmX%2F%3Ff_hotel_no%3D28628",
-   "thumbnail": "https://img.travel.rakuten.co.jp/HIMG/90/28628.jpg",
-   "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/28628/28628.jpg",
-   "special": "別府で唯一の別府湾の絶景をお楽しみいただける展望貸切露天風呂を十分ご堪能下さい。"
-  },
-  {
    "hotelNo": 182800,
    "name": "アマネク別府ゆらり",
    "kana": "あまねくべっぷ　ゆらり",
@@ -215,6 +198,23 @@
    "thumbnail": "https://img.travel.rakuten.co.jp/HIMG/90/182800.jpg",
    "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/182800/182800.jpg",
    "special": "インフィニティプール、最上階大浴場で別府を一望。 開放的な迎賓空間をご堪能下さい。"
+  },
+  {
+   "hotelNo": 28628,
+   "name": "別府温泉　天空湯房　清海荘",
+   "kana": "べっぷおんせん　てんくうとうぼう　せいかいそう",
+   "minCharge": 8250,
+   "reviewAverage": 4.39,
+   "reviewCount": 652,
+   "access": "ＪＲ別府駅～徒歩１5分／別府ＩＣ～お車で１５分",
+   "address1": "大分県",
+   "address2": "別府市北浜3丁目14-3",
+   "infoUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D28628",
+   "planUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FcHNRi%2F%3Ff_no%3D28628%26f_flg%3DPLAN",
+   "reviewUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FRmfmX%2F%3Ff_hotel_no%3D28628",
+   "thumbnail": "https://img.travel.rakuten.co.jp/HIMG/90/28628.jpg",
+   "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/28628/28628.jpg",
+   "special": "別府で唯一の別府湾の絶景をお楽しみいただける展望貸切露天風呂を十分ご堪能下さい。"
   },
   {
    "hotelNo": 180258,
@@ -237,7 +237,7 @@
    "hotelNo": 5120,
    "name": "別府温泉　シーサイドホテル　美松　大江亭",
    "kana": "べっぷおんせん　しーさいどほてる　みまつ",
-   "minCharge": 5500,
+   "minCharge": 7700,
    "reviewAverage": 4.35,
    "reviewCount": 941,
    "access": "ＪＲ別府駅より徒歩１３分。タクシーにて４分/スパビーチまで徒歩３０秒。別府タワーまで徒歩１分/別府ＩＣより車１５分。",

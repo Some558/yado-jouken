@@ -9,7 +9,7 @@
   "label": "軽井沢",
   "officialName": "軽井沢・佐久・小諸"
  },
- "dataAsOf": "2026-12-16",
+ "dataAsOf": "2026-12-17",
  "detection": {
   "type": "facility"
  },
@@ -22,7 +22,7 @@
    "label": "当サイト掲載施設(人気上位)数"
   },
   "minPrice": 3700,
-  "medianPrice": 13802,
+  "medianPrice": 14100,
   "reviewAvgMean": 4.42,
   "pricedCount": 21
  },
@@ -48,7 +48,7 @@
    "hotelNo": 25164,
    "name": "島崎藤村ゆかりの宿　中棚荘",
    "kana": "しまざきとうそんゆかりのやど　なかだなそう",
-   "minCharge": 11700,
+   "minCharge": 14100,
    "reviewAverage": 4.66,
    "reviewCount": 549,
    "access": "しなの鉄道「小諸駅」又はJR小海線「小諸駅」／上信越自動車道 小諸ＩＣより車で10分",
@@ -167,7 +167,7 @@
    "hotelNo": 179282,
    "name": "高峰マウンテンホテル",
    "kana": "たかみねまうんてんほてる",
-   "minCharge": 16970,
+   "minCharge": 18010,
    "reviewAverage": 4.53,
    "reviewCount": 217,
    "access": "小諸駅よりお車にて約４５分／佐久平駅よりお車にて約６０分",
@@ -354,7 +354,7 @@
    "hotelNo": 129421,
    "name": "布引温泉　こもろ",
    "kana": "ぬのびきおんせん　こもろ",
-   "minCharge": 10500,
+   "minCharge": 10100,
    "reviewAverage": null,
    "reviewCount": null,
    "access": "小諸駅よりお車で７分",

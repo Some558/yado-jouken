@@ -9,7 +9,7 @@
   "label": "草津",
   "officialName": "草津温泉・白根"
  },
- "dataAsOf": "2026-12-16",
+ "dataAsOf": "2026-12-17",
  "detection": {
   "type": "vacant",
   "checkinDate": "2026-12-19",
@@ -23,8 +23,8 @@
    "value": 157,
    "label": "草津温泉・白根エリアの掲載施設数"
   },
-  "minPrice": 5271,
-  "medianPrice": 11825,
+  "minPrice": 5061,
+  "medianPrice": 11425,
   "reviewAvgMean": 4.41,
   "pricedCount": 40
  },
@@ -203,7 +203,7 @@
    "hotelNo": 183529,
    "name": "川原湯温泉　山木館",
    "kana": "かわらゆおんせん　やまきかん",
-   "minCharge": 14440,
+   "minCharge": 15200,
    "reviewAverage": 4.61,
    "reviewCount": 68,
    "access": "川原湯温泉駅より徒歩15分(送迎バスあり）",
@@ -237,7 +237,7 @@
    "hotelNo": 130704,
    "name": "草津温泉　お宿　平の家",
    "kana": "くさつおんせん　おやど　ひらのや",
-   "minCharge": 12300,
+   "minCharge": 11300,
    "reviewAverage": 4.6,
    "reviewCount": 302,
    "access": "長野原草津口駅より路線バスで２５分",
@@ -271,7 +271,7 @@
    "hotelNo": 29510,
    "name": "草津温泉　ペンション　ベルクラント",
    "kana": "べるくらんと",
-   "minCharge": 6222,
+   "minCharge": 6821,
    "reviewAverage": 4.54,
    "reviewCount": 54,
    "access": "JR吾妻線長野原草津口下車、接続バス終点草津温泉バスターミナルから送迎がございます(要事前予約)",

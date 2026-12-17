@@ -9,7 +9,7 @@
   "label": "別府",
   "officialName": "別府・日出"
  },
- "dataAsOf": "2026-12-16",
+ "dataAsOf": "2026-12-17",
  "detection": {
   "type": "vacant",
   "checkinDate": "2026-12-19",
@@ -24,7 +24,7 @@
    "label": "別府・日出エリアの掲載施設数"
   },
   "minPrice": 2550,
-  "medianPrice": 7525,
+  "medianPrice": 7675,
   "reviewAvgMean": 4.29,
   "pricedCount": 36
  },
@@ -33,7 +33,7 @@
    "hotelNo": 202061,
    "name": "Ｂｌｉｓｓ９　東荘園",
    "kana": "ぶりすないん　ひがしそうえん",
-   "minCharge": 6750,
+   "minCharge": 6125,
    "reviewAverage": 5.0,
    "reviewCount": 10,
    "access": "別府ICより車で約１０分",
@@ -203,7 +203,7 @@
    "hotelNo": 135400,
    "name": "別府鉄輪温泉　和の宿　夢月（なごみのやど　むつき）",
    "kana": "べっぷかんなわおんせん　なごみのやど　むつき",
-   "minCharge": 6900,
+   "minCharge": 5700,
    "reviewAverage": 4.5,
    "reviewCount": 806,
    "access": "大分空港からバスで約１時間　別府インターから車で３分　別府駅から車で１５分",
@@ -288,7 +288,7 @@
    "hotelNo": 5120,
    "name": "別府温泉　シーサイドホテル　美松　大江亭",
    "kana": "べっぷおんせん　しーさいどほてる　みまつ",
-   "minCharge": 5500,
+   "minCharge": 7700,
    "reviewAverage": 4.35,
    "reviewCount": 941,
    "access": "ＪＲ別府駅より徒歩１３分。タクシーにて４分/スパビーチまで徒歩３０秒。別府タワーまで徒歩１分/別府ＩＣより車１５分。",

@@ -9,7 +9,7 @@
   "label": "由布院",
   "officialName": "湯布院・湯平"
  },
- "dataAsOf": "2026-12-16",
+ "dataAsOf": "2026-12-17",
  "detection": {
   "type": "facility"
  },
@@ -21,7 +21,7 @@
    "value": 90,
    "label": "当サイト掲載施設(人気上位)数"
   },
-  "minPrice": 6400,
+  "minPrice": 6000,
   "medianPrice": 18150,
   "reviewAvgMean": 4.47,
   "pricedCount": 79

@@ -9,7 +9,7 @@
   "label": "熱海",
   "officialName": "熱海"
  },
- "dataAsOf": "2026-12-16",
+ "dataAsOf": "2026-12-17",
  "detection": {
   "type": "facility"
  },
@@ -22,7 +22,7 @@
    "label": "当サイト掲載施設(人気上位)数"
   },
   "minPrice": 2500,
-  "medianPrice": 12525,
+  "medianPrice": 12456,
   "reviewAvgMean": 4.26,
   "pricedCount": 36
  },
@@ -354,7 +354,7 @@
    "hotelNo": 158527,
    "name": "熱海シーサイドスパ＆リゾート",
    "kana": "あたみしーさいどすぱあんどりぞーと",
-   "minCharge": 6820,
+   "minCharge": 7370,
    "reviewAverage": 4.22,
    "reviewCount": 1272,
    "access": "熱海駅から徒歩で約10分、バスで約7分、タクシーで約5分（およそ1メーター）",
