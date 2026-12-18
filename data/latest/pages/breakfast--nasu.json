@@ -9,7 +9,7 @@
   "label": "那須",
   "officialName": "那須・板室・黒磯"
  },
- "dataAsOf": "2026-12-18",
+ "dataAsOf": "2026-12-19",
  "detection": {
   "type": "vacant",
   "checkinDate": "2026-12-19",
@@ -17,14 +17,14 @@
  },
  "stats": {
   "matchCount": 115,
-  "matchRate": 32.6,
+  "matchRate": 32.7,
   "denominator": {
    "type": "area_total",
-   "value": 353,
+   "value": 352,
    "label": "那須・板室・黒磯エリアの掲載施設数"
   },
-  "minPrice": 2110,
-  "medianPrice": 8720,
+  "minPrice": 2040,
+  "medianPrice": 8485,
   "reviewAvgMean": 4.41,
   "pricedCount": 74
  },
@@ -67,7 +67,7 @@
    "hotelNo": 148980,
    "name": "那須高原山房　小啄木",
    "kana": "なすこうげんさんぼう　こげら",
-   "minCharge": 21000,
+   "minCharge": 20000,
    "reviewAverage": 4.92,
    "reviewCount": 125,
    "access": "那須塩原駅よりお車で約４０分　翌日宿泊の予約締め切りは八戸直送の魚介の為、宿泊日前日朝6時です。ご注意ください。",
@@ -254,7 +254,7 @@
    "hotelNo": 187548,
    "name": "エンゼルフォレスト那須",
    "kana": "えんぜるふぉれすとなす",
-   "minCharge": 10695,
+   "minCharge": 7245,
    "reviewAverage": 4.64,
    "reviewCount": 420,
    "access": "那須塩原駅／新白河駅からお車で約３０分",

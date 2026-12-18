@@ -9,7 +9,7 @@
   "label": "軽井沢",
   "officialName": "軽井沢・佐久・小諸"
  },
- "dataAsOf": "2026-12-18",
+ "dataAsOf": "2026-12-19",
  "detection": {
   "type": "vacant",
   "checkinDate": "2026-12-19",
@@ -20,7 +20,7 @@
   "matchRate": 9.9,
   "denominator": {
    "type": "area_total",
-   "value": 283,
+   "value": 284,
    "label": "軽井沢・佐久・小諸エリアの掲載施設数"
   },
   "minPrice": 4598,
@@ -135,7 +135,7 @@
    "hotelNo": 67270,
    "name": "軽井沢浅間プリンスホテル",
    "kana": "かるいざわあさまぷりんすほてる",
-   "minCharge": 12297,
+   "minCharge": 12247,
    "reviewAverage": 4.62,
    "reviewCount": 462,
    "access": "上信越道　碓氷軽井沢Ｉ.Ｃ.から5ｋｍ（約6分）/ＪＲ軽井沢駅より7km.車にて約12分・（シャトルバスあり）",

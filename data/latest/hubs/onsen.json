@@ -3,7 +3,7 @@
   "slug": "onsen",
   "label": "温泉"
  },
- "dataAsOf": "2026-12-18",
+ "dataAsOf": "2026-12-19",
  "areas": [
   {
    "area": {
@@ -15,7 +15,7 @@
    "matchCount": 118,
    "matchRate": 32.0,
    "minPrice": 4800,
-   "medianPrice": 11277,
+   "medianPrice": 11090,
    "reviewAvgMean": 4.33
   },
   {
@@ -40,8 +40,8 @@
    "slug": "onsen--atami",
    "matchCount": 68,
    "matchRate": 24.5,
-   "minPrice": 2700,
-   "medianPrice": 10700,
+   "minPrice": 2500,
+   "medianPrice": 10350,
    "reviewAvgMean": 4.27
   },
   {
@@ -65,9 +65,9 @@
    },
    "slug": "onsen--yufuin",
    "matchCount": 49,
-   "matchRate": 15.1,
+   "matchRate": 15.0,
    "minPrice": 8800,
-   "medianPrice": 20675,
+   "medianPrice": 21625,
    "reviewAvgMean": 4.45
   },
   {
@@ -93,7 +93,7 @@
    "matchCount": 21,
    "matchRate": 29.6,
    "minPrice": 1500,
-   "medianPrice": 8250,
+   "medianPrice": 7898,
    "reviewAvgMean": 4.12
   },
   {
@@ -104,9 +104,9 @@
    },
    "slug": "onsen--nasu",
    "matchCount": 64,
-   "matchRate": 18.1,
-   "minPrice": 2110,
-   "medianPrice": 9975,
+   "matchRate": 18.2,
+   "minPrice": 2040,
+   "medianPrice": 9450,
    "reviewAvgMean": 4.4
   },
   {
@@ -132,7 +132,7 @@
    "matchCount": 31,
    "matchRate": 17.2,
    "minPrice": 3200,
-   "medianPrice": 8905,
+   "medianPrice": 8655,
    "reviewAvgMean": 4.33
   }
  ]

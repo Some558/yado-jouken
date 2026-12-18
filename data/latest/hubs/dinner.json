@@ -3,7 +3,7 @@
   "slug": "dinner",
   "label": "夕食付きプラン"
  },
- "dataAsOf": "2026-12-18",
+ "dataAsOf": "2026-12-19",
  "areas": [
   {
    "area": {
@@ -15,7 +15,7 @@
    "matchCount": 103,
    "matchRate": 27.9,
    "minPrice": 4800,
-   "medianPrice": 11277,
+   "medianPrice": 11090,
    "reviewAvgMean": 4.32
   },
   {
@@ -39,9 +39,9 @@
    },
    "slug": "dinner--atami",
    "matchCount": 59,
-   "matchRate": 21.3,
-   "minPrice": 2700,
-   "medianPrice": 10700,
+   "matchRate": 21.2,
+   "minPrice": 2500,
+   "medianPrice": 10350,
    "reviewAvgMean": 4.29
   },
   {
@@ -67,7 +67,7 @@
    "matchCount": 45,
    "matchRate": 13.8,
    "minPrice": 8800,
-   "medianPrice": 21250,
+   "medianPrice": 22000,
    "reviewAvgMean": 4.47
   },
   {
@@ -80,7 +80,7 @@
    "matchCount": 54,
    "matchRate": 34.2,
    "minPrice": 3400,
-   "medianPrice": 14000,
+   "medianPrice": 13750,
    "reviewAvgMean": 4.34
   },
   {
@@ -104,9 +104,9 @@
    },
    "slug": "dinner--nasu",
    "matchCount": 107,
-   "matchRate": 30.3,
-   "minPrice": 2110,
-   "medianPrice": 9160,
+   "matchRate": 30.4,
+   "minPrice": 2040,
+   "medianPrice": 8980,
    "reviewAvgMean": 4.44
   },
   {
@@ -117,9 +117,9 @@
    },
    "slug": "dinner--karuizawa",
    "matchCount": 60,
-   "matchRate": 21.2,
+   "matchRate": 21.1,
    "minPrice": 2915,
-   "medianPrice": 12263,
+   "medianPrice": 12230,
    "reviewAvgMean": 4.43
   },
   {
@@ -132,7 +132,7 @@
    "matchCount": 27,
    "matchRate": 15.0,
    "minPrice": 3000,
-   "medianPrice": 8910,
+   "medianPrice": 8655,
    "reviewAvgMean": 4.35
   }
  ]

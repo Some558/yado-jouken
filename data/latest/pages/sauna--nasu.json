@@ -9,7 +9,7 @@
   "label": "那須",
   "officialName": "那須・板室・黒磯"
  },
- "dataAsOf": "2026-12-18",
+ "dataAsOf": "2026-12-19",
  "detection": {
   "type": "facility"
  },
@@ -22,7 +22,7 @@
    "label": "当サイト掲載施設(人気上位)数"
   },
   "minPrice": 3150,
-  "medianPrice": 10695,
+  "medianPrice": 9500,
   "reviewAvgMean": 4.37,
   "pricedCount": 21
  },
@@ -82,7 +82,7 @@
    "hotelNo": 187548,
    "name": "エンゼルフォレスト那須",
    "kana": "えんぜるふぉれすとなす",
-   "minCharge": 10695,
+   "minCharge": 7245,
    "reviewAverage": 4.64,
    "reviewCount": 420,
    "access": "那須塩原駅／新白河駅からお車で約３０分",
@@ -252,7 +252,7 @@
    "hotelNo": 31077,
    "name": "グランドメルキュール那須高原リゾート＆スパ",
    "kana": "ぐらんどめるきゅーるなすこうげんりぞーとあんどすぱ",
-   "minCharge": 3915,
+   "minCharge": 4350,
    "reviewAverage": 4.23,
    "reviewCount": 4315,
    "access": "◆那須ICから車で約10分◆那須スマートIC(ETC専用)から車で約21分◆ご宿泊者様限定バスフリーパス有（事前予約制）",

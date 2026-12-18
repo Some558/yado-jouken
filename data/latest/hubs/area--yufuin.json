@@ -4,8 +4,8 @@
   "label": "由布院",
   "officialName": "湯布院・湯平"
  },
- "dataAsOf": "2026-12-18",
- "recordCount": 325,
+ "dataAsOf": "2026-12-19",
+ "recordCount": 326,
  "conditions": [
   {
    "condition": "onsen",
@@ -139,7 +139,7 @@
    "hotelNo": 187285,
    "name": "由布院温泉グランピング　風の響き",
    "kana": "ユフインオンセングランピング　カゼノヒビキ",
-   "minCharge": 18900,
+   "minCharge": 22080,
    "reviewAverage": 4.88,
    "reviewCount": 48,
    "access": "ＪＲ由布院駅よりお車にて約7分/金鱗湖から車で5分",
@@ -806,7 +806,7 @@
    "hotelNo": 14835,
    "name": "由布院温泉　旅館光の家",
    "kana": "ゆふいんおんせん　りょかんひかりのいえ",
-   "minCharge": 13200,
+   "minCharge": 11000,
    "reviewAverage": 4.6,
    "reviewCount": 122,
    "access": "由布院駅より車で５分／湯布院ＩＣから１０分",
@@ -1216,7 +1216,7 @@
    "hotelNo": 31261,
    "name": "由布院温泉　吉祥開運亭　無尽蔵",
    "kana": "ゆふいんおんせん　きっしょうかいうんてい　むじんぞう",
-   "minCharge": 17600,
+   "minCharge": 18700,
    "reviewAverage": 4.47,
    "reviewCount": 216,
    "access": "■JR久大本線由布院駅より徒歩15分■車で５分■湯布院ICより15分程■湯の坪街道まで徒歩30秒",

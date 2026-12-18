@@ -9,7 +9,7 @@
   "label": "熱海",
   "officialName": "熱海"
  },
- "dataAsOf": "2026-12-18",
+ "dataAsOf": "2026-12-19",
  "detection": {
   "type": "vacant",
   "checkinDate": "2026-12-19",
@@ -17,14 +17,14 @@
  },
  "stats": {
   "matchCount": 69,
-  "matchRate": 24.9,
+  "matchRate": 24.8,
   "denominator": {
    "type": "area_total",
-   "value": 277,
+   "value": 278,
    "label": "熱海エリアの掲載施設数"
   },
-  "minPrice": 2700,
-  "medianPrice": 11000,
+  "minPrice": 2500,
+  "medianPrice": 10900,
   "reviewAvgMean": 4.3,
   "pricedCount": 53
  },
@@ -203,7 +203,7 @@
    "hotelNo": 179729,
    "name": "ＳＯＫＩ　ＡＴＡＭＩ（そき　あたみ）",
    "kana": "そき　あたみ",
-   "minCharge": 20875,
+   "minCharge": 21062,
    "reviewAverage": 4.58,
    "reviewCount": 360,
    "access": "JR熱海駅よりお車・タクシーで約１０分",

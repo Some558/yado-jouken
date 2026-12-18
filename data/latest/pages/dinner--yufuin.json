@@ -9,7 +9,7 @@
   "label": "由布院",
   "officialName": "湯布院・湯平"
  },
- "dataAsOf": "2026-12-18",
+ "dataAsOf": "2026-12-19",
  "detection": {
   "type": "vacant",
   "checkinDate": "2026-12-19",
@@ -20,11 +20,11 @@
   "matchRate": 13.8,
   "denominator": {
    "type": "area_total",
-   "value": 325,
+   "value": 326,
    "label": "湯布院・湯平エリアの掲載施設数"
   },
   "minPrice": 8800,
-  "medianPrice": 21250,
+  "medianPrice": 22000,
   "reviewAvgMean": 4.47,
   "pricedCount": 27
  },
@@ -33,7 +33,7 @@
    "hotelNo": 187285,
    "name": "由布院温泉グランピング　風の響き",
    "kana": "ユフインオンセングランピング　カゼノヒビキ",
-   "minCharge": 18900,
+   "minCharge": 22080,
    "reviewAverage": 4.88,
    "reviewCount": 48,
    "access": "ＪＲ由布院駅よりお車にて約7分/金鱗湖から車で5分",

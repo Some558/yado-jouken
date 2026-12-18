@@ -9,7 +9,7 @@
   "label": "熱海",
   "officialName": "熱海"
  },
- "dataAsOf": "2026-12-18",
+ "dataAsOf": "2026-12-19",
  "detection": {
   "type": "facility"
  },
@@ -22,7 +22,7 @@
    "label": "当サイト掲載施設(人気上位)数"
   },
   "minPrice": 4840,
-  "medianPrice": 10750,
+  "medianPrice": 10350,
   "reviewAvgMean": 4.33,
   "pricedCount": 28
  },
@@ -354,7 +354,7 @@
    "hotelNo": 7646,
    "name": "熱海温泉　湯宿一番地",
    "kana": "あたみおんせん　ゆやどいちばんち",
-   "minCharge": 11000,
+   "minCharge": 8800,
    "reviewAverage": 4.15,
    "reviewCount": 1235,
    "access": "熱海駅から左前方の仲見世商店街抜けて徒歩2分。",

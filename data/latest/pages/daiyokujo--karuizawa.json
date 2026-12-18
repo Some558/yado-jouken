@@ -9,7 +9,7 @@
   "label": "軽井沢",
   "officialName": "軽井沢・佐久・小諸"
  },
- "dataAsOf": "2026-12-18",
+ "dataAsOf": "2026-12-19",
  "detection": {
   "type": "vacant",
   "checkinDate": "2026-12-19",
@@ -20,7 +20,7 @@
   "matchRate": 14.1,
   "denominator": {
    "type": "area_total",
-   "value": 283,
+   "value": 284,
    "label": "軽井沢・佐久・小諸エリアの掲載施設数"
   },
   "minPrice": 3700,
@@ -169,7 +169,7 @@
    "hotelNo": 67270,
    "name": "軽井沢浅間プリンスホテル",
    "kana": "かるいざわあさまぷりんすほてる",
-   "minCharge": 12297,
+   "minCharge": 12247,
    "reviewAverage": 4.62,
    "reviewCount": 462,
    "access": "上信越道　碓氷軽井沢Ｉ.Ｃ.から5ｋｍ（約6分）/ＪＲ軽井沢駅より7km.車にて約12分・（シャトルバスあり）",
@@ -356,7 +356,7 @@
    "hotelNo": 148912,
    "name": "軽井沢ペンション　佐藤のぬくもり",
    "kana": "かるいざわぺんしょん　さとうのぬくもり",
-   "minCharge": 5000,
+   "minCharge": 6200,
    "reviewAverage": 4.26,
    "reviewCount": 337,
    "access": "駅より徒歩約８分。携帯の地図アプリで軽井沢ペンション佐藤のぬくもり、または0267-41-0286で検索してください。",
