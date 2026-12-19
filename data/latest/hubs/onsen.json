@@ -3,7 +3,7 @@
   "slug": "onsen",
   "label": "温泉"
  },
- "dataAsOf": "2026-12-19",
+ "dataAsOf": "2026-12-20",
  "areas": [
   {
    "area": {
@@ -12,11 +12,11 @@
     "officialName": "箱根"
    },
    "slug": "onsen--hakone",
-   "matchCount": 118,
-   "matchRate": 32.0,
+   "matchCount": 66,
+   "matchRate": 17.9,
    "minPrice": 4800,
-   "medianPrice": 11090,
-   "reviewAvgMean": 4.33
+   "medianPrice": 11277,
+   "reviewAvgMean": 4.28
   },
   {
    "area": {
@@ -25,11 +25,11 @@
     "officialName": "草津温泉・白根"
    },
    "slug": "onsen--kusatsu",
-   "matchCount": 60,
-   "matchRate": 38.5,
+   "matchCount": 38,
+   "matchRate": 24.4,
    "minPrice": 3812,
-   "medianPrice": 11000,
-   "reviewAvgMean": 4.36
+   "medianPrice": 11300,
+   "reviewAvgMean": 4.32
   },
   {
    "area": {
@@ -38,11 +38,11 @@
     "officialName": "熱海"
    },
    "slug": "onsen--atami",
-   "matchCount": 68,
-   "matchRate": 24.5,
+   "matchCount": 54,
+   "matchRate": 19.4,
    "minPrice": 2500,
-   "medianPrice": 10350,
-   "reviewAvgMean": 4.27
+   "medianPrice": 9790,
+   "reviewAvgMean": 4.23
   },
   {
    "area": {
@@ -51,11 +51,11 @@
     "officialName": "別府・日出"
    },
    "slug": "onsen--beppu",
-   "matchCount": 42,
-   "matchRate": 15.8,
-   "minPrice": 4410,
-   "medianPrice": 8210,
-   "reviewAvgMean": 4.29
+   "matchCount": 58,
+   "matchRate": 21.8,
+   "minPrice": 2300,
+   "medianPrice": 8580,
+   "reviewAvgMean": 4.35
   },
   {
    "area": {
@@ -64,11 +64,11 @@
     "officialName": "湯布院・湯平"
    },
    "slug": "onsen--yufuin",
-   "matchCount": 49,
-   "matchRate": 15.0,
-   "minPrice": 8800,
-   "medianPrice": 21625,
-   "reviewAvgMean": 4.45
+   "matchCount": 39,
+   "matchRate": 12.0,
+   "minPrice": 8480,
+   "medianPrice": 14524,
+   "reviewAvgMean": 4.49
   },
   {
    "area": {
@@ -77,11 +77,11 @@
     "officialName": "城崎温泉・豊岡・出石・神鍋"
    },
    "slug": "onsen--kinosaki",
-   "matchCount": 33,
-   "matchRate": 20.9,
+   "matchCount": 24,
+   "matchRate": 15.2,
    "minPrice": 4400,
-   "medianPrice": 15400,
-   "reviewAvgMean": 4.35
+   "medianPrice": 13000,
+   "reviewAvgMean": 4.38
   },
   {
    "area": {
@@ -93,8 +93,8 @@
    "matchCount": 21,
    "matchRate": 29.6,
    "minPrice": 1500,
-   "medianPrice": 7898,
-   "reviewAvgMean": 4.12
+   "medianPrice": 8470,
+   "reviewAvgMean": 4.15
   },
   {
    "area": {
@@ -103,11 +103,11 @@
     "officialName": "那須・板室・黒磯"
    },
    "slug": "onsen--nasu",
-   "matchCount": 64,
-   "matchRate": 18.2,
+   "matchCount": 52,
+   "matchRate": 14.8,
    "minPrice": 2040,
-   "medianPrice": 9450,
-   "reviewAvgMean": 4.4
+   "medianPrice": 9350,
+   "reviewAvgMean": 4.39
   },
   {
    "area": {
@@ -116,11 +116,11 @@
     "officialName": "軽井沢・佐久・小諸"
    },
    "slug": "onsen--karuizawa",
-   "matchCount": 28,
-   "matchRate": 9.9,
+   "matchCount": 27,
+   "matchRate": 9.5,
    "minPrice": 4598,
-   "medianPrice": 13446,
-   "reviewAvgMean": 4.45
+   "medianPrice": 13090,
+   "reviewAvgMean": 4.43
   },
   {
    "area": {
@@ -129,11 +129,11 @@
     "officialName": "松山・道後"
    },
    "slug": "onsen--dogo",
-   "matchCount": 31,
-   "matchRate": 17.2,
+   "matchCount": 25,
+   "matchRate": 13.9,
    "minPrice": 3200,
-   "medianPrice": 8655,
-   "reviewAvgMean": 4.33
+   "medianPrice": 8325,
+   "reviewAvgMean": 4.32
   }
  ]
 }
