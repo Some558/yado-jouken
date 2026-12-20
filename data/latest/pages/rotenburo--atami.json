@@ -9,7 +9,7 @@
   "label": "熱海",
   "officialName": "熱海"
  },
- "dataAsOf": "2026-12-20",
+ "dataAsOf": "2026-12-21",
  "detection": {
   "type": "facility"
  },
@@ -22,7 +22,7 @@
    "label": "当サイト掲載施設(人気上位)数"
   },
   "minPrice": 5120,
-  "medianPrice": 11000,
+  "medianPrice": 11500,
   "reviewAvgMean": 4.33,
   "pricedCount": 65
  },
@@ -31,7 +31,7 @@
    "hotelNo": 199079,
    "name": "全室露天風呂付　熱海　さんが",
    "kana": "ぜんしつろてんぶろつき　あたみ　さんが",
-   "minCharge": 38500,
+   "minCharge": 36000,
    "reviewAverage": 5.0,
    "reviewCount": 11,
    "access": "JR熱海駅経由　JR伊東線「網代」駅下車タクシー10分",
@@ -65,7 +65,7 @@
    "hotelNo": 198716,
    "name": "珀－ＨａＫｕ－熱海来宮　〜夜を愉しむ湯宿〜",
    "kana": "はくあたみきのみや　よるをたのしむゆやど",
-   "minCharge": 12400,
+   "minCharge": 11600,
    "reviewAverage": 4.82,
    "reviewCount": 11,
    "access": "来宮駅より700m  ■徒歩15分上り坂　■タクシー3分の為タクシー推奨",
@@ -286,7 +286,7 @@
    "hotelNo": 179729,
    "name": "ＳＯＫＩ　ＡＴＡＭＩ（そき　あたみ）",
    "kana": "そき　あたみ",
-   "minCharge": 21062,
+   "minCharge": 20500,
    "reviewAverage": 4.58,
    "reviewCount": 360,
    "access": "JR熱海駅よりお車・タクシーで約１０分",

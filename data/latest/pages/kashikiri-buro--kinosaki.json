@@ -9,24 +9,41 @@
   "label": "城崎",
   "officialName": "城崎温泉・豊岡・出石・神鍋"
  },
- "dataAsOf": "2026-12-20",
+ "dataAsOf": "2026-12-21",
  "detection": {
   "type": "facility"
  },
  "stats": {
-  "matchCount": 41,
-  "matchRate": 45.6,
+  "matchCount": 42,
+  "matchRate": 46.7,
   "denominator": {
    "type": "listed_top",
    "value": 90,
    "label": "当サイト掲載施設(人気上位)数"
   },
   "minPrice": 6000,
-  "medianPrice": 18150,
-  "reviewAvgMean": 4.45,
-  "pricedCount": 40
+  "medianPrice": 18700,
+  "reviewAvgMean": 4.47,
+  "pricedCount": 41
  },
  "hotels": [
+  {
+   "hotelNo": 183271,
+   "name": "港町のお宿　八塩",
+   "kana": "みなとまちのおやど　やしお",
+   "minCharge": 11000,
+   "reviewAverage": 5.0,
+   "reviewCount": 5,
+   "access": "JR山陰本線　竹野駅　徒歩20分　車5分",
+   "address1": "兵庫県",
+   "address2": "豊岡市竹野町竹野７１９―１",
+   "infoUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D183271",
+   "planUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FcHNRi%2F%3Ff_no%3D183271%26f_flg%3DPLAN",
+   "reviewUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FRmfmX%2F%3Ff_hotel_no%3D183271",
+   "thumbnail": "https://img.travel.rakuten.co.jp/HIMG/90/183271.jpg",
+   "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/183271/183271.jpg",
+   "special": "1日1組1棟貸切☆蟹プラン販売中☆快適にリノベーションされた古民家でのんびりお過ごしください♪"
+  },
   {
    "hotelNo": 8509,
    "name": "城崎温泉　小林屋",
@@ -82,7 +99,7 @@
    "hotelNo": 79381,
    "name": "城崎温泉　料理旅館　よしはる",
    "kana": "きのさきおんせん　りょうりりょかん　よしはる",
-   "minCharge": 25960,
+   "minCharge": 26950,
    "reviewAverage": 4.8,
    "reviewCount": 268,
    "access": "ＪＲ　城崎温泉駅より徒歩にて３分",
@@ -303,7 +320,7 @@
    "hotelNo": 165044,
    "name": "城崎温泉　花小路　彩月",
    "kana": "きのさきおんせん　はなこうじ　さいげつ",
-   "minCharge": 19800,
+   "minCharge": 18700,
    "reviewAverage": 4.58,
    "reviewCount": 244,
    "access": "ＪＲ　城崎温泉駅より徒歩にて約３分",
@@ -349,24 +366,7 @@
    "thumbnail": "https://img.travel.rakuten.co.jp/HIMG/90/29554.jpg",
    "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/29554/29554.jpg",
    "special": "【全室お部屋食】新鮮魚介類を使った懐石料理は絶品。客室、浴室から望む国立公園円山川と山並みが絶景。"
-  },
-  {
-   "hotelNo": 70350,
-   "name": "城崎温泉　心の宿　三國屋",
-   "kana": "こころのやど　みくにや",
-   "minCharge": 18700,
-   "reviewAverage": 4.51,
-   "reviewCount": 256,
-   "access": "電車：京都・大阪より約2時間半。城崎温泉駅より徒歩３分　車：北近畿豊岡道但馬空港ICから30分　専用駐車場あり",
-   "address1": "兵庫県",
-   "address2": "豊岡市城崎町湯島221",
-   "infoUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D70350",
-   "planUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FcHNRi%2F%3Ff_no%3D70350%26f_flg%3DPLAN",
-   "reviewUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FRmfmX%2F%3Ff_hotel_no%3D70350",
-   "thumbnail": "https://img.travel.rakuten.co.jp/HIMG/90/70350.jpg",
-   "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/70350/70350.jpg",
-   "special": "客室12室のこじんまりした駅通りの隠れ宿。当館前にある人力車が目印の好立地な宿。"
   }
  ],
- "listedMatchCount": 41
+ "listedMatchCount": 42
 }

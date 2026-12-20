@@ -9,22 +9,22 @@
   "label": "由布院",
   "officialName": "湯布院・湯平"
  },
- "dataAsOf": "2026-12-20",
+ "dataAsOf": "2026-12-21",
  "detection": {
   "type": "facility"
  },
  "stats": {
-  "matchCount": 79,
-  "matchRate": 87.8,
+  "matchCount": 78,
+  "matchRate": 86.7,
   "denominator": {
    "type": "listed_top",
    "value": 90,
    "label": "当サイト掲載施設(人気上位)数"
   },
   "minPrice": 5600,
-  "medianPrice": 17900,
-  "reviewAvgMean": 4.46,
-  "pricedCount": 79
+  "medianPrice": 18075,
+  "reviewAvgMean": 4.45,
+  "pricedCount": 78
  },
  "hotels": [
   {
@@ -113,23 +113,6 @@
    "special": "ほどける贅沢を、すべての滞在に。全7室露天風呂。15〜18時フリーフロー（アルコール無料）"
   },
   {
-   "hotelNo": 29253,
-   "name": "ゆのひら　上柳屋",
-   "kana": "ゆのひら　かみやなぎや",
-   "minCharge": 18150,
-   "reviewAverage": 4.85,
-   "reviewCount": 78,
-   "access": "JR久大線 湯平駅よりバス又はタクシーで10分／大分自動車道 湯布院I.Cより車で20分",
-   "address1": "大分県",
-   "address2": "由布市湯布院町湯平1007",
-   "infoUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D29253",
-   "planUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FcHNRi%2F%3Ff_no%3D29253%26f_flg%3DPLAN",
-   "reviewUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FRmfmX%2F%3Ff_hotel_no%3D29253",
-   "thumbnail": "https://img.travel.rakuten.co.jp/HIMG/90/29253.jpg",
-   "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/29253/29253.jpg",
-   "special": "上質な「おおいた和牛」、由布院の新鮮野菜、契約農家のお米など、安心安全な食材を使用した料理が自慢！"
-  },
-  {
    "hotelNo": 144993,
    "name": "湯平温泉　癒しの宿　鷹勝",
    "kana": "いやしのやど　たかしょう",
@@ -215,23 +198,6 @@
    "special": "夜空の星と二人だけの時間に包まれる高原の離れ宿。露天からの星空は絶景です"
   },
   {
-   "hotelNo": 168504,
-   "name": "由布院　ＺＥＮ",
-   "kana": "ゆふいん　ぜん",
-   "minCharge": 12999,
-   "reviewAverage": 4.81,
-   "reviewCount": 79,
-   "access": "■ＪＲ由布院駅から車で５分　■湯布院インターから車で５分　※お越しの際はGoogleマップで検索してください。",
-   "address1": "大分県",
-   "address2": "由布市湯布院町川北596",
-   "infoUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D168504",
-   "planUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FcHNRi%2F%3Ff_no%3D168504%26f_flg%3DPLAN",
-   "reviewUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FRmfmX%2F%3Ff_hotel_no%3D168504",
-   "thumbnail": "https://img.travel.rakuten.co.jp/HIMG/90/168504.jpg",
-   "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/168504/168504.jpg",
-   "special": "湯布院盆地一望の全室一戸建離れ・大人限定宿。料理の鉄人推薦のシェフが作る料理を絶景が一望できる個室で"
-  },
-  {
    "hotelNo": 72871,
    "name": "由布院温泉　湯富里の宿　一壷天",
    "kana": "ゆとりのやど　いっこてん",
@@ -303,7 +269,7 @@
    "hotelNo": 56821,
    "name": "由布院温泉　癒しの里　観布亭",
    "kana": "ゆふいんおんせん　いやしのさと　かんぷてい",
-   "minCharge": 28800,
+   "minCharge": 25200,
    "reviewAverage": 4.77,
    "reviewCount": 280,
    "access": "由布院駅より車で５分／湯布院ＩＣより車で１０分",
@@ -366,7 +332,41 @@
    "thumbnail": "https://img.travel.rakuten.co.jp/HIMG/90/76377.jpg",
    "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/76377/76377.jpg",
    "special": "【湯布院随一の絶景＆眺望★★★★★】お客様評価5つ星！由布岳を望む眺望とPH9.2の温泉自慢の宿"
+  },
+  {
+   "hotelNo": 198983,
+   "name": "エンゼルグランヴィラ由布院（旧ときリゾート由布院別邸）",
+   "kana": "えんぜるぐらんヴぃらゆふいん",
+   "minCharge": 11715,
+   "reviewAverage": 4.72,
+   "reviewCount": 47,
+   "access": "大分空港より車にて約５０分　JR由布院駅から車にて1０分　大分自動車道湯布院ＩＣより３分",
+   "address1": "大分県",
+   "address2": "由布市湯布院町川北桃木1615-1",
+   "infoUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D198983",
+   "planUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FcHNRi%2F%3Ff_no%3D198983%26f_flg%3DPLAN",
+   "reviewUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FRmfmX%2F%3Ff_hotel_no%3D198983",
+   "thumbnail": "https://img.travel.rakuten.co.jp/HIMG/90/198983.jpg",
+   "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/198983/198983.jpg",
+   "special": "2026年4月OPEN！由布岳を望む別邸ヴィラ、源泉かけ流し温泉風呂付"
+  },
+  {
+   "hotelNo": 130594,
+   "name": "由布院温泉　すみか",
+   "kana": "ゆふいんおんせん　すみか",
+   "minCharge": 22000,
+   "reviewAverage": 4.7,
+   "reviewCount": 1014,
+   "access": "ＪＲ由布院駅よりお車で５分",
+   "address1": "大分県",
+   "address2": "由布市湯布院町川上2059-3",
+   "infoUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D130594",
+   "planUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FcHNRi%2F%3Ff_no%3D130594%26f_flg%3DPLAN",
+   "reviewUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FRmfmX%2F%3Ff_hotel_no%3D130594",
+   "thumbnail": "https://img.travel.rakuten.co.jp/HIMG/90/130594.jpg",
+   "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/130594/130594.jpg",
+   "special": "由布岳を望む　全室源泉かけ流し露天風呂付き離れ （全面禁煙・非喫煙者専用の宿）"
   }
  ],
- "listedMatchCount": 79
+ "listedMatchCount": 78
 }

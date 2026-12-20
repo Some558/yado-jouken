@@ -3,7 +3,7 @@
   "slug": "kashikiri-buro",
   "label": "貸切風呂・家族風呂"
  },
- "dataAsOf": "2026-12-20",
+ "dataAsOf": "2026-12-21",
  "areas": [
   {
    "area": {
@@ -12,11 +12,11 @@
     "officialName": "箱根"
    },
    "slug": "kashikiri-buro--hakone",
-   "matchCount": 23,
-   "matchRate": 25.6,
+   "matchCount": 24,
+   "matchRate": 26.7,
    "minPrice": 4800,
-   "medianPrice": 16800,
-   "reviewAvgMean": 4.43
+   "medianPrice": 17695,
+   "reviewAvgMean": 4.44
   },
   {
    "area": {
@@ -25,11 +25,11 @@
     "officialName": "草津温泉・白根"
    },
    "slug": "kashikiri-buro--kusatsu",
-   "matchCount": 38,
-   "matchRate": 42.2,
+   "matchCount": 40,
+   "matchRate": 44.4,
    "minPrice": 5000,
-   "medianPrice": 11697,
-   "reviewAvgMean": 4.44
+   "medianPrice": 11247,
+   "reviewAvgMean": 4.43
   },
   {
    "area": {
@@ -54,8 +54,8 @@
    "matchCount": 34,
    "matchRate": 37.8,
    "minPrice": 2500,
-   "medianPrice": 10150,
-   "reviewAvgMean": 4.41
+   "medianPrice": 9900,
+   "reviewAvgMean": 4.4
   },
   {
    "area": {
@@ -67,7 +67,7 @@
    "matchCount": 35,
    "matchRate": 38.9,
    "minPrice": 4896,
-   "medianPrice": 16500,
+   "medianPrice": 16300,
    "reviewAvgMean": 4.38
   },
   {
@@ -77,11 +77,11 @@
     "officialName": "城崎温泉・豊岡・出石・神鍋"
    },
    "slug": "kashikiri-buro--kinosaki",
-   "matchCount": 41,
-   "matchRate": 45.6,
+   "matchCount": 42,
+   "matchRate": 46.7,
    "minPrice": 6000,
-   "medianPrice": 18150,
-   "reviewAvgMean": 4.45
+   "medianPrice": 18700,
+   "reviewAvgMean": 4.47
   },
   {
    "area": {
@@ -93,7 +93,7 @@
    "matchCount": 20,
    "matchRate": 28.2,
    "minPrice": 5600,
-   "medianPrice": 9900,
+   "medianPrice": 9350,
    "reviewAvgMean": 4.33
   },
   {
@@ -105,7 +105,7 @@
    "slug": "kashikiri-buro--nasu",
    "matchCount": 28,
    "matchRate": 31.1,
-   "minPrice": 3000,
+   "minPrice": 4250,
    "medianPrice": 10450,
    "reviewAvgMean": 4.53
   },
@@ -116,11 +116,11 @@
     "officialName": "軽井沢・佐久・小諸"
    },
    "slug": "kashikiri-buro--karuizawa",
-   "matchCount": 9,
-   "matchRate": 10.0,
+   "matchCount": 8,
+   "matchRate": 8.9,
    "minPrice": 6500,
-   "medianPrice": 10000,
-   "reviewAvgMean": 4.41
+   "medianPrice": 12015,
+   "reviewAvgMean": 4.46
   },
   {
    "area": {
@@ -129,11 +129,11 @@
     "officialName": "松山・道後"
    },
    "slug": "kashikiri-buro--dogo",
-   "matchCount": 12,
-   "matchRate": 13.3,
+   "matchCount": 13,
+   "matchRate": 14.4,
    "minPrice": 3500,
-   "medianPrice": 9900,
-   "reviewAvgMean": 4.48
+   "medianPrice": 10890,
+   "reviewAvgMean": 4.49
   }
  ]
 }

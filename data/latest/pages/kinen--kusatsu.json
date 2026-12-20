@@ -9,7 +9,7 @@
   "label": "草津",
   "officialName": "草津温泉・白根"
  },
- "dataAsOf": "2026-12-20",
+ "dataAsOf": "2026-12-21",
  "detection": {
   "type": "vacant",
   "checkinDate": "2026-12-26",
@@ -24,9 +24,9 @@
    "label": "草津温泉・白根エリアの掲載施設数"
   },
   "minPrice": 3812,
-  "medianPrice": 11300,
-  "reviewAvgMean": 4.35,
-  "pricedCount": 31
+  "medianPrice": 10600,
+  "reviewAvgMean": 4.36,
+  "pricedCount": 32
  },
  "hotels": [
   {
@@ -251,6 +251,23 @@
    "special": "【露天風呂完備】草津温泉「万代鉱源泉」掛け流しの温泉とアットホームな雰囲気が心地よい宿"
   },
   {
+   "hotelNo": 130140,
+   "name": "草津温泉　前橋館",
+   "kana": "くさつおんせん　まえばしかん",
+   "minCharge": 9750,
+   "reviewAverage": 4.45,
+   "reviewCount": 89,
+   "access": "草津温泉バスターミナルから徒歩で約３分、前橋館から湯畑まで徒歩約３分。",
+   "address1": "群馬県",
+   "address2": "吾妻郡草津町草津289",
+   "infoUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D130140",
+   "planUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FcHNRi%2F%3Ff_no%3D130140%26f_flg%3DPLAN",
+   "reviewUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FRmfmX%2F%3Ff_hotel_no%3D130140",
+   "thumbnail": "https://img.travel.rakuten.co.jp/HIMG/90/130140.jpg",
+   "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/130140/130140.jpg",
+   "special": "上↑　これが貸切　頌徳公園隣接静かな宿湯畑３分地蔵の湯至近、湯畑源泉打たせ湯付き大浴場貸切宿前橋館"
+  },
+  {
    "hotelNo": 9598,
    "name": "草津温泉　草津ナウリゾートホテル",
    "kana": "くさつおんせん　くさつなうりぞーとほてる",
@@ -351,24 +368,7 @@
    "thumbnail": "https://img.travel.rakuten.co.jp/HIMG/90/195645.jpg",
    "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/195645/195645.jpg",
    "special": "日本の名湯 草津温泉 万代鉱源泉をゆったりとしたヴィラで贅沢に満喫。"
-  },
-  {
-   "hotelNo": 136895,
-   "name": "アイソネット草津",
-   "kana": "あいそねっとくさつ",
-   "minCharge": 6006,
-   "reviewAverage": 4.29,
-   "reviewCount": 150,
-   "access": "ＪＲ　長野原草津口駅よりＪＲ関東バス草津温泉行き終点下車後お車にて５分",
-   "address1": "群馬県",
-   "address2": "吾妻郡草津町草津246-15",
-   "infoUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D136895",
-   "planUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FcHNRi%2F%3Ff_no%3D136895%26f_flg%3DPLAN",
-   "reviewUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FRmfmX%2F%3Ff_hotel_no%3D136895",
-   "thumbnail": "https://img.travel.rakuten.co.jp/HIMG/90/136895.jpg",
-   "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/136895/136895.jpg",
-   "special": "「草津よいとこ一度はおいで」湯もみ歌が白根の山にこだまする。草津の湯が存分に楽しめる宿。"
   }
  ],
- "listedMatchCount": 31
+ "listedMatchCount": 32
 }

@@ -9,7 +9,7 @@
   "label": "箱根",
   "officialName": "箱根"
  },
- "dataAsOf": "2026-12-20",
+ "dataAsOf": "2026-12-21",
  "detection": {
   "type": "vacant",
   "checkinDate": "2026-12-26",
@@ -25,8 +25,8 @@
   },
   "minPrice": 5500,
   "medianPrice": 12100,
-  "reviewAvgMean": 4.27,
-  "pricedCount": 34
+  "reviewAvgMean": 4.3,
+  "pricedCount": 33
  },
  "hotels": [
   {
@@ -50,7 +50,7 @@
    "hotelNo": 151465,
    "name": "箱根・翠松園",
    "kana": "はこね・すいしょうえん",
-   "minCharge": 50150,
+   "minCharge": 46500,
    "reviewAverage": 4.8,
    "reviewCount": 98,
    "access": "箱根登山鉄道「小涌谷駅」より送迎（要予約）",
@@ -305,7 +305,7 @@
    "hotelNo": 172913,
    "name": "箱根　ゆとわ",
    "kana": "はこね　ゆとわ",
-   "minCharge": 10235,
+   "minCharge": 10810,
    "reviewAverage": 4.27,
    "reviewCount": 568,
    "access": "箱根登山鉄道　強羅駅より徒歩にて約５分",
@@ -370,5 +370,5 @@
    "special": "箱根七湯の一つ木賀温泉、豊富な自家源泉かけ流しの温泉を満喫できます。"
   }
  ],
- "listedMatchCount": 34
+ "listedMatchCount": 33
 }

@@ -3,7 +3,7 @@
   "slug": "sauna",
   "label": "サウナ"
  },
- "dataAsOf": "2026-12-20",
+ "dataAsOf": "2026-12-21",
  "areas": [
   {
    "area": {
@@ -40,8 +40,8 @@
    "slug": "sauna--atami",
    "matchCount": 36,
    "matchRate": 40.0,
-   "minPrice": 2500,
-   "medianPrice": 12456,
+   "minPrice": 2200,
+   "medianPrice": 12056,
    "reviewAvgMean": 4.26
   },
   {
@@ -51,11 +51,11 @@
     "officialName": "別府・日出"
    },
    "slug": "sauna--beppu",
-   "matchCount": 27,
-   "matchRate": 30.0,
+   "matchCount": 28,
+   "matchRate": 31.1,
    "minPrice": 2500,
-   "medianPrice": 8800,
-   "reviewAvgMean": 4.32
+   "medianPrice": 8505,
+   "reviewAvgMean": 4.31
   },
   {
    "area": {
@@ -93,7 +93,7 @@
    "matchCount": 21,
    "matchRate": 29.6,
    "minPrice": 4275,
-   "medianPrice": 8900,
+   "medianPrice": 8635,
    "reviewAvgMean": 4.25
   },
   {
@@ -132,7 +132,7 @@
    "matchCount": 28,
    "matchRate": 31.1,
    "minPrice": 3500,
-   "medianPrice": 6125,
+   "medianPrice": 6450,
    "reviewAvgMean": 4.31
   }
  ]

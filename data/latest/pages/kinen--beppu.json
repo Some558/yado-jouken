@@ -9,7 +9,7 @@
   "label": "別府",
   "officialName": "別府・日出"
  },
- "dataAsOf": "2026-12-20",
+ "dataAsOf": "2026-12-21",
  "detection": {
   "type": "vacant",
   "checkinDate": "2026-12-26",
@@ -24,9 +24,9 @@
    "label": "別府・日出エリアの掲載施設数"
   },
   "minPrice": 2300,
-  "medianPrice": 7550,
+  "medianPrice": 7700,
   "reviewAvgMean": 4.33,
-  "pricedCount": 46
+  "pricedCount": 47
  },
  "hotels": [
   {
@@ -67,7 +67,7 @@
    "hotelNo": 202367,
    "name": "Ｂｌｉｓｓ９　北浜",
    "kana": "ぶりすないんきたはま",
-   "minCharge": 7000,
+   "minCharge": 6000,
    "reviewAverage": 4.8,
    "reviewCount": 15,
    "access": "別府駅より徒歩7分、バスどちらも7分",
@@ -118,7 +118,7 @@
    "hotelNo": 202061,
    "name": "Ｂｌｉｓｓ９　東荘園",
    "kana": "ぶりすないん　ひがしそうえん",
-   "minCharge": 6250,
+   "minCharge": 6000,
    "reviewAverage": 4.64,
    "reviewCount": 11,
    "access": "別府ICより車で約１０分",
@@ -370,5 +370,5 @@
    "special": "インフィニティプール、最上階大浴場で別府を一望。 開放的な迎賓空間をご堪能下さい。"
   }
  ],
- "listedMatchCount": 46
+ "listedMatchCount": 47
 }

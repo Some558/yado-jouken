@@ -9,7 +9,7 @@
   "label": "箱根",
   "officialName": "箱根"
  },
- "dataAsOf": "2026-12-20",
+ "dataAsOf": "2026-12-21",
  "detection": {
   "type": "vacant",
   "checkinDate": "2026-12-26",
@@ -24,9 +24,9 @@
    "label": "箱根エリアの掲載施設数"
   },
   "minPrice": 4800,
-  "medianPrice": 11737,
-  "reviewAvgMean": 4.3,
-  "pricedCount": 40
+  "medianPrice": 12100,
+  "reviewAvgMean": 4.32,
+  "pricedCount": 39
  },
  "hotels": [
   {
@@ -50,7 +50,7 @@
    "hotelNo": 151465,
    "name": "箱根・翠松園",
    "kana": "はこね・すいしょうえん",
-   "minCharge": 50150,
+   "minCharge": 46500,
    "reviewAverage": 4.8,
    "reviewCount": 98,
    "access": "箱根登山鉄道「小涌谷駅」より送迎（要予約）",
@@ -254,7 +254,7 @@
    "hotelNo": 195644,
    "name": "Ｒａｋｕｔｅｎ　ＳＴＡＹ　ＶＩＬＬＡ　箱根強羅",
    "kana": null,
-   "minCharge": 7680,
+   "minCharge": 7360,
    "reviewAverage": 4.41,
    "reviewCount": 155,
    "access": "箱根登山鉄道「強羅駅」より徒歩7分｜「箱根口IC」より車で約30分",
@@ -271,7 +271,7 @@
    "hotelNo": 190540,
    "name": "Ｒａｋｕｔｅｎ　ＳＴＡＹ　ＴＥＲＲＡＣＥ　箱根小涌谷",
    "kana": null,
-   "minCharge": 7200,
+   "minCharge": 8000,
    "reviewAverage": 4.4,
    "reviewCount": 173,
    "access": "箱根登山鉄道　小涌谷駅から徒歩で約5分",
@@ -370,5 +370,5 @@
    "special": "水上に佇む静寂のリゾートで、美食と温泉を堪能する贅沢な癒しのひとときを。"
   }
  ],
- "listedMatchCount": 40
+ "listedMatchCount": 39
 }

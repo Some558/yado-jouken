@@ -4,7 +4,7 @@
   "label": "城崎",
   "officialName": "城崎温泉・豊岡・出石・神鍋"
  },
- "dataAsOf": "2026-12-20",
+ "dataAsOf": "2026-12-21",
  "recordCount": 158,
  "conditions": [
   {
@@ -74,6 +74,26 @@
     "daiyokujo",
     "breakfast",
     "dinner"
+   ]
+  },
+  {
+   "hotelNo": 183271,
+   "name": "港町のお宿　八塩",
+   "kana": "みなとまちのおやど　やしお",
+   "minCharge": 11000,
+   "reviewAverage": 5.0,
+   "reviewCount": 5,
+   "access": "JR山陰本線　竹野駅　徒歩20分　車5分",
+   "address1": "兵庫県",
+   "address2": "豊岡市竹野町竹野７１９―１",
+   "infoUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D183271",
+   "planUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FcHNRi%2F%3Ff_no%3D183271%26f_flg%3DPLAN",
+   "reviewUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FRmfmX%2F%3Ff_hotel_no%3D183271",
+   "thumbnail": "https://img.travel.rakuten.co.jp/HIMG/90/183271.jpg",
+   "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/183271/183271.jpg",
+   "special": "1日1組1棟貸切☆蟹プラン販売中☆快適にリノベーションされた古民家でのんびりお過ごしください♪",
+   "conditions": [
+    "kashikiri-buro"
    ]
   },
   {
@@ -213,7 +233,7 @@
    "hotelNo": 79381,
    "name": "城崎温泉　料理旅館　よしはる",
    "kana": "きのさきおんせん　りょうりりょかん　よしはる",
-   "minCharge": 25960,
+   "minCharge": 26950,
    "reviewAverage": 4.8,
    "reviewCount": 268,
    "access": "ＪＲ　城崎温泉駅より徒歩にて３分",
@@ -371,24 +391,6 @@
    ]
   },
   {
-   "hotelNo": 129635,
-   "name": "神鍋高原　名色荘",
-   "kana": "なしきそう",
-   "minCharge": 4180,
-   "reviewAverage": 4.73,
-   "reviewCount": 36,
-   "access": "アクセス　：播但連絡道路・北近畿豊岡自動車道　日高神鍋高原ＩＣより左折して１５分",
-   "address1": "兵庫県",
-   "address2": "豊岡市日高町名色102",
-   "infoUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D129635",
-   "planUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FcHNRi%2F%3Ff_no%3D129635%26f_flg%3DPLAN",
-   "reviewUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FRmfmX%2F%3Ff_hotel_no%3D129635",
-   "thumbnail": "https://img.travel.rakuten.co.jp/HIMG/90/129635.jpg",
-   "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/129635/129635.jpg",
-   "special": "神鍋高原の自然豊かな環境の中にたたずむ民宿で、お客様がほっとくつろげる宿でありたいと思っています。",
-   "conditions": []
-  },
-  {
    "hotelNo": 138019,
    "name": "城崎温泉　旨し隠れ家　湯宿　山よし",
    "kana": "うましかくれが　ゆやど　やまよし",
@@ -511,7 +513,7 @@
    "hotelNo": 70709,
    "name": "城崎　円山川温泉　銀花（共立リゾート）",
    "kana": "きのさき　まるやまがわおんせん　ぎんか",
-   "minCharge": 22869,
+   "minCharge": 21285,
    "reviewAverage": 4.63,
    "reviewCount": 469,
    "access": "JR城崎温泉駅より車10分（14：15～21：45まで送迎有。※予約制）。北近畿豊岡道【豊岡・出石IC】より約30分",
@@ -638,7 +640,7 @@
    "hotelNo": 199940,
    "name": "Ｒａｋｕｔｅｎ　ＳＴＡＹ　ＴＥＲＲＡＣＥ　城崎リバーサイド",
    "kana": null,
-   "minCharge": 5440,
+   "minCharge": 5760,
    "reviewAverage": 4.6,
    "reviewCount": 131,
    "access": "城崎温泉駅から車で7分／コウノトリ但馬空港から車で21分／鳥取コナン空港から車で1時間15分",
@@ -705,7 +707,7 @@
    "hotelNo": 165044,
    "name": "城崎温泉　花小路　彩月",
    "kana": "きのさきおんせん　はなこうじ　さいげつ",
-   "minCharge": 19800,
+   "minCharge": 18700,
    "reviewAverage": 4.58,
    "reviewCount": 244,
    "access": "ＪＲ　城崎温泉駅より徒歩にて約３分",
@@ -1079,7 +1081,7 @@
    "hotelNo": 8754,
    "name": "城崎温泉　大和屋",
    "kana": "きのさきおんせん　やまとや",
-   "minCharge": 7700,
+   "minCharge": 11000,
    "reviewAverage": 4.4,
    "reviewCount": 83,
    "access": "JR城崎温泉駅より約800m",
@@ -1372,7 +1374,7 @@
    "hotelNo": 19708,
    "name": "城崎温泉　網元の宿　蟹宿むつの屋",
    "kana": "きのさきおんせん　あみもとのやど　かにやどむつのや",
-   "minCharge": 42230,
+   "minCharge": 38930,
    "reviewAverage": 4.21,
    "reviewCount": 45,
    "access": "ＪＲ城崎駅より徒歩１０分、最寄りIC：日高神鍋高原IC",
@@ -1766,7 +1768,7 @@
    "hotelNo": 5595,
    "name": "城崎温泉　しののめ荘",
    "kana": "きのさきおんせん　しののめそう",
-   "minCharge": 12900,
+   "minCharge": 28700,
    "reviewAverage": 3.88,
    "reviewCount": 143,
    "access": "中国自動車道福崎ICから播但道経由で約90分間です。",

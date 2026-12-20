@@ -4,7 +4,7 @@
   "label": "伊香保",
   "officialName": "伊香保温泉・渋川"
  },
- "dataAsOf": "2026-12-20",
+ "dataAsOf": "2026-12-21",
  "recordCount": 71,
  "conditions": [
   {
@@ -530,6 +530,32 @@
    ]
   },
   {
+   "hotelNo": 7050,
+   "name": "伊香保温泉　人気の露天風呂付客室と美味に和む宿　かのうや",
+   "kana": "いかほおんせん　にんきのろてんぶろつききゃくしつとびみになごむやど　かのうや",
+   "minCharge": 8470,
+   "reviewAverage": 4.34,
+   "reviewCount": 1555,
+   "access": "関越自動車道「渋川伊香保IC」より30分　※電車・高速バスでお越しの際は伊香保町内お迎えいたします（14～18時）",
+   "address1": "群馬県",
+   "address2": "渋川市伊香保町伊香保591",
+   "infoUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D7050",
+   "planUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FcHNRi%2F%3Ff_no%3D7050%26f_flg%3DPLAN",
+   "reviewUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FRmfmX%2F%3Ff_hotel_no%3D7050",
+   "thumbnail": "https://img.travel.rakuten.co.jp/HIMG/90/7050.jpg",
+   "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/7050/7050.jpg",
+   "special": "5と0のつく日に使える10%OFFクーポン対象(12月)☆露天風呂付客室や貸切風呂が人気",
+   "conditions": [
+    "onsen",
+    "daiyokujo",
+    "kinen",
+    "breakfast",
+    "dinner",
+    "sauna",
+    "kashikiri-buro"
+   ]
+  },
+  {
    "hotelNo": 28606,
    "name": "伊香保温泉　福一",
    "kana": "いかほおんせん　ふくいち",
@@ -578,32 +604,6 @@
     "breakfast",
     "dinner",
     "rotenburo"
-   ]
-  },
-  {
-   "hotelNo": 7050,
-   "name": "伊香保温泉　人気の露天風呂付客室と美味に和む宿　かのうや",
-   "kana": "いかほおんせん　にんきのろてんぶろつききゃくしつとびみになごむやど　かのうや",
-   "minCharge": 15730,
-   "reviewAverage": 4.34,
-   "reviewCount": 1555,
-   "access": "関越自動車道「渋川伊香保IC」より30分　※電車・高速バスでお越しの際は伊香保町内お迎えいたします（14～18時）",
-   "address1": "群馬県",
-   "address2": "渋川市伊香保町伊香保591",
-   "infoUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D7050",
-   "planUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FcHNRi%2F%3Ff_no%3D7050%26f_flg%3DPLAN",
-   "reviewUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FRmfmX%2F%3Ff_hotel_no%3D7050",
-   "thumbnail": "https://img.travel.rakuten.co.jp/HIMG/90/7050.jpg",
-   "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/7050/7050.jpg",
-   "special": "5と0のつく日に使える10%OFFクーポン対象(12月)☆露天風呂付客室や貸切風呂が人気",
-   "conditions": [
-    "onsen",
-    "daiyokujo",
-    "kinen",
-    "breakfast",
-    "dinner",
-    "sauna",
-    "kashikiri-buro"
    ]
   },
   {
@@ -1325,24 +1325,6 @@
    "conditions": []
   },
   {
-   "hotelNo": 171521,
-   "name": "Ｂｌｉｓｓｆｕｌ　Ｇａｒｄｅｎ　＾",
-   "kana": null,
-   "minCharge": 26100,
-   "reviewAverage": null,
-   "reviewCount": 2,
-   "access": "八木原駅から車で約７分",
-   "address1": "群馬県",
-   "address2": "渋川市北橘町下箱田城山605-5　Ｂｌｉｓｓｆｕｌ　Ｇａｒｄｅｎ",
-   "infoUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D171521",
-   "planUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FcHNRi%2F%3Ff_no%3D171521%26f_flg%3DPLAN",
-   "reviewUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FRmfmX%2F%3Ff_hotel_no%3D171521",
-   "thumbnail": "https://img.travel.rakuten.co.jp/HIMG/90/171521.jpg",
-   "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/171521/171521.jpg",
-   "special": "　",
-   "conditions": []
-  },
-  {
    "hotelNo": 199794,
    "name": "ＡＫＡＴＳＵＫＩ　ｖｉｌｌａｇｅ　＾",
    "kana": null,
@@ -1379,24 +1361,6 @@
    "conditions": []
   },
   {
-   "hotelNo": 195956,
-   "name": "貸切旅館「春夏秋冬」〜ＳＨＩＫＩ〜",
-   "kana": "かしきりりょかんしき",
-   "minCharge": null,
-   "reviewAverage": null,
-   "reviewCount": null,
-   "access": "渋川駅より伊香保方面のバス約２０分、もしくは渋川伊香保ＩＣより車で約３０分",
-   "address1": "群馬県",
-   "address2": "渋川市伊香保町伊香保524-82",
-   "infoUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D195956",
-   "planUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FcHNRi%2F%3Ff_no%3D195956%26f_flg%3DPLAN",
-   "reviewUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FRmfmX%2F%3Ff_hotel_no%3D195956",
-   "thumbnail": "https://img.travel.rakuten.co.jp/HIMG/90/195956.jpg",
-   "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/195956/195956.jpg",
-   "special": "リノベ古民家を丸々貸切！観光＆大人数で戸建てを貸切、宿泊を最高の体験に",
-   "conditions": []
-  },
-  {
    "hotelNo": 189807,
    "name": "ベースキャンプ　はる　＾",
    "kana": null,
@@ -1415,6 +1379,24 @@
    "conditions": []
   },
   {
+   "hotelNo": 195956,
+   "name": "貸切旅館「春夏秋冬」〜ＳＨＩＫＩ〜",
+   "kana": "かしきりりょかんしき",
+   "minCharge": null,
+   "reviewAverage": null,
+   "reviewCount": null,
+   "access": "渋川駅より伊香保方面のバス約２０分、もしくは渋川伊香保ＩＣより車で約３０分",
+   "address1": "群馬県",
+   "address2": "渋川市伊香保町伊香保524-82",
+   "infoUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D195956",
+   "planUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FcHNRi%2F%3Ff_no%3D195956%26f_flg%3DPLAN",
+   "reviewUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FRmfmX%2F%3Ff_hotel_no%3D195956",
+   "thumbnail": "https://img.travel.rakuten.co.jp/HIMG/90/195956.jpg",
+   "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/195956/195956.jpg",
+   "special": "リノベ古民家を丸々貸切！観光＆大人数で戸建てを貸切、宿泊を最高の体験に",
+   "conditions": []
+  },
+  {
    "hotelNo": 7842,
    "name": "【はるな湖の隠れ家】オーベルジュ・セゾンドはるな",
    "kana": "せぞん　ど　はるな",
@@ -1430,6 +1412,24 @@
    "thumbnail": "https://img.travel.rakuten.co.jp/HIMG/90/7842.jpg",
    "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/7842/7842.jpg",
    "special": "＜1000円クーポン配布中！＞全室から湖を一望！フランス料理が自慢の小さな隠れ家♪",
+   "conditions": []
+  },
+  {
+   "hotelNo": 171521,
+   "name": "Ｂｌｉｓｓｆｕｌ　Ｇａｒｄｅｎ　＾",
+   "kana": null,
+   "minCharge": null,
+   "reviewAverage": null,
+   "reviewCount": 2,
+   "access": "八木原駅から車で約７分",
+   "address1": "群馬県",
+   "address2": "渋川市北橘町下箱田城山605-5　Ｂｌｉｓｓｆｕｌ　Ｇａｒｄｅｎ",
+   "infoUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D171521",
+   "planUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FcHNRi%2F%3Ff_no%3D171521%26f_flg%3DPLAN",
+   "reviewUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FRmfmX%2F%3Ff_hotel_no%3D171521",
+   "thumbnail": "https://img.travel.rakuten.co.jp/HIMG/90/171521.jpg",
+   "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/171521/171521.jpg",
+   "special": "　",
    "conditions": []
   },
   {

@@ -9,22 +9,22 @@
   "label": "道後",
   "officialName": "松山・道後"
  },
- "dataAsOf": "2026-12-20",
+ "dataAsOf": "2026-12-21",
  "detection": {
   "type": "facility"
  },
  "stats": {
-  "matchCount": 12,
-  "matchRate": 13.3,
+  "matchCount": 13,
+  "matchRate": 14.4,
   "denominator": {
    "type": "listed_top",
    "value": 90,
    "label": "当サイト掲載施設(人気上位)数"
   },
   "minPrice": 3500,
-  "medianPrice": 9900,
-  "reviewAvgMean": 4.48,
-  "pricedCount": 12
+  "medianPrice": 10890,
+  "reviewAvgMean": 4.49,
+  "pricedCount": 13
  },
  "hotels": [
   {
@@ -96,6 +96,23 @@
    "special": "海の見える温泉宿です。食事は瀬戸内の魚を使った会席料理で部屋食です。※当館に看板猫はいません。"
   },
   {
+   "hotelNo": 52143,
+   "name": "道後温泉　湯の宿　さち家",
+   "kana": "どうごおんせん　ゆのやど　さちや",
+   "minCharge": 13200,
+   "reviewAverage": 4.62,
+   "reviewCount": 349,
+   "access": "ＪＲ　松山駅から伊予鉄道に乗車→「道後温泉駅」下車し、徒歩3分",
+   "address1": "愛媛県",
+   "address2": "松山市道後湯之町13-3",
+   "infoUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D52143",
+   "planUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FcHNRi%2F%3Ff_no%3D52143%26f_flg%3DPLAN",
+   "reviewUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FRmfmX%2F%3Ff_hotel_no%3D52143",
+   "thumbnail": "https://img.travel.rakuten.co.jp/HIMG/90/52143.jpg",
+   "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/52143/52143.jpg",
+   "special": "道後温泉本館より徒歩１分。100%掛け流し温泉と懐石料理が自慢の静かなお宿。朝食に「宇和島風鯛めし」"
+  },
+  {
    "hotelNo": 8384,
    "name": "道後プリンスホテル〜旬華趣湯　あったらいいな、が湧く湯宿〜",
    "kana": "どうごおんせん　どうごぷりんすほてる",
@@ -116,7 +133,7 @@
    "hotelNo": 183045,
    "name": "レフ松山市駅　ｂｙ　ベッセルホテルズ｜ＲＥＦ松山市駅｜サウナ付大浴場（松山市駅隣接）",
    "kana": "れふまつやましえき　ばい　べっせるほてるず",
-   "minCharge": 5890,
+   "minCharge": 5760,
    "reviewAverage": 4.49,
    "reviewCount": 1202,
    "access": "伊予鉄「松山市駅」から徒歩1分■松山空港から約24分 ■松山自動車道松山ICから車で約15分■松山港から約26分",
@@ -232,5 +249,5 @@
    "special": "松山市中心・大街道商店街すぐ！★近くに飲食店多数★奥道後温泉の大浴場とサウナ★全室エアウィーヴで快眠"
   }
  ],
- "listedMatchCount": 12
+ "listedMatchCount": 13
 }

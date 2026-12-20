@@ -9,7 +9,7 @@
   "label": "軽井沢",
   "officialName": "軽井沢・佐久・小諸"
  },
- "dataAsOf": "2026-12-20",
+ "dataAsOf": "2026-12-21",
  "detection": {
   "type": "vacant",
   "checkinDate": "2026-12-26",
@@ -24,9 +24,9 @@
    "label": "軽井沢・佐久・小諸エリアの掲載施設数"
   },
   "minPrice": 2915,
-  "medianPrice": 8458,
+  "medianPrice": 8663,
   "reviewAvgMean": 4.36,
-  "pricedCount": 68
+  "pricedCount": 69
  },
  "hotels": [
   {
@@ -50,7 +50,7 @@
    "hotelNo": 197497,
    "name": "Ｓｕｎｎｙ　Ｇｏ　軽井沢・御代田",
    "kana": "さにーごー　かるいざわ・みよた",
-   "minCharge": 5520,
+   "minCharge": 5880,
    "reviewAverage": 4.79,
    "reviewCount": 19,
    "access": "・佐久ICから車で７分　・軽井沢ICから車で25分　・北陸新幹線「軽井沢駅」→しなの鉄道「御代田駅」から徒歩約10分",
@@ -84,7 +84,7 @@
    "hotelNo": 191512,
    "name": "レンタヴィラ軽井沢オナーズヒル",
    "kana": "れんたヴぃらかるいざわおなーずひる",
-   "minCharge": 5400,
+   "minCharge": 5100,
    "reviewAverage": 4.77,
    "reviewCount": 33,
    "access": "信濃追分駅より車で５分。チェックインは各ヴイラへ直接お越しいただき、到着したらご連絡ください。",
@@ -370,5 +370,5 @@
    "special": "３０００坪の敷地は遊びもいっぱい。館内も客室の余裕の広さが贅沢。ホテル並みの施設をペンション価格で。"
   }
  ],
- "listedMatchCount": 68
+ "listedMatchCount": 69
 }

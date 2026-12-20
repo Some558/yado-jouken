@@ -9,7 +9,7 @@
   "label": "別府",
   "officialName": "別府・日出"
  },
- "dataAsOf": "2026-12-20",
+ "dataAsOf": "2026-12-21",
  "detection": {
   "type": "facility"
  },
@@ -22,8 +22,8 @@
    "label": "当サイト掲載施設(人気上位)数"
   },
   "minPrice": 2500,
-  "medianPrice": 10150,
-  "reviewAvgMean": 4.41,
+  "medianPrice": 9900,
+  "reviewAvgMean": 4.4,
   "pricedCount": 34
  },
  "hotels": [
@@ -60,23 +60,6 @@
    "thumbnail": "https://img.travel.rakuten.co.jp/HIMG/90/153304.jpg",
    "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/153304/153304.jpg",
    "special": "【高級素泊まり旅館】美人湯源泉100％かけ流し 全室離れメゾネット 内湯＆露天風呂付 泊食分離型の宿"
-  },
-  {
-   "hotelNo": 80406,
-   "name": "二彩乃湯宿　アサヒヤ",
-   "kana": "あさひや",
-   "minCharge": 18510,
-   "reviewAverage": 4.82,
-   "reviewCount": 51,
-   "access": "JR別府駅より車で約17分、大分自動車道・別府ICより車で約8分。",
-   "address1": "大分県",
-   "address2": "別府市鉄輪井田1組",
-   "infoUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D80406",
-   "planUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FcHNRi%2F%3Ff_no%3D80406%26f_flg%3DPLAN",
-   "reviewUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FRmfmX%2F%3Ff_hotel_no%3D80406",
-   "thumbnail": "https://img.travel.rakuten.co.jp/HIMG/90/80406.jpg",
-   "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/80406/80406.jpg",
-   "special": "【広々50平米以上・露天風呂付の客室有】大人が楽しむ上質なプライベート空間で特別な思い出作りを"
   },
   {
    "hotelNo": 107891,
@@ -252,7 +235,7 @@
    "hotelNo": 30691,
    "name": "別府温泉　竹と椿のお宿　花べっぷ",
    "kana": "たけとつばきのおやど　なはべっぷ",
-   "minCharge": 16577,
+   "minCharge": 17787,
    "reviewAverage": 4.52,
    "reviewCount": 1287,
    "access": "ＪＲ別府駅より徒歩６分／高速道路別府ＩＣより５．３ｋｍ",
@@ -366,6 +349,23 @@
    "thumbnail": "https://img.travel.rakuten.co.jp/HIMG/90/28628.jpg",
    "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/28628/28628.jpg",
    "special": "別府で唯一の別府湾の絶景をお楽しみいただける展望貸切露天風呂を十分ご堪能下さい。"
+  },
+  {
+   "hotelNo": 108176,
+   "name": "別府温泉　美湯の宿　両築別邸",
+   "kana": "びゆのやど　りょうちくべってい",
+   "minCharge": 7650,
+   "reviewAverage": 4.35,
+   "reviewCount": 1884,
+   "access": "JR別府駅より車で10分（無料送迎あり・前日12時までの要予約）／大分自動車道別府ICより8分／大分空港より車で50分",
+   "address1": "大分県",
+   "address2": "別府市観海寺町3番12号",
+   "infoUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D108176",
+   "planUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FcHNRi%2F%3Ff_no%3D108176%26f_flg%3DPLAN",
+   "reviewUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FRmfmX%2F%3Ff_hotel_no%3D108176",
+   "thumbnail": "https://img.travel.rakuten.co.jp/HIMG/90/108176.jpg",
+   "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/108176/108176.jpg",
+   "special": "◆全室部屋食◆3世代旅行に！女性専用の岩盤浴やキッズスペース、ビールや地酒を愉しめる湯上がりラウンジ"
   }
  ],
  "listedMatchCount": 34

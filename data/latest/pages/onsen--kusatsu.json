@@ -9,7 +9,7 @@
   "label": "草津",
   "officialName": "草津温泉・白根"
  },
- "dataAsOf": "2026-12-20",
+ "dataAsOf": "2026-12-21",
  "detection": {
   "type": "vacant",
   "checkinDate": "2026-12-26",
@@ -24,9 +24,9 @@
    "label": "草津温泉・白根エリアの掲載施設数"
   },
   "minPrice": 3812,
-  "medianPrice": 11300,
-  "reviewAvgMean": 4.32,
-  "pricedCount": 33
+  "medianPrice": 10600,
+  "reviewAvgMean": 4.33,
+  "pricedCount": 34
  },
  "hotels": [
   {
@@ -268,6 +268,23 @@
    "special": "【露天風呂完備】草津温泉「万代鉱源泉」掛け流しの温泉とアットホームな雰囲気が心地よい宿"
   },
   {
+   "hotelNo": 130140,
+   "name": "草津温泉　前橋館",
+   "kana": "くさつおんせん　まえばしかん",
+   "minCharge": 9750,
+   "reviewAverage": 4.45,
+   "reviewCount": 89,
+   "access": "草津温泉バスターミナルから徒歩で約３分、前橋館から湯畑まで徒歩約３分。",
+   "address1": "群馬県",
+   "address2": "吾妻郡草津町草津289",
+   "infoUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D130140",
+   "planUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FcHNRi%2F%3Ff_no%3D130140%26f_flg%3DPLAN",
+   "reviewUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FRmfmX%2F%3Ff_hotel_no%3D130140",
+   "thumbnail": "https://img.travel.rakuten.co.jp/HIMG/90/130140.jpg",
+   "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/130140/130140.jpg",
+   "special": "上↑　これが貸切　頌徳公園隣接静かな宿湯畑３分地蔵の湯至近、湯畑源泉打たせ湯付き大浴場貸切宿前橋館"
+  },
+  {
    "hotelNo": 9598,
    "name": "草津温泉　草津ナウリゾートホテル",
    "kana": "くさつおんせん　くさつなうりぞーとほてる",
@@ -351,24 +368,7 @@
    "thumbnail": "https://img.travel.rakuten.co.jp/HIMG/90/160958.jpg",
    "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/160958/160958.jpg",
    "special": "山間にある昔ながらの素朴さに心和む宿。地元の食材を活かした料理と源泉掛け流しの温泉をご堪能下さい。"
-  },
-  {
-   "hotelNo": 195645,
-   "name": "Ｒａｋｕｔｅｎ　ＳＴＡＹ　ＶＩＬＬＡ　草津温泉",
-   "kana": null,
-   "minCharge": 6560,
-   "reviewAverage": 4.3,
-   "reviewCount": 94,
-   "access": "草津温泉バスターミナルより車で6分／湯畑から車で5分",
-   "address1": "群馬県",
-   "address2": "吾妻郡草津町草津745　Rakuten STAY VILLA 草津温泉",
-   "infoUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D195645",
-   "planUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FcHNRi%2F%3Ff_no%3D195645%26f_flg%3DPLAN",
-   "reviewUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FRmfmX%2F%3Ff_hotel_no%3D195645",
-   "thumbnail": "https://img.travel.rakuten.co.jp/HIMG/90/195645.jpg",
-   "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/195645/195645.jpg",
-   "special": "日本の名湯 草津温泉 万代鉱源泉をゆったりとしたヴィラで贅沢に満喫。"
   }
  ],
- "listedMatchCount": 33
+ "listedMatchCount": 34
 }

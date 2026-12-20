@@ -9,7 +9,7 @@
   "label": "軽井沢",
   "officialName": "軽井沢・佐久・小諸"
  },
- "dataAsOf": "2026-12-20",
+ "dataAsOf": "2026-12-21",
  "detection": {
   "type": "vacant",
   "checkinDate": "2026-12-26",
@@ -24,9 +24,9 @@
    "label": "軽井沢・佐久・小諸エリアの掲載施設数"
   },
   "minPrice": 2915,
-  "medianPrice": 8666,
+  "medianPrice": 8664,
   "reviewAvgMean": 4.35,
-  "pricedCount": 61
+  "pricedCount": 62
  },
  "hotels": [
   {
@@ -370,5 +370,5 @@
    "special": "雲海の先、標高２０００ｍのマウンテンリゾートへ"
   }
  ],
- "listedMatchCount": 61
+ "listedMatchCount": 62
 }

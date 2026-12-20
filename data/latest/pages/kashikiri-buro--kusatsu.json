@@ -9,22 +9,22 @@
   "label": "草津",
   "officialName": "草津温泉・白根"
  },
- "dataAsOf": "2026-12-20",
+ "dataAsOf": "2026-12-21",
  "detection": {
   "type": "facility"
  },
  "stats": {
-  "matchCount": 38,
-  "matchRate": 42.2,
+  "matchCount": 40,
+  "matchRate": 44.4,
   "denominator": {
    "type": "listed_top",
    "value": 90,
    "label": "当サイト掲載施設(人気上位)数"
   },
   "minPrice": 5000,
-  "medianPrice": 11697,
-  "reviewAvgMean": 4.44,
-  "pricedCount": 38
+  "medianPrice": 11247,
+  "reviewAvgMean": 4.43,
+  "pricedCount": 40
  },
  "hotels": [
   {
@@ -334,6 +334,23 @@
    "special": "湯畑まで徒歩１分。温泉街散策に便利な宿。白旗源泉掛け流しの湯。"
   },
   {
+   "hotelNo": 130140,
+   "name": "草津温泉　前橋館",
+   "kana": "くさつおんせん　まえばしかん",
+   "minCharge": 9750,
+   "reviewAverage": 4.45,
+   "reviewCount": 89,
+   "access": "草津温泉バスターミナルから徒歩で約３分、前橋館から湯畑まで徒歩約３分。",
+   "address1": "群馬県",
+   "address2": "吾妻郡草津町草津289",
+   "infoUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D130140",
+   "planUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FcHNRi%2F%3Ff_no%3D130140%26f_flg%3DPLAN",
+   "reviewUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FRmfmX%2F%3Ff_hotel_no%3D130140",
+   "thumbnail": "https://img.travel.rakuten.co.jp/HIMG/90/130140.jpg",
+   "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/130140/130140.jpg",
+   "special": "上↑　これが貸切　頌徳公園隣接静かな宿湯畑３分地蔵の湯至近、湯畑源泉打たせ湯付き大浴場貸切宿前橋館"
+  },
+  {
    "hotelNo": 9598,
    "name": "草津温泉　草津ナウリゾートホテル",
    "kana": "くさつおんせん　くさつなうりぞーとほてる",
@@ -349,24 +366,7 @@
    "thumbnail": "https://img.travel.rakuten.co.jp/HIMG/90/9598.jpg",
    "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/9598/9598.jpg",
    "special": "自然豊かな森に囲まれたリゾートホテル。草津の名湯と高原ならではのアクティビティが一度に満喫できる。"
-  },
-  {
-   "hotelNo": 180101,
-   "name": "湯川テラス",
-   "kana": "ゆがわてらす",
-   "minCharge": 21720,
-   "reviewAverage": 4.43,
-   "reviewCount": 38,
-   "access": "JR長野原草津口下車、路線バス25分",
-   "address1": "群馬県",
-   "address2": "吾妻郡草津町草津375",
-   "infoUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D180101",
-   "planUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FcHNRi%2F%3Ff_no%3D180101%26f_flg%3DPLAN",
-   "reviewUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FRmfmX%2F%3Ff_hotel_no%3D180101",
-   "thumbnail": "https://img.travel.rakuten.co.jp/HIMG/90/180101.jpg",
-   "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/180101/180101.jpg",
-   "special": "街の中心街「湯畑」から徒歩２０秒の立地に源泉かけ流し（内湯）とカフェ＆レストランを併設した２室限定宿"
   }
  ],
- "listedMatchCount": 38
+ "listedMatchCount": 40
 }

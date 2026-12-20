@@ -3,7 +3,7 @@
   "slug": "pet-ok",
   "label": "ペット同宿可"
  },
- "dataAsOf": "2026-12-20",
+ "dataAsOf": "2026-12-21",
  "areas": [
   {
    "area": {
@@ -105,7 +105,7 @@
    "slug": "pet-ok--nasu",
    "matchCount": 24,
    "matchRate": 26.7,
-   "minPrice": 3000,
+   "minPrice": 3840,
    "medianPrice": 8580,
    "reviewAvgMean": 4.43
   },

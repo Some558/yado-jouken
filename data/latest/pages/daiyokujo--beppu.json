@@ -9,7 +9,7 @@
   "label": "別府",
   "officialName": "別府・日出"
  },
- "dataAsOf": "2026-12-20",
+ "dataAsOf": "2026-12-21",
  "detection": {
   "type": "vacant",
   "checkinDate": "2026-12-26",
@@ -24,9 +24,9 @@
    "label": "別府・日出エリアの掲載施設数"
   },
   "minPrice": 2300,
-  "medianPrice": 7250,
+  "medianPrice": 7700,
   "reviewAvgMean": 4.22,
-  "pricedCount": 34
+  "pricedCount": 35
  },
  "hotels": [
   {
@@ -319,10 +319,27 @@
    "special": "別府湾を一望できる南国風リゾート施設。全室オーシャンビューコテージで＆源泉かけ流し温泉内湯を満喫！"
   },
   {
+   "hotelNo": 16101,
+   "name": "海乃ホテル　はじめ",
+   "kana": "うみのほてる　はじめ",
+   "minCharge": 8000,
+   "reviewAverage": 4.28,
+   "reviewCount": 252,
+   "access": "ＪＲ別府駅下車徒歩１0分、九州道別府Ｉ・Ｃより車で15分、別府北浜バスより徒歩3分。",
+   "address1": "大分県",
+   "address2": "別府市北浜3-14-8",
+   "infoUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D16101",
+   "planUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FcHNRi%2F%3Ff_no%3D16101%26f_flg%3DPLAN",
+   "reviewUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FRmfmX%2F%3Ff_hotel_no%3D16101",
+   "thumbnail": "https://img.travel.rakuten.co.jp/HIMG/90/16101.jpg",
+   "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/16101/16101.jpg",
+   "special": "別府駅から徒歩10分！別府湾に面した『源泉かけ流しパノラマ絶景』を楽しめる屋上露天風呂が人気の宿。"
+  },
+  {
    "hotelNo": 192915,
    "name": "ＩＳＨＩＮＯＹＡ別府／石のや別府（ＴＫＰ　Ｈｏｔｅｌｓ　＆　Ｒｅｓｏｒｔｓ）",
    "kana": "いしのやべっぷ（てぃーけーぴーほてるずあんどりぞーつ）",
-   "minCharge": 12100,
+   "minCharge": 9350,
    "reviewAverage": 4.28,
    "reviewCount": 60,
    "access": "ＪＲ九州日豊本線　『別府大学駅』より徒歩約３分",
@@ -351,24 +368,7 @@
    "thumbnail": "https://img.travel.rakuten.co.jp/HIMG/90/188252.jpg",
    "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/188252/188252.jpg",
    "special": "2023年秋！グランドオープン。別府・鉄輪温泉地にあり別府湾と鶴見岳が一望。地獄めぐりも徒歩圏内"
-  },
-  {
-   "hotelNo": 8950,
-   "name": "グランドメルキュール別府湾リゾート＆スパ",
-   "kana": "ぐらんどめるきゅーるべっぷわんりぞーとあんどすぱ",
-   "minCharge": 6277,
-   "reviewAverage": 4.2,
-   "reviewCount": 3696,
-   "access": "東九州自動車道『速見IC』より車で10分 / 大分空港より車で30分 / JR日豊本線別府駅より車で約20分",
-   "address1": "大分県",
-   "address2": "速見郡日出町平道入江1825",
-   "infoUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D8950",
-   "planUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FcHNRi%2F%3Ff_no%3D8950%26f_flg%3DPLAN",
-   "reviewUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FRmfmX%2F%3Ff_hotel_no%3D8950",
-   "thumbnail": "https://img.travel.rakuten.co.jp/HIMG/90/8950.jpg",
-   "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/8950/8950.jpg",
-   "special": "ハーモニーランドオフィシャルホテル。ラウンジ＆ナイトラウンジ滞在中無料"
   }
  ],
- "listedMatchCount": 34
+ "listedMatchCount": 35
 }

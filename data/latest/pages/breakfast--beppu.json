@@ -9,7 +9,7 @@
   "label": "別府",
   "officialName": "別府・日出"
  },
- "dataAsOf": "2026-12-20",
+ "dataAsOf": "2026-12-21",
  "detection": {
   "type": "vacant",
   "checkinDate": "2026-12-26",
@@ -24,9 +24,9 @@
    "label": "別府・日出エリアの掲載施設数"
   },
   "minPrice": 2300,
-  "medianPrice": 7400,
+  "medianPrice": 7700,
   "reviewAvgMean": 4.28,
-  "pricedCount": 41
+  "pricedCount": 42
  },
  "hotels": [
   {
@@ -370,5 +370,5 @@
    "special": "阿蘇くじゅう国立公園に立地、温泉・ゴルフ場・城島高原パークを併設した高原リゾート／テレワークにも最適"
   }
  ],
- "listedMatchCount": 41
+ "listedMatchCount": 42
 }
