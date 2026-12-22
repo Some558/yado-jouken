@@ -3,7 +3,7 @@
   "slug": "breakfast",
   "label": "朝食付きプラン"
  },
- "dataAsOf": "2026-12-21",
+ "dataAsOf": "2026-12-22",
  "areas": [
   {
    "area": {
@@ -28,7 +28,7 @@
    "matchCount": 27,
    "matchRate": 17.3,
    "minPrice": 6000,
-   "medianPrice": 11335,
+   "medianPrice": 11885,
    "reviewAvgMean": 4.31
   },
   {
@@ -40,7 +40,7 @@
    "slug": "breakfast--atami",
    "matchCount": 55,
    "matchRate": 19.8,
-   "minPrice": 2200,
+   "minPrice": 2500,
    "medianPrice": 9845,
    "reviewAvgMean": 4.25
   },
@@ -79,8 +79,8 @@
    "slug": "breakfast--kinosaki",
    "matchCount": 40,
    "matchRate": 25.3,
-   "minPrice": 4400,
-   "medianPrice": 12350,
+   "minPrice": 3900,
+   "medianPrice": 13375,
    "reviewAvgMean": 4.34
   },
   {
@@ -93,7 +93,7 @@
    "matchCount": 22,
    "matchRate": 31.0,
    "minPrice": 1500,
-   "medianPrice": 8635,
+   "medianPrice": 9000,
    "reviewAvgMean": 4.1
   },
   {
@@ -130,7 +130,7 @@
    },
    "slug": "breakfast--dogo",
    "matchCount": 54,
-   "matchRate": 30.0,
+   "matchRate": 30.2,
    "minPrice": 1850,
    "medianPrice": 5000,
    "reviewAvgMean": 4.2

@@ -9,7 +9,7 @@
   "label": "城崎",
   "officialName": "城崎温泉・豊岡・出石・神鍋"
  },
- "dataAsOf": "2026-12-21",
+ "dataAsOf": "2026-12-22",
  "detection": {
   "type": "vacant",
   "checkinDate": "2026-12-26",
@@ -23,8 +23,8 @@
    "value": 158,
    "label": "城崎温泉・豊岡・出石・神鍋エリアの掲載施設数"
   },
-  "minPrice": 4400,
-  "medianPrice": 12800,
+  "minPrice": 3900,
+  "medianPrice": 13775,
   "reviewAvgMean": 4.36,
   "pricedCount": 28
  },
@@ -305,7 +305,7 @@
    "hotelNo": 56184,
    "name": "城崎温泉　つるや旅館",
    "kana": "きのさきおんせん　つるや",
-   "minCharge": 8800,
+   "minCharge": 18700,
    "reviewAverage": 4.32,
    "reviewCount": 171,
    "access": "ＪＲ城崎温泉駅より、徒歩１２分。",
@@ -339,7 +339,7 @@
    "hotelNo": 72798,
    "name": "城崎温泉　泉都",
    "kana": "きのさきおんせん　せんと",
-   "minCharge": 10450,
+   "minCharge": 11000,
    "reviewAverage": 4.15,
    "reviewCount": 667,
    "access": "ＪＲ　城崎温泉より徒歩１０分",
@@ -356,7 +356,7 @@
    "hotelNo": 177593,
    "name": "ザ　グラン　リゾート城崎",
    "kana": "ざ　ぐらん　りぞーときのさき",
-   "minCharge": 4800,
+   "minCharge": 3900,
    "reviewAverage": 4.13,
    "reviewCount": 103,
    "access": "ＪＲ　城崎温泉駅よりお車にて約１０分",

@@ -9,7 +9,7 @@
   "label": "別府",
   "officialName": "別府・日出"
  },
- "dataAsOf": "2026-12-21",
+ "dataAsOf": "2026-12-22",
  "detection": {
   "type": "vacant",
   "checkinDate": "2026-12-26",
@@ -84,7 +84,7 @@
    "hotelNo": 41836,
    "name": "鉄輪温泉　湯けむりの里　東屋",
    "kana": "かんなわおんせん　ゆけむりのさと　あずまや",
-   "minCharge": 17300,
+   "minCharge": 14000,
    "reviewAverage": 4.72,
    "reviewCount": 572,
    "access": "別府駅より車で１５分／別府ＩＣより車で７分",
@@ -101,7 +101,7 @@
    "hotelNo": 136161,
    "name": "癒しの宿　彩葉",
    "kana": "いやしのやど　いろは",
-   "minCharge": 15300,
+   "minCharge": 14300,
    "reviewAverage": 4.67,
    "reviewCount": 323,
    "access": "別府駅よりお車で１５分",

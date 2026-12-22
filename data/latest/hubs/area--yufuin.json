@@ -4,8 +4,8 @@
   "label": "由布院",
   "officialName": "湯布院・湯平"
  },
- "dataAsOf": "2026-12-21",
- "recordCount": 326,
+ "dataAsOf": "2026-12-22",
+ "recordCount": 325,
  "conditions": [
   {
    "condition": "onsen",
@@ -143,7 +143,7 @@
    "hotelNo": 198450,
    "name": "ＨＯＴＥＬ　ＭＯＤＡ",
    "kana": "ほてる もだ",
-   "minCharge": 26900,
+   "minCharge": 25800,
    "reviewAverage": 4.88,
    "reviewCount": 8,
    "access": "JR久大本線「由布院駅」から徒歩約30分～40分、またはタクシーで約5～10分。",
@@ -207,26 +207,6 @@
    ]
   },
   {
-   "hotelNo": 109136,
-   "name": "由布院温泉　御宿　たまゆら",
-   "kana": "ゆふいんおんせん　おんやど　たまゆら",
-   "minCharge": 16900,
-   "reviewAverage": 4.83,
-   "reviewCount": 78,
-   "access": "ＪＲ由布院駅よりお車で５、６分。徒歩では約３５分程です。",
-   "address1": "大分県",
-   "address2": "由布市湯布院町川南中ノ切1533-3",
-   "infoUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D109136",
-   "planUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FcHNRi%2F%3Ff_no%3D109136%26f_flg%3DPLAN",
-   "reviewUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FRmfmX%2F%3Ff_hotel_no%3D109136",
-   "thumbnail": "https://img.travel.rakuten.co.jp/HIMG/90/109136.jpg",
-   "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/109136/109136.jpg",
-   "special": "湯布院の街並みを見下ろす高台に佇む離れ宿。朝、夕共にお食事はお部屋でごゆっくりお過ごし頂けます。",
-   "conditions": [
-    "rotenburo"
-   ]
-  },
-  {
    "hotelNo": 76917,
    "name": "草屋根の宿　龍のひげ／別邸　ゆむた",
    "kana": "くさやねのやどりゅうのひげ　べっそう　ゆむた",
@@ -245,6 +225,26 @@
    "conditions": [
     "rotenburo",
     "kashikiri-buro"
+   ]
+  },
+  {
+   "hotelNo": 109136,
+   "name": "由布院温泉　御宿　たまゆら",
+   "kana": "ゆふいんおんせん　おんやど　たまゆら",
+   "minCharge": 18900,
+   "reviewAverage": 4.83,
+   "reviewCount": 78,
+   "access": "ＪＲ由布院駅よりお車で５、６分。徒歩では約３５分程です。",
+   "address1": "大分県",
+   "address2": "由布市湯布院町川南中ノ切1533-3",
+   "infoUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D109136",
+   "planUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FcHNRi%2F%3Ff_no%3D109136%26f_flg%3DPLAN",
+   "reviewUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FRmfmX%2F%3Ff_hotel_no%3D109136",
+   "thumbnail": "https://img.travel.rakuten.co.jp/HIMG/90/109136.jpg",
+   "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/109136/109136.jpg",
+   "special": "湯布院の街並みを見下ろす高台に佇む離れ宿。朝、夕共にお食事はお部屋でごゆっくりお過ごし頂けます。",
+   "conditions": [
+    "rotenburo"
    ]
   },
   {
@@ -332,7 +332,7 @@
    "hotelNo": 181856,
    "name": "由布院温泉　旅館　はちすの糸",
    "kana": "ゆふいんおんせん　りょかん　はちすのいと",
-   "minCharge": 17900,
+   "minCharge": 19800,
    "reviewAverage": 4.77,
    "reviewCount": 57,
    "access": "湯布院I.Cから車で約5分、JR「由布院駅」より徒歩12分、「由布院駅前バスセンター」より徒歩12分",
@@ -1455,7 +1455,7 @@
    "hotelNo": 41834,
    "name": "由布院温泉　旅館　ほたるの宿　仙洞",
    "kana": "ゆふいんおんせん　りょかん　ほたるのやど　せんどう",
-   "minCharge": 11000,
+   "minCharge": 9900,
    "reviewAverage": 4.3,
    "reviewCount": 954,
    "access": "由布院駅より車で５分／湯布院ＩＣより車で１０分",
@@ -1631,7 +1631,7 @@
    "hotelNo": 41835,
    "name": "由布院温泉　和の宿　狭霧亭",
    "kana": "ゆふいんおんせん　わのやど　さぎりてい",
-   "minCharge": 17600,
+   "minCharge": 16500,
    "reviewAverage": 4.19,
    "reviewCount": 493,
    "access": "湯布院駅より車で５分／湯布院ＩＣより車で１５分",
@@ -1801,7 +1801,7 @@
    "hotelNo": 172859,
    "name": "ＥＴＡＶＩＡ湯布院金鱗湖",
    "kana": "えたびあ　ゆふいんきんりんこ",
-   "minCharge": 4896,
+   "minCharge": 4032,
    "reviewAverage": 3.89,
    "reviewCount": 112,
    "access": "由布院駅より徒歩にて約１８分／お車にて約５分",
@@ -1884,7 +1884,7 @@
    "hotelNo": 20591,
    "name": "由布院温泉　由布院ことぶき　花の庄",
    "kana": "ゆふいんおんせん　ゆふいん　ことぶき　はなのしょう",
-   "minCharge": 13530,
+   "minCharge": 12430,
    "reviewAverage": 3.76,
    "reviewCount": 469,
    "access": "ＪＲ由布院駅からは歩いて５分、車でお越しの場合は大分道由布院ＩＣより８分です。福岡、大分各空港よりは高速バスもあります。",
@@ -1966,7 +1966,7 @@
    "hotelNo": 84878,
    "name": "湯布院温泉　ひすいの宿　黎明",
    "kana": "ゆふいんおんせん　ひすいのやど　れいめい",
-   "minCharge": 12825,
+   "minCharge": 11875,
    "reviewAverage": 3.39,
    "reviewCount": 347,
    "access": "ＪＲ　由布院駅よりお車にて５分",

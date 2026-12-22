@@ -9,7 +9,7 @@
   "label": "熱海",
   "officialName": "熱海"
  },
- "dataAsOf": "2026-12-21",
+ "dataAsOf": "2026-12-22",
  "detection": {
   "type": "vacant",
   "checkinDate": "2026-12-26",
@@ -23,7 +23,7 @@
    "value": 278,
    "label": "熱海エリアの掲載施設数"
   },
-  "minPrice": 2200,
+  "minPrice": 2500,
   "medianPrice": 9845,
   "reviewAvgMean": 4.25,
   "pricedCount": 40
@@ -33,7 +33,7 @@
    "hotelNo": 199079,
    "name": "全室露天風呂付　熱海　さんが",
    "kana": "ぜんしつろてんぶろつき　あたみ　さんが",
-   "minCharge": 36000,
+   "minCharge": 42700,
    "reviewAverage": 5.0,
    "reviewCount": 11,
    "access": "JR熱海駅経由　JR伊東線「網代」駅下車タクシー10分",
@@ -237,7 +237,7 @@
    "hotelNo": 142952,
    "name": "ホテルグランバッハ熱海クレッシェンド",
    "kana": "ほてるぐらんばっはあたみくれっしぇんど",
-   "minCharge": 37125,
+   "minCharge": 36300,
    "reviewAverage": 4.48,
    "reviewCount": 86,
    "access": "ＪＲ熱海駅よりお車にて約１５分  タクシーで１,５００円程度　　　改装　：2024年8月1日リニューアルOPEN",

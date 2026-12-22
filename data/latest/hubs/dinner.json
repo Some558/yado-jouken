@@ -3,7 +3,7 @@
   "slug": "dinner",
   "label": "夕食付きプラン"
  },
- "dataAsOf": "2026-12-21",
+ "dataAsOf": "2026-12-22",
  "areas": [
   {
    "area": {
@@ -28,7 +28,7 @@
    "matchCount": 27,
    "matchRate": 17.3,
    "minPrice": 6000,
-   "medianPrice": 11885,
+   "medianPrice": 12800,
    "reviewAvgMean": 4.32
   },
   {
@@ -40,7 +40,7 @@
    "slug": "dinner--atami",
    "matchCount": 44,
    "matchRate": 15.8,
-   "minPrice": 2200,
+   "minPrice": 2500,
    "medianPrice": 9790,
    "reviewAvgMean": 4.25
   },
@@ -79,8 +79,8 @@
    "slug": "dinner--kinosaki",
    "matchCount": 38,
    "matchRate": 24.1,
-   "minPrice": 4400,
-   "medianPrice": 12800,
+   "minPrice": 3900,
+   "medianPrice": 13775,
    "reviewAvgMean": 4.36
   },
   {
@@ -93,7 +93,7 @@
    "matchCount": 17,
    "matchRate": 23.9,
    "minPrice": 1500,
-   "medianPrice": 8470,
+   "medianPrice": 9200,
    "reviewAvgMean": 4.06
   },
   {
@@ -130,7 +130,7 @@
    },
    "slug": "dinner--dogo",
    "matchCount": 26,
-   "matchRate": 14.4,
+   "matchRate": 14.5,
    "minPrice": 2500,
    "medianPrice": 8250,
    "reviewAvgMean": 4.31

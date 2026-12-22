@@ -9,7 +9,7 @@
   "label": "由布院",
   "officialName": "湯布院・湯平"
  },
- "dataAsOf": "2026-12-21",
+ "dataAsOf": "2026-12-22",
  "detection": {
   "type": "vacant",
   "checkinDate": "2026-12-26",
@@ -20,7 +20,7 @@
   "matchRate": 4.9,
   "denominator": {
    "type": "area_total",
-   "value": 326,
+   "value": 325,
    "label": "湯布院・湯平エリアの掲載施設数"
   },
   "minPrice": 8480,
@@ -203,7 +203,7 @@
    "hotelNo": 84878,
    "name": "湯布院温泉　ひすいの宿　黎明",
    "kana": "ゆふいんおんせん　ひすいのやど　れいめい",
-   "minCharge": 12825,
+   "minCharge": 11875,
    "reviewAverage": 3.39,
    "reviewCount": 347,
    "access": "ＪＲ　由布院駅よりお車にて５分",

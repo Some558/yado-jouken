@@ -9,7 +9,7 @@
   "label": "箱根",
   "officialName": "箱根"
  },
- "dataAsOf": "2026-12-21",
+ "dataAsOf": "2026-12-22",
  "detection": {
   "type": "facility"
  },
@@ -22,7 +22,7 @@
    "label": "当サイト掲載施設(人気上位)数"
   },
   "minPrice": 4800,
-  "medianPrice": 8000,
+  "medianPrice": 7850,
   "reviewAvgMean": 4.23,
   "pricedCount": 15
  },
@@ -99,7 +99,7 @@
    "hotelNo": 189383,
    "name": "Ｒａｋｕｔｅｎ　ＳＴＡＹ　ＦＵＪＩＭＩ　ＴＥＲＲＡＣＥ　箱根芦ノ湖",
    "kana": null,
-   "minCharge": 6800,
+   "minCharge": 7650,
    "reviewAverage": 4.41,
    "reviewCount": 183,
    "access": "箱根湯本駅から車で約１５分 ／ 箱根登山バス・東海バスにて元箱根港 下車 徒歩 ３分",
@@ -116,7 +116,7 @@
    "hotelNo": 190540,
    "name": "Ｒａｋｕｔｅｎ　ＳＴＡＹ　ＴＥＲＲＡＣＥ　箱根小涌谷",
    "kana": null,
-   "minCharge": 8000,
+   "minCharge": 6400,
    "reviewAverage": 4.4,
    "reviewCount": 173,
    "access": "箱根登山鉄道　小涌谷駅から徒歩で約5分",
@@ -201,7 +201,7 @@
    "hotelNo": 192229,
    "name": "ゆるり箱根ｗｉｔｈＤＯＧＳ",
    "kana": "ゆるりはこねうぃずどっぐず",
-   "minCharge": 8800,
+   "minCharge": 7700,
    "reviewAverage": 4.11,
    "reviewCount": 171,
    "access": "上強羅駅より徒歩約１分",
@@ -269,7 +269,7 @@
    "hotelNo": 161012,
    "name": "リブマックスリゾート箱根芦ノ湖",
    "kana": "りぶまっくすりぞーとはこねあしのこ",
-   "minCharge": 6000,
+   "minCharge": 5000,
    "reviewAverage": 3.54,
    "reviewCount": 677,
    "access": "ＪＲ「小田原駅」よりお車にて約46分　伊豆箱根バス「大石バス停」から徒歩１分",

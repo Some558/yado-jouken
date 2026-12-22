@@ -9,7 +9,7 @@
   "label": "箱根",
   "officialName": "箱根"
  },
- "dataAsOf": "2026-12-21",
+ "dataAsOf": "2026-12-22",
  "detection": {
   "type": "vacant",
   "checkinDate": "2026-12-26",
@@ -23,8 +23,8 @@
    "value": 369,
    "label": "箱根エリアの掲載施設数"
   },
-  "minPrice": 5500,
-  "medianPrice": 12100,
+  "minPrice": 5000,
+  "medianPrice": 12430,
   "reviewAvgMean": 4.3,
   "pricedCount": 33
  },
@@ -101,7 +101,7 @@
    "hotelNo": 158501,
    "name": "箱根小涌園　天悠（藤田観光リゾート）",
    "kana": "はこねこわきえん　てんゆう（ふじたかんこうりぞーと）",
-   "minCharge": 39600,
+   "minCharge": 38500,
    "reviewAverage": 4.69,
    "reviewCount": 919,
    "access": "「天悠」バス停　徒歩すぐ（伊豆箱根バスor観光施設めぐりバス）／箱根登山鉄道「強羅」からシャトルバス有",
@@ -169,7 +169,7 @@
    "hotelNo": 149477,
    "name": "月の宿　紗ら（共立リゾート）",
    "kana": "つきのやど　さら",
-   "minCharge": 20350,
+   "minCharge": 19360,
    "reviewAverage": 4.45,
    "reviewCount": 1090,
    "access": "JR新宿駅より小田急ロマンスカーで終点箱根湯本駅下車　徒歩約10分",
@@ -271,7 +271,7 @@
    "hotelNo": 73891,
    "name": "ホテルハーヴェスト箱根甲子園",
    "kana": "はーヴぇすとはこねこうしえん",
-   "minCharge": 13200,
+   "minCharge": 15100,
    "reviewAverage": 4.35,
    "reviewCount": 762,
    "access": "小田原駅東口より箱根登山バス「桃源台行き」で約50分、箱根湯本駅より約30分、仙石案内所前下車徒歩約6分",

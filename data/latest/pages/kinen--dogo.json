@@ -9,7 +9,7 @@
   "label": "道後",
   "officialName": "松山・道後"
  },
- "dataAsOf": "2026-12-21",
+ "dataAsOf": "2026-12-22",
  "detection": {
   "type": "vacant",
   "checkinDate": "2026-12-26",
@@ -17,10 +17,10 @@
  },
  "stats": {
   "matchCount": 76,
-  "matchRate": 42.2,
+  "matchRate": 42.5,
   "denominator": {
    "type": "area_total",
-   "value": 180,
+   "value": 179,
    "label": "松山・道後エリアの掲載施設数"
   },
   "minPrice": 1850,

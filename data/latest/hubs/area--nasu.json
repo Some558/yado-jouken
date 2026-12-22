@@ -4,7 +4,7 @@
   "label": "那須",
   "officialName": "那須・板室・黒磯"
  },
- "dataAsOf": "2026-12-21",
+ "dataAsOf": "2026-12-22",
  "recordCount": 352,
  "conditions": [
   {
@@ -627,7 +627,7 @@
    "hotelNo": 198714,
    "name": "那須りんどう湖ファミリー牧場グランピング＆ヴィラ",
    "kana": "なすりんどうこふぁみりーぼくじょうぐらんぴんぐあんどヴぃら",
-   "minCharge": 8940,
+   "minCharge": null,
    "reviewAverage": 4.59,
    "reviewCount": 46,
    "access": "車：那須ICから10分那須塩原駅から約30分黒磯駅から約20分　土日予約制バス、関東バス：約40分",

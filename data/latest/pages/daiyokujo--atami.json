@@ -9,7 +9,7 @@
   "label": "熱海",
   "officialName": "熱海"
  },
- "dataAsOf": "2026-12-21",
+ "dataAsOf": "2026-12-22",
  "detection": {
   "type": "vacant",
   "checkinDate": "2026-12-26",
@@ -23,7 +23,7 @@
    "value": 278,
    "label": "熱海エリアの掲載施設数"
   },
-  "minPrice": 2200,
+  "minPrice": 2500,
   "medianPrice": 9720,
   "reviewAvgMean": 4.22,
   "pricedCount": 36
@@ -203,7 +203,7 @@
    "hotelNo": 142952,
    "name": "ホテルグランバッハ熱海クレッシェンド",
    "kana": "ほてるぐらんばっはあたみくれっしぇんど",
-   "minCharge": 37125,
+   "minCharge": 36300,
    "reviewAverage": 4.48,
    "reviewCount": 86,
    "access": "ＪＲ熱海駅よりお車にて約１５分  タクシーで１,５００円程度　　　改装　：2024年8月1日リニューアルOPEN",
