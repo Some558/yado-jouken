@@ -9,7 +9,7 @@
   "label": "那須",
   "officialName": "那須・板室・黒磯"
  },
- "dataAsOf": "2026-12-22",
+ "dataAsOf": "2026-12-23",
  "detection": {
   "type": "vacant",
   "checkinDate": "2026-12-26",
@@ -24,7 +24,7 @@
    "label": "那須・板室・黒磯エリアの掲載施設数"
   },
   "minPrice": 2040,
-  "medianPrice": 8375,
+  "medianPrice": 8650,
   "reviewAvgMean": 4.43,
   "pricedCount": 56
  },
@@ -322,7 +322,7 @@
    "hotelNo": 167732,
    "name": "ホテル四季の館那須",
    "kana": "ほてるしきのやかたなす",
-   "minCharge": 6195,
+   "minCharge": 9660,
    "reviewAverage": 4.56,
    "reviewCount": 91,
    "access": "【お車】東北自動車道 那須ICより10分、【電車】東北新幹線 那須塩原駅より無料送迎バスにて30分（要予約）",
@@ -356,7 +356,7 @@
    "hotelNo": 165066,
    "name": "ＤＯＧ　ＳＰＡ　ＲＥＳＯＲＴ　アルトピアーノ",
    "kana": "どっぐ　すぱ　りぞーと　あるとぴあーの",
-   "minCharge": 9900,
+   "minCharge": 13090,
    "reviewAverage": 4.53,
    "reviewCount": 273,
    "access": "電車：ＪＲ東北本線　黒磯駅　　お車：東北自動車道那須ICを出て右折。お車で約10分",

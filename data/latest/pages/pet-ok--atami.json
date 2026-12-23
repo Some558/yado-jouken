@@ -9,7 +9,7 @@
   "label": "熱海",
   "officialName": "熱海"
  },
- "dataAsOf": "2026-12-22",
+ "dataAsOf": "2026-12-23",
  "detection": {
   "type": "facility"
  },
@@ -22,7 +22,7 @@
    "label": "当サイト掲載施設(人気上位)数"
   },
   "minPrice": 5472,
-  "medianPrice": 11112,
+  "medianPrice": 11212,
   "reviewAvgMean": 4.35,
   "pricedCount": 10
  },
@@ -48,7 +48,7 @@
    "hotelNo": 198040,
    "name": "エンゼルフォレスト熱海",
    "kana": "えんぜるふぉれすとあたみ",
-   "minCharge": 7068,
+   "minCharge": 7410,
    "reviewAverage": 4.7,
    "reviewCount": 137,
    "access": "熱海駅よりお車で約20分",
@@ -167,7 +167,7 @@
    "hotelNo": 167646,
    "name": "リブマックスリゾート熱海シーフロント",
    "kana": "りぶまっくすりぞーとあたみしーふろんと",
-   "minCharge": 14525,
+   "minCharge": 14725,
    "reviewAverage": 4.01,
    "reviewCount": 576,
    "access": "熱海駅よりバスで約7分／東京駅から熱海駅までこだまで約47分！",

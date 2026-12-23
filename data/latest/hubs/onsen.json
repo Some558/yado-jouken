@@ -3,7 +3,7 @@
   "slug": "onsen",
   "label": "温泉"
  },
- "dataAsOf": "2026-12-22",
+ "dataAsOf": "2026-12-23",
  "areas": [
   {
    "area": {
@@ -27,8 +27,8 @@
    "slug": "onsen--kusatsu",
    "matchCount": 38,
    "matchRate": 24.4,
-   "minPrice": 4008,
-   "medianPrice": 11335,
+   "minPrice": 5461,
+   "medianPrice": 11735,
    "reviewAvgMean": 4.33
   },
   {
@@ -40,7 +40,7 @@
    "slug": "onsen--atami",
    "matchCount": 54,
    "matchRate": 19.4,
-   "minPrice": 2500,
+   "minPrice": 2700,
    "medianPrice": 9790,
    "reviewAvgMean": 4.23
   },
@@ -80,7 +80,7 @@
    "matchCount": 24,
    "matchRate": 15.2,
    "minPrice": 4400,
-   "medianPrice": 13800,
+   "medianPrice": 14000,
    "reviewAvgMean": 4.38
   },
   {
@@ -106,7 +106,7 @@
    "matchCount": 52,
    "matchRate": 14.8,
    "minPrice": 2040,
-   "medianPrice": 9350,
+   "medianPrice": 9660,
    "reviewAvgMean": 4.39
   },
   {

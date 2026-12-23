@@ -9,7 +9,7 @@
   "label": "那須",
   "officialName": "那須・板室・黒磯"
  },
- "dataAsOf": "2026-12-22",
+ "dataAsOf": "2026-12-23",
  "detection": {
   "type": "facility"
  },
@@ -22,7 +22,7 @@
    "label": "当サイト掲載施設(人気上位)数"
   },
   "minPrice": 4250,
-  "medianPrice": 10450,
+  "medianPrice": 11000,
   "reviewAvgMean": 4.53,
   "pricedCount": 28
  },
@@ -252,7 +252,7 @@
    "hotelNo": 165066,
    "name": "ＤＯＧ　ＳＰＡ　ＲＥＳＯＲＴ　アルトピアーノ",
    "kana": "どっぐ　すぱ　りぞーと　あるとぴあーの",
-   "minCharge": 9900,
+   "minCharge": 13090,
    "reviewAverage": 4.53,
    "reviewCount": 273,
    "access": "電車：ＪＲ東北本線　黒磯駅　　お車：東北自動車道那須ICを出て右折。お車で約10分",
@@ -286,7 +286,7 @@
    "hotelNo": 192389,
    "name": "ドゥカーレリゾートホテル那須　甘露の湯",
    "kana": "ドゥカーレリゾートホテルナス　カンロノユ",
-   "minCharge": 6300,
+   "minCharge": 7000,
    "reviewAverage": 4.5,
    "reviewCount": 40,
    "access": "ＪＲ那須塩原駅よりお車で約３０分、東北自動車道那須ＩＣより約２０分",
@@ -303,7 +303,7 @@
    "hotelNo": 128499,
    "name": "森のコテージ　くるみの木",
    "kana": "もりのこてーじ　くるみのき",
-   "minCharge": 7400,
+   "minCharge": 8400,
    "reviewAverage": 4.5,
    "reviewCount": 243,
    "access": "黒磯駅又は那須塩原駅よりお車で50分",
@@ -320,7 +320,7 @@
    "hotelNo": 192854,
    "name": "那須温泉　森旬の籠／ヒューイットリゾート",
    "kana": "なすおんせん しんしゅんのかご／ひゅーいっとりぞーと",
-   "minCharge": 18540,
+   "minCharge": 30153,
    "reviewAverage": 4.47,
    "reviewCount": 37,
    "access": "那須塩原駅西口よりバスで約３５分「一軒茶屋」下車徒歩約１２分　那須ＩＣ東北自動車道より湯本・那須街道県道１７号を進む",

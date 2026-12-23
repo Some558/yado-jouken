@@ -9,7 +9,7 @@
   "label": "熱海",
   "officialName": "熱海"
  },
- "dataAsOf": "2026-12-22",
+ "dataAsOf": "2026-12-23",
  "detection": {
   "type": "facility"
  },
@@ -21,7 +21,7 @@
    "value": 90,
    "label": "当サイト掲載施設(人気上位)数"
   },
-  "minPrice": 2500,
+  "minPrice": 3200,
   "medianPrice": 12056,
   "reviewAvgMean": 4.26,
   "pricedCount": 36
@@ -82,7 +82,7 @@
    "hotelNo": 198040,
    "name": "エンゼルフォレスト熱海",
    "kana": "えんぜるふぉれすとあたみ",
-   "minCharge": 7068,
+   "minCharge": 7410,
    "reviewAverage": 4.7,
    "reviewCount": 137,
    "access": "熱海駅よりお車で約20分",
@@ -218,7 +218,7 @@
    "hotelNo": 142952,
    "name": "ホテルグランバッハ熱海クレッシェンド",
    "kana": "ほてるぐらんばっはあたみくれっしぇんど",
-   "minCharge": 36300,
+   "minCharge": 34650,
    "reviewAverage": 4.48,
    "reviewCount": 86,
    "access": "ＪＲ熱海駅よりお車にて約１５分  タクシーで１,５００円程度　　　改装　：2024年8月1日リニューアルOPEN",
@@ -320,7 +320,7 @@
    "hotelNo": 198719,
    "name": "ヴィラージュ熱海",
    "kana": "ヴぃらーじゅあたみ",
-   "minCharge": 13788,
+   "minCharge": 14193,
    "reviewAverage": 4.26,
    "reviewCount": 182,
    "access": "【JR】東海道線「熱海駅」徒歩14分、【JR】伊東線「来宮駅」徒歩12分",

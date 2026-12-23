@@ -9,7 +9,7 @@
   "label": "別府",
   "officialName": "別府・日出"
  },
- "dataAsOf": "2026-12-22",
+ "dataAsOf": "2026-12-23",
  "detection": {
   "type": "facility"
  },
@@ -22,7 +22,7 @@
    "label": "当サイト掲載施設(人気上位)数"
   },
   "minPrice": 2550,
-  "medianPrice": 10425,
+  "medianPrice": 10200,
   "reviewAvgMean": 4.36,
   "pricedCount": 60
  },
@@ -65,7 +65,7 @@
    "hotelNo": 153304,
    "name": "別府温泉　匠晴の宿　心庵",
    "kana": "しょうせいのやど　しんあん",
-   "minCharge": 11550,
+   "minCharge": 13310,
    "reviewAverage": 4.85,
    "reviewCount": 278,
    "access": "的ヶ浜公園前バス停より徒歩6分 別府駅より徒歩15分 別府ICより車で15分 別府駅より車で5分 大分空港より車で50分",
@@ -150,7 +150,7 @@
    "hotelNo": 5547,
    "name": "別府温泉　杉乃井ホテル（オリックスホテルズ＆リゾーツ）",
    "kana": "べっぷおんせん　すぎのいほてる　おりっくすほてるずあんどりぞーと",
-   "minCharge": 15600,
+   "minCharge": 14500,
    "reviewAverage": 4.63,
    "reviewCount": 13635,
    "access": "大分自動車道別府ＩＣより観海寺方面へ車で５分。ＪＲ別府駅より車で１０分。JR別府駅とホテル間を結ぶ無料シャトルバス有り。",
@@ -337,7 +337,7 @@
    "hotelNo": 196409,
    "name": "別府温泉　ホテル三泉閣",
    "kana": "べっぷおんせん ほてるさんせんかく",
-   "minCharge": 6710,
+   "minCharge": 7700,
    "reviewAverage": 4.53,
    "reviewCount": 268,
    "access": "JR別府駅より徒歩にて約10分（タクシーにて約3分）／別府国際観光港よりタクシーにて約6分／別府ICより車で約10分",

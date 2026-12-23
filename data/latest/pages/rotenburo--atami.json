@@ -9,7 +9,7 @@
   "label": "熱海",
   "officialName": "熱海"
  },
- "dataAsOf": "2026-12-22",
+ "dataAsOf": "2026-12-23",
  "detection": {
   "type": "facility"
  },
@@ -31,7 +31,7 @@
    "hotelNo": 199079,
    "name": "全室露天風呂付　熱海　さんが",
    "kana": "ぜんしつろてんぶろつき　あたみ　さんが",
-   "minCharge": 42700,
+   "minCharge": 40000,
    "reviewAverage": 5.0,
    "reviewCount": 11,
    "access": "JR熱海駅経由　JR伊東線「網代」駅下車タクシー10分",
@@ -133,7 +133,7 @@
    "hotelNo": 198040,
    "name": "エンゼルフォレスト熱海",
    "kana": "えんぜるふぉれすとあたみ",
-   "minCharge": 7068,
+   "minCharge": 7410,
    "reviewAverage": 4.7,
    "reviewCount": 137,
    "access": "熱海駅よりお車で約20分",

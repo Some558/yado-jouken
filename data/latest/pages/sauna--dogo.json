@@ -9,7 +9,7 @@
   "label": "道後",
   "officialName": "松山・道後"
  },
- "dataAsOf": "2026-12-22",
+ "dataAsOf": "2026-12-23",
  "detection": {
   "type": "facility"
  },
@@ -22,7 +22,7 @@
    "label": "当サイト掲載施設(人気上位)数"
   },
   "minPrice": 3500,
-  "medianPrice": 6450,
+  "medianPrice": 6950,
   "reviewAvgMean": 4.31,
   "pricedCount": 28
  },
@@ -286,7 +286,7 @@
    "hotelNo": 130460,
    "name": "湯宿　砥邸－ＴＯＴＥＩ－（旧：南道後温泉ホテルていれぎ館）",
    "kana": "ゆやど　とてい",
-   "minCharge": 4070,
+   "minCharge": 4220,
    "reviewAverage": 4.26,
    "reviewCount": 667,
    "access": "松山ＩＣより砥部方面へ１０分砥部町拾町交差点より１００m伊予市方面へ。バスはＪＲ四国で２０分 伊予鉄で３０分、高尾田下車",
@@ -337,7 +337,7 @@
    "hotelNo": 148952,
    "name": "ＣＡＮＤＥＯ　ＨＯＴＥＬＳ（カンデオホテルズ）松山大街道",
    "kana": "かんでおほてるずまつやまおおかいどう",
-   "minCharge": 5400,
+   "minCharge": 5100,
    "reviewAverage": 4.23,
    "reviewCount": 2533,
    "access": "松山空港よりリムジンバス乗車約25分、一番町下車徒歩約3分。松山市駅より伊予鉄道利用、大街道駅より徒歩1分。",

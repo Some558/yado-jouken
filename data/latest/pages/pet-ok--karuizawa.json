@@ -9,7 +9,7 @@
   "label": "軽井沢",
   "officialName": "軽井沢・佐久・小諸"
  },
- "dataAsOf": "2026-12-22",
+ "dataAsOf": "2026-12-23",
  "detection": {
   "type": "facility"
  },
@@ -22,7 +22,7 @@
    "label": "当サイト掲載施設(人気上位)数"
   },
   "minPrice": 2915,
-  "medianPrice": 10070,
+  "medianPrice": 11100,
   "reviewAvgMean": 4.54,
   "pricedCount": 18
  },
@@ -48,7 +48,7 @@
    "hotelNo": 44294,
    "name": "オーベルジュ・ド・プリマヴェーラ",
    "kana": "ぷりまう゛ぇーら",
-   "minCharge": 9855,
+   "minCharge": 10980,
    "reviewAverage": 4.79,
    "reviewCount": 136,
    "access": "北陸新幹線　軽井沢駅より徒歩７分",
@@ -65,7 +65,7 @@
    "hotelNo": 191512,
    "name": "レンタヴィラ軽井沢オナーズヒル",
    "kana": "れんたヴぃらかるいざわおなーずひる",
-   "minCharge": 5100,
+   "minCharge": 5400,
    "reviewAverage": 4.77,
    "reviewCount": 33,
    "access": "信濃追分駅より車で５分。チェックインは各ヴイラへ直接お越しいただき、到着したらご連絡ください。",
@@ -252,7 +252,7 @@
    "hotelNo": 172066,
    "name": "ＭＯＲＩＨＡＫＵ",
    "kana": "もりはく",
-   "minCharge": 10285,
+   "minCharge": 11220,
    "reviewAverage": 4.43,
    "reviewCount": 19,
    "access": "軽井沢駅よりお車にて約9分",
