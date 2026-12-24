@@ -9,7 +9,7 @@
   "label": "別府",
   "officialName": "別府・日出"
  },
- "dataAsOf": "2026-12-23",
+ "dataAsOf": "2026-12-24",
  "detection": {
   "type": "facility"
  },
@@ -22,7 +22,7 @@
    "label": "当サイト掲載施設(人気上位)数"
   },
   "minPrice": 2500,
-  "medianPrice": 8505,
+  "medianPrice": 8800,
   "reviewAvgMean": 4.31,
   "pricedCount": 28
  },
@@ -150,7 +150,7 @@
    "hotelNo": 172768,
    "name": "灯りの宿　燈月",
    "kana": "あかりのやど　とうげつ",
-   "minCharge": 10400,
+   "minCharge": 11550,
    "reviewAverage": 4.59,
    "reviewCount": 1032,
    "access": "別府駅より車で２０分",
@@ -201,7 +201,7 @@
    "hotelNo": 188238,
    "name": "別府八湯　御宿　野乃別府（ドーミーイン・御宿野乃　ホテルズグループ）",
    "kana": "べっぷはっとう　おんやどののべっぷ",
-   "minCharge": 11000,
+   "minCharge": 9500,
    "reviewAverage": 4.52,
    "reviewCount": 893,
    "access": "別府駅東口より徒歩約1分！",
@@ -269,7 +269,7 @@
    "hotelNo": 180427,
    "name": "別府　丘と海のドッグリゾート（旧：別府風雅）",
    "kana": "べっぷ　おかとうみのどっぐりぞーと（べっぷふうが）",
-   "minCharge": 7700,
+   "minCharge": 8800,
    "reviewAverage": 4.34,
    "reviewCount": 894,
    "access": "別府ICより車で約1分、別府駅よりバス堀田温泉前下車 徒歩約６分、車またはタクシーで別府駅約１５分、大分空港約４０分",

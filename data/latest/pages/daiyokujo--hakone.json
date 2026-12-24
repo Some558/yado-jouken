@@ -9,7 +9,7 @@
   "label": "箱根",
   "officialName": "箱根"
  },
- "dataAsOf": "2026-12-23",
+ "dataAsOf": "2026-12-24",
  "detection": {
   "type": "vacant",
   "checkinDate": "2026-12-26",
@@ -24,7 +24,7 @@
    "label": "箱根エリアの掲載施設数"
   },
   "minPrice": 5000,
-  "medianPrice": 12455,
+  "medianPrice": 13000,
   "reviewAvgMean": 4.3,
   "pricedCount": 33
  },
@@ -84,7 +84,7 @@
    "hotelNo": 184430,
    "name": "ふふ　箱根",
    "kana": "ふふ 　はこね",
-   "minCharge": 51850,
+   "minCharge": 46100,
    "reviewAverage": 4.71,
    "reviewCount": 70,
    "access": "箱根登山鉄道 強羅駅よりお車にて約5分",

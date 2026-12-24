@@ -9,7 +9,7 @@
   "label": "熱海",
   "officialName": "熱海"
  },
- "dataAsOf": "2026-12-23",
+ "dataAsOf": "2026-12-24",
  "detection": {
   "type": "facility"
  },
@@ -21,8 +21,8 @@
    "value": 90,
    "label": "当サイト掲載施設(人気上位)数"
   },
-  "minPrice": 3200,
-  "medianPrice": 12056,
+  "minPrice": 4500,
+  "medianPrice": 12306,
   "reviewAvgMean": 4.26,
   "pricedCount": 36
  },
@@ -150,7 +150,7 @@
    "hotelNo": 7669,
    "name": "横山大観ゆかりの宿　熱海　大観荘",
    "kana": "よこやまたいかんゆかりのやど　あたみ　たいかんそう",
-   "minCharge": 19800,
+   "minCharge": 23100,
    "reviewAverage": 4.59,
    "reviewCount": 549,
    "access": "ＪＲ熱海駅よりタクシーで３分（急坂あり）",
@@ -303,7 +303,7 @@
    "hotelNo": 193293,
    "name": "ゆるり熱海ｗｉｔｈＤＯＧＳ",
    "kana": "ゆるりあたみうぃずどっぐず",
-   "minCharge": 7700,
+   "minCharge": 12100,
    "reviewAverage": 4.28,
    "reviewCount": 217,
    "access": "お車：熱海駅より約20分／公共：熱海駅より七尾原循環バスで約20分",
@@ -320,7 +320,7 @@
    "hotelNo": 198719,
    "name": "ヴィラージュ熱海",
    "kana": "ヴぃらーじゅあたみ",
-   "minCharge": 14193,
+   "minCharge": 17919,
    "reviewAverage": 4.26,
    "reviewCount": 182,
    "access": "【JR】東海道線「熱海駅」徒歩14分、【JR】伊東線「来宮駅」徒歩12分",

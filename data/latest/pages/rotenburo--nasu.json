@@ -9,7 +9,7 @@
   "label": "那須",
   "officialName": "那須・板室・黒磯"
  },
- "dataAsOf": "2026-12-23",
+ "dataAsOf": "2026-12-24",
  "detection": {
   "type": "facility"
  },
@@ -21,8 +21,8 @@
    "value": 90,
    "label": "当サイト掲載施設(人気上位)数"
   },
-  "minPrice": 2040,
-  "medianPrice": 9817,
+  "minPrice": 2320,
+  "medianPrice": 10237,
   "reviewAvgMean": 4.42,
   "pricedCount": 52
  },
@@ -65,7 +65,7 @@
    "hotelNo": 79272,
    "name": "御宿　なか田",
    "kana": "おんやど　なかた",
-   "minCharge": 32500,
+   "minCharge": 32700,
    "reviewAverage": 4.89,
    "reviewCount": 118,
    "access": "自家用車以外の場合は駅からの送迎がないため、公共交通機関をご利用ください。　守子坂バス停下車（予約送迎あり）　",

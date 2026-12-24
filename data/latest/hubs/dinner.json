@@ -3,7 +3,7 @@
   "slug": "dinner",
   "label": "夕食付きプラン"
  },
- "dataAsOf": "2026-12-23",
+ "dataAsOf": "2026-12-24",
  "areas": [
   {
    "area": {
@@ -15,7 +15,7 @@
    "matchCount": 59,
    "matchRate": 16.0,
    "minPrice": 4800,
-   "medianPrice": 12100,
+   "medianPrice": 12430,
    "reviewAvgMean": 4.3
   },
   {
@@ -41,7 +41,7 @@
    "matchCount": 44,
    "matchRate": 15.8,
    "minPrice": 2700,
-   "medianPrice": 9790,
+   "medianPrice": 11200,
    "reviewAvgMean": 4.25
   },
   {
@@ -54,7 +54,7 @@
    "matchCount": 40,
    "matchRate": 15.0,
    "minPrice": 2550,
-   "medianPrice": 9275,
+   "medianPrice": 9425,
    "reviewAvgMean": 4.29
   },
   {
@@ -67,7 +67,7 @@
    "matchCount": 38,
    "matchRate": 11.7,
    "minPrice": 8480,
-   "medianPrice": 18000,
+   "medianPrice": 16000,
    "reviewAvgMean": 4.43
   },
   {
@@ -105,7 +105,7 @@
    "slug": "dinner--nasu",
    "matchCount": 94,
    "matchRate": 26.7,
-   "minPrice": 2040,
+   "minPrice": 2320,
    "medianPrice": 8650,
    "reviewAvgMean": 4.43
   },
@@ -131,8 +131,8 @@
    "slug": "dinner--dogo",
    "matchCount": 26,
    "matchRate": 14.5,
-   "minPrice": 2500,
-   "medianPrice": 8250,
+   "minPrice": 3000,
+   "medianPrice": 7700,
    "reviewAvgMean": 4.31
   }
  ]

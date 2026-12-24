@@ -9,7 +9,7 @@
   "label": "道後",
   "officialName": "松山・道後"
  },
- "dataAsOf": "2026-12-23",
+ "dataAsOf": "2026-12-24",
  "detection": {
   "type": "vacant",
   "checkinDate": "2026-12-26",
@@ -24,7 +24,7 @@
    "label": "松山・道後エリアの掲載施設数"
   },
   "minPrice": 3200,
-  "medianPrice": 8325,
+  "medianPrice": 8350,
   "reviewAvgMean": 4.32,
   "pricedCount": 22
  },
@@ -118,7 +118,7 @@
    "hotelNo": 8384,
    "name": "道後プリンスホテル〜旬華趣湯　あったらいいな、が湧く湯宿〜",
    "kana": "どうごおんせん　どうごぷりんすほてる",
-   "minCharge": 8910,
+   "minCharge": 7700,
    "reviewAverage": 4.51,
    "reviewCount": 2374,
    "access": "【車】松山道松山ICより30分。【リムジンバス】松山空港より40分。松山観光港より45分。道後温泉駅到着後、電話で送迎有",
@@ -237,7 +237,7 @@
    "hotelNo": 149348,
    "name": "道後さや温泉ゆらら　家族の湯",
    "kana": "どうごさやおんせんゆらら　かぞくのゆ",
-   "minCharge": 7650,
+   "minCharge": 7900,
    "reviewAverage": 4.25,
    "reviewCount": 199,
    "access": "【バス】JR松山駅または、松山空港より約10分「富久口」下車、徒歩にて約3分　【車】松山市内より約10～20分",
@@ -271,7 +271,7 @@
    "hotelNo": 6001,
    "name": "道後温泉　道後グランドホテル",
    "kana": "どうごおんせん　どうごぐらんどほてる",
-   "minCharge": 8250,
+   "minCharge": 9350,
    "reviewAverage": 4.21,
    "reviewCount": 3119,
    "access": "伊予鉄道後温泉駅より徒歩5分・ 松山インターより車にて２５分・ 松山空港より車にて30分",

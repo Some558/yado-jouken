@@ -9,7 +9,7 @@
   "label": "那須",
   "officialName": "那須・板室・黒磯"
  },
- "dataAsOf": "2026-12-23",
+ "dataAsOf": "2026-12-24",
  "detection": {
   "type": "facility"
  },
@@ -22,7 +22,7 @@
    "label": "当サイト掲載施設(人気上位)数"
   },
   "minPrice": 3150,
-  "medianPrice": 10560,
+  "medianPrice": 11220,
   "reviewAvgMean": 4.37,
   "pricedCount": 21
  },
@@ -150,7 +150,7 @@
    "hotelNo": 188786,
    "name": "美肌と薬草の極楽湯　芦野温泉",
    "kana": "びはだとやくそうのごくらくゆ　あしのおんせん",
-   "minCharge": 9500,
+   "minCharge": 10500,
    "reviewAverage": 4.46,
    "reviewCount": 666,
    "access": "JR東北新幹線「那須塩原駅」よりお車で約３０分、東北自動車道「那須ＩＣ」より約２５分",
@@ -235,7 +235,7 @@
    "hotelNo": 28693,
    "name": "ウェルネスの森　那須（共立リゾート）",
    "kana": "うぇるねすのもり　なす",
-   "minCharge": 10560,
+   "minCharge": 11220,
    "reviewAverage": 4.3,
    "reviewCount": 1964,
    "access": "【ＪＲ】那須塩原駅より無料送迎車有（要予約）【車】那須ICより約10分【高速バス】友愛の森下車、徒歩約10分",

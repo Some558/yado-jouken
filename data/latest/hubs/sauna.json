@@ -3,7 +3,7 @@
   "slug": "sauna",
   "label": "サウナ"
  },
- "dataAsOf": "2026-12-23",
+ "dataAsOf": "2026-12-24",
  "areas": [
   {
    "area": {
@@ -15,7 +15,7 @@
    "matchCount": 41,
    "matchRate": 45.6,
    "minPrice": 4950,
-   "medianPrice": 15100,
+   "medianPrice": 15400,
    "reviewAvgMean": 4.37
   },
   {
@@ -40,8 +40,8 @@
    "slug": "sauna--atami",
    "matchCount": 36,
    "matchRate": 40.0,
-   "minPrice": 3200,
-   "medianPrice": 12056,
+   "minPrice": 4500,
+   "medianPrice": 12306,
    "reviewAvgMean": 4.26
   },
   {
@@ -54,7 +54,7 @@
    "matchCount": 28,
    "matchRate": 31.1,
    "minPrice": 2500,
-   "medianPrice": 8505,
+   "medianPrice": 8800,
    "reviewAvgMean": 4.31
   },
   {
@@ -106,7 +106,7 @@
    "matchCount": 21,
    "matchRate": 23.3,
    "minPrice": 3150,
-   "medianPrice": 10560,
+   "medianPrice": 11220,
    "reviewAvgMean": 4.37
   },
   {
@@ -119,7 +119,7 @@
    "matchCount": 20,
    "matchRate": 22.2,
    "minPrice": 3700,
-   "medianPrice": 12668,
+   "medianPrice": 11813,
    "reviewAvgMean": 4.44
   },
   {
@@ -132,7 +132,7 @@
    "matchCount": 28,
    "matchRate": 31.1,
    "minPrice": 3500,
-   "medianPrice": 6950,
+   "medianPrice": 6575,
    "reviewAvgMean": 4.31
   }
  ]
