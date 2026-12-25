@@ -9,7 +9,7 @@
   "label": "熱海",
   "officialName": "熱海"
  },
- "dataAsOf": "2026-12-24",
+ "dataAsOf": "2026-12-25",
  "detection": {
   "type": "facility"
  },
@@ -24,7 +24,7 @@
   "minPrice": 5120,
   "medianPrice": 12100,
   "reviewAvgMean": 4.33,
-  "pricedCount": 65
+  "pricedCount": 66
  },
  "hotels": [
   {

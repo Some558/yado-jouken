@@ -9,7 +9,7 @@
   "label": "別府",
   "officialName": "別府・日出"
  },
- "dataAsOf": "2026-12-24",
+ "dataAsOf": "2026-12-25",
  "detection": {
   "type": "vacant",
   "checkinDate": "2026-12-26",
@@ -23,7 +23,7 @@
    "value": 266,
    "label": "別府・日出エリアの掲載施設数"
   },
-  "minPrice": 2550,
+  "minPrice": 2300,
   "medianPrice": 8210,
   "reviewAvgMean": 4.22,
   "pricedCount": 35
@@ -33,7 +33,7 @@
    "hotelNo": 198992,
    "name": "御宿　湯のしずく",
    "kana": "おやど　ゆのしずく",
-   "minCharge": 14800,
+   "minCharge": 16830,
    "reviewAverage": 4.88,
    "reviewCount": 16,
    "access": "JR別府駅より車で１２分",
@@ -118,7 +118,7 @@
    "hotelNo": 188238,
    "name": "別府八湯　御宿　野乃別府（ドーミーイン・御宿野乃　ホテルズグループ）",
    "kana": "べっぷはっとう　おんやどののべっぷ",
-   "minCharge": 9500,
+   "minCharge": 12650,
    "reviewAverage": 4.52,
    "reviewCount": 893,
    "access": "別府駅東口より徒歩約1分！",

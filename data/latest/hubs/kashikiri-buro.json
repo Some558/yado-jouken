@@ -3,7 +3,7 @@
   "slug": "kashikiri-buro",
   "label": "貸切風呂・家族風呂"
  },
- "dataAsOf": "2026-12-24",
+ "dataAsOf": "2026-12-25",
  "areas": [
   {
    "area": {
@@ -27,7 +27,7 @@
    "slug": "kashikiri-buro--kusatsu",
    "matchCount": 40,
    "matchRate": 44.4,
-   "minPrice": 5000,
+   "minPrice": 1000,
    "medianPrice": 11697,
    "reviewAvgMean": 4.43
   },
@@ -54,7 +54,7 @@
    "matchCount": 34,
    "matchRate": 37.8,
    "minPrice": 2500,
-   "medianPrice": 9900,
+   "medianPrice": 10000,
    "reviewAvgMean": 4.4
   },
   {
@@ -80,7 +80,7 @@
    "matchCount": 42,
    "matchRate": 46.7,
    "minPrice": 6000,
-   "medianPrice": 18700,
+   "medianPrice": 20570,
    "reviewAvgMean": 4.47
   },
   {

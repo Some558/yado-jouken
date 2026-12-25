@@ -9,7 +9,7 @@
   "label": "那須",
   "officialName": "那須・板室・黒磯"
  },
- "dataAsOf": "2026-12-24",
+ "dataAsOf": "2026-12-25",
  "detection": {
   "type": "facility"
  },
@@ -184,7 +184,7 @@
    "hotelNo": 32051,
    "name": "那須温泉　大丸温泉旅館",
    "kana": "なすおんせん　おおまるおんせんりょかん",
-   "minCharge": 13500,
+   "minCharge": 15700,
    "reviewAverage": 4.58,
    "reviewCount": 505,
    "access": "那須塩原駅・黒磯駅より、路線バス有料送迎サービス有約70分(2日前迄に要予約）／東北自動車道《那須IC》より車で約30分",
@@ -286,7 +286,7 @@
    "hotelNo": 192389,
    "name": "ドゥカーレリゾートホテル那須　甘露の湯",
    "kana": "ドゥカーレリゾートホテルナス　カンロノユ",
-   "minCharge": 7000,
+   "minCharge": 7100,
    "reviewAverage": 4.5,
    "reviewCount": 40,
    "access": "ＪＲ那須塩原駅よりお車で約３０分、東北自動車道那須ＩＣより約２０分",

@@ -9,7 +9,7 @@
   "label": "草津",
   "officialName": "草津温泉・白根"
  },
- "dataAsOf": "2026-12-24",
+ "dataAsOf": "2026-12-25",
  "detection": {
   "type": "vacant",
   "checkinDate": "2026-12-26",
@@ -23,8 +23,8 @@
    "value": 156,
    "label": "草津温泉・白根エリアの掲載施設数"
   },
-  "minPrice": 5461,
-  "medianPrice": 11735,
+  "minPrice": 4968,
+  "medianPrice": 11335,
   "reviewAvgMean": 4.28,
   "pricedCount": 18
  },
@@ -67,7 +67,7 @@
    "hotelNo": 130704,
    "name": "草津温泉　お宿　平の家",
    "kana": "くさつおんせん　おやど　ひらのや",
-   "minCharge": 13300,
+   "minCharge": 11300,
    "reviewAverage": 4.6,
    "reviewCount": 303,
    "access": "長野原草津口駅より路線バスで２５分",
@@ -135,7 +135,7 @@
    "hotelNo": 9598,
    "name": "草津温泉　草津ナウリゾートホテル",
    "kana": "くさつおんせん　くさつなうりぞーとほてる",
-   "minCharge": 17800,
+   "minCharge": 20800,
    "reviewAverage": 4.43,
    "reviewCount": 3534,
    "access": "関越道　練馬ＩＣ～渋川伊香保ＩＣ又は信越道碓井・軽井沢ICから草津温泉／ＪＲ吾妻線　長野原草津口駅よりバスで２５分",
@@ -220,7 +220,7 @@
    "hotelNo": 199396,
    "name": "Ｂ／Ｃ　ＨＯＴＥＬ　草津",
    "kana": "びーばいしーほてるくさつ",
-   "minCharge": 5461,
+   "minCharge": 4968,
    "reviewAverage": 4.18,
    "reviewCount": 193,
    "access": "JR長野原草津口駅→バス約25分→草津温泉BT→徒歩約10分（無料送迎あり）",

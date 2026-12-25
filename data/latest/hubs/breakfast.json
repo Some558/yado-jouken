@@ -3,7 +3,7 @@
   "slug": "breakfast",
   "label": "朝食付きプラン"
  },
- "dataAsOf": "2026-12-24",
+ "dataAsOf": "2026-12-25",
  "areas": [
   {
    "area": {
@@ -27,8 +27,8 @@
    "slug": "breakfast--kusatsu",
    "matchCount": 27,
    "matchRate": 17.3,
-   "minPrice": 6000,
-   "medianPrice": 12800,
+   "minPrice": 1000,
+   "medianPrice": 11885,
    "reviewAvgMean": 4.31
   },
   {
@@ -53,7 +53,7 @@
    "slug": "breakfast--beppu",
    "matchCount": 51,
    "matchRate": 19.2,
-   "minPrice": 2550,
+   "minPrice": 2300,
    "medianPrice": 8105,
    "reviewAvgMean": 4.28
   },
@@ -105,7 +105,7 @@
    "slug": "breakfast--nasu",
    "matchCount": 103,
    "matchRate": 29.3,
-   "minPrice": 2320,
+   "minPrice": 3150,
    "medianPrice": 8250,
    "reviewAvgMean": 4.39
   },

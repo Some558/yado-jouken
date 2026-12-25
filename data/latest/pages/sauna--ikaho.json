@@ -9,7 +9,7 @@
   "label": "伊香保",
   "officialName": "伊香保温泉・渋川"
  },
- "dataAsOf": "2026-12-24",
+ "dataAsOf": "2026-12-25",
  "detection": {
   "type": "facility"
  },
@@ -21,7 +21,7 @@
    "value": 71,
    "label": "当サイト掲載施設(人気上位)数"
   },
-  "minPrice": 4180,
+  "minPrice": 4275,
   "medianPrice": 8900,
   "reviewAvgMean": 4.25,
   "pricedCount": 20
@@ -133,7 +133,7 @@
    "hotelNo": 80625,
    "name": "奥伊香保　旅邸　諧暢楼（かいちょうろう）",
    "kana": "おくいかほ　りょてい　かいちょうろう",
-   "minCharge": 56550,
+   "minCharge": 53900,
    "reviewAverage": 4.36,
    "reviewCount": 121,
    "access": "渋川駅より伊香保温泉行きバス30分、終点伊香保温泉下車。新宿駅新南口発着の高速バス有※バス停から徒歩数分バス停まで送迎有",
@@ -145,6 +145,23 @@
    "thumbnail": "https://img.travel.rakuten.co.jp/HIMG/90/80625.jpg",
    "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/80625/80625.jpg",
    "special": "当宿は20歳以上よりご宿泊頂ける湯宿。美食に心を癒し、伊香保の名湯に身をゆだねる「上質」な時間を。"
+  },
+  {
+   "hotelNo": 7050,
+   "name": "伊香保温泉　人気の露天風呂付客室と美味に和む宿　かのうや",
+   "kana": "いかほおんせん　にんきのろてんぶろつききゃくしつとびみになごむやど　かのうや",
+   "minCharge": 9317,
+   "reviewAverage": 4.34,
+   "reviewCount": 1555,
+   "access": "関越自動車道「渋川伊香保IC」より30分　※電車・高速バスでお越しの際は伊香保町内お迎えいたします（14～18時）",
+   "address1": "群馬県",
+   "address2": "渋川市伊香保町伊香保591",
+   "infoUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D7050",
+   "planUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FcHNRi%2F%3Ff_no%3D7050%26f_flg%3DPLAN",
+   "reviewUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FRmfmX%2F%3Ff_hotel_no%3D7050",
+   "thumbnail": "https://img.travel.rakuten.co.jp/HIMG/90/7050.jpg",
+   "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/7050/7050.jpg",
+   "special": "5と0のつく日に使える10%OFFクーポン対象(12月)☆露天風呂付客室や貸切風呂が人気"
   },
   {
    "hotelNo": 28606,
@@ -164,27 +181,10 @@
    "special": "創業440年。石段街最上段「黄金の湯」「白銀の湯」二湯を有す数少ない宿。"
   },
   {
-   "hotelNo": 7050,
-   "name": "伊香保温泉　人気の露天風呂付客室と美味に和む宿　かのうや",
-   "kana": "いかほおんせん　にんきのろてんぶろつききゃくしつとびみになごむやど　かのうや",
-   "minCharge": 15730,
-   "reviewAverage": 4.34,
-   "reviewCount": 1555,
-   "access": "関越自動車道「渋川伊香保IC」より30分　※電車・高速バスでお越しの際は伊香保町内お迎えいたします（14～18時）",
-   "address1": "群馬県",
-   "address2": "渋川市伊香保町伊香保591",
-   "infoUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D7050",
-   "planUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FcHNRi%2F%3Ff_no%3D7050%26f_flg%3DPLAN",
-   "reviewUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FRmfmX%2F%3Ff_hotel_no%3D7050",
-   "thumbnail": "https://img.travel.rakuten.co.jp/HIMG/90/7050.jpg",
-   "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/7050/7050.jpg",
-   "special": "5と0のつく日に使える10%OFFクーポン対象(12月)☆露天風呂付客室や貸切風呂が人気"
-  },
-  {
    "hotelNo": 182808,
    "name": "渋川天然温泉　ハナホテル＆スパ　伊香保インター",
    "kana": "しぶかわてんねんおんせん　はなほてる　すぱいかほいんたー",
-   "minCharge": 5000,
+   "minCharge": 5500,
    "reviewAverage": 4.33,
    "reviewCount": 2320,
    "access": "渋川・伊香保インターより車で５分。JR上越線『渋川駅』よりバスで30分。『八木原駅』よりバスで3分。",
@@ -320,7 +320,7 @@
    "hotelNo": 31082,
    "name": "備長炭の湯　ホテル渋川ヒルズ（ＢＢＨホテルグループ）",
    "kana": "びんちょうたんのゆ　ほてるしぶかわひるず（びーびーえいちほてるぐるーぷ）",
-   "minCharge": 4180,
+   "minCharge": 4275,
    "reviewAverage": 3.85,
    "reviewCount": 1338,
    "access": "渋川駅より徒歩３分／渋川インターより１ｋｍ",

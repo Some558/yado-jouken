@@ -9,7 +9,7 @@
   "label": "熱海",
   "officialName": "熱海"
  },
- "dataAsOf": "2026-12-24",
+ "dataAsOf": "2026-12-25",
  "detection": {
   "type": "facility"
  },
@@ -22,7 +22,7 @@
    "label": "当サイト掲載施設(人気上位)数"
   },
   "minPrice": 5472,
-  "medianPrice": 13412,
+  "medianPrice": 12440,
   "reviewAvgMean": 4.35,
   "pricedCount": 10
  },
@@ -116,7 +116,7 @@
    "hotelNo": 1855,
    "name": "熱海・網代温泉　網代観光ホテル",
    "kana": "あたみあじろおんせん　あじろかんこうほてる",
-   "minCharge": 15780,
+   "minCharge": 12780,
    "reviewAverage": 4.35,
    "reviewCount": 1462,
    "access": "ＪＲ伊東線網代駅徒歩４分",

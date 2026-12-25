@@ -3,7 +3,7 @@
   "slug": "dinner",
   "label": "夕食付きプラン"
  },
- "dataAsOf": "2026-12-24",
+ "dataAsOf": "2026-12-25",
  "areas": [
   {
    "area": {
@@ -27,7 +27,7 @@
    "slug": "dinner--kusatsu",
    "matchCount": 27,
    "matchRate": 17.3,
-   "minPrice": 6000,
+   "minPrice": 1000,
    "medianPrice": 12800,
    "reviewAvgMean": 4.32
   },
@@ -54,7 +54,7 @@
    "matchCount": 40,
    "matchRate": 15.0,
    "minPrice": 2550,
-   "medianPrice": 9425,
+   "medianPrice": 9625,
    "reviewAvgMean": 4.29
   },
   {
@@ -105,7 +105,7 @@
    "slug": "dinner--nasu",
    "matchCount": 94,
    "matchRate": 26.7,
-   "minPrice": 2320,
+   "minPrice": 3150,
    "medianPrice": 8650,
    "reviewAvgMean": 4.43
   },
@@ -132,7 +132,7 @@
    "matchCount": 26,
    "matchRate": 14.5,
    "minPrice": 3000,
-   "medianPrice": 7700,
+   "medianPrice": 8800,
    "reviewAvgMean": 4.31
   }
  ]
