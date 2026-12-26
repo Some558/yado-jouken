@@ -9,7 +9,7 @@
   "label": "箱根",
   "officialName": "箱根"
  },
- "dataAsOf": "2026-12-25",
+ "dataAsOf": "2026-12-26",
  "detection": {
   "type": "facility"
  },
@@ -22,7 +22,7 @@
    "label": "当サイト掲載施設(人気上位)数"
   },
   "minPrice": 4950,
-  "medianPrice": 14193,
+  "medianPrice": 14000,
   "reviewAvgMean": 4.38,
   "pricedCount": 69
  },
@@ -218,7 +218,7 @@
    "hotelNo": 146841,
    "name": "強羅　月の泉",
    "kana": "ごうら　つきのいずみ",
-   "minCharge": 23300,
+   "minCharge": 22300,
    "reviewAverage": 4.59,
    "reviewCount": 423,
    "access": "強羅駅からはタクシー、またはケーブルカーで中強羅駅左側ホームを降り、徒歩約5分です。（当館では送迎を行っておりません。）",
@@ -303,7 +303,7 @@
    "hotelNo": 188402,
    "name": "ＢＬＩＳＳＴＩＡ箱根仙石原",
    "kana": "ぶりすてぃあ はこねせんごくはら",
-   "minCharge": 16500,
+   "minCharge": 15400,
    "reviewAverage": 4.53,
    "reviewCount": 343,
    "access": "バス停「仙石原小学校前」徒歩2分／箱根湯本駅よりバスで約25分／バスタ新宿より高速バスにて約2時間",

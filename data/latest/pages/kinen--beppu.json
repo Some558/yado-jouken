@@ -9,7 +9,7 @@
   "label": "別府",
   "officialName": "別府・日出"
  },
- "dataAsOf": "2026-12-25",
+ "dataAsOf": "2026-12-26",
  "detection": {
   "type": "vacant",
   "checkinDate": "2026-12-26",
@@ -17,10 +17,10 @@
  },
  "stats": {
   "matchCount": 102,
-  "matchRate": 38.3,
+  "matchRate": 38.2,
   "denominator": {
    "type": "area_total",
-   "value": 266,
+   "value": 267,
    "label": "別府・日出エリアの掲載施設数"
   },
   "minPrice": 2300,
@@ -67,7 +67,7 @@
    "hotelNo": 202367,
    "name": "Ｂｌｉｓｓ９　北浜",
    "kana": "ぶりすないんきたはま",
-   "minCharge": 9334,
+   "minCharge": 8667,
    "reviewAverage": 4.8,
    "reviewCount": 15,
    "access": "別府駅より徒歩7分、バスどちらも7分",
@@ -101,7 +101,7 @@
    "hotelNo": 136161,
    "name": "癒しの宿　彩葉",
    "kana": "いやしのやど　いろは",
-   "minCharge": 14300,
+   "minCharge": 13200,
    "reviewAverage": 4.67,
    "reviewCount": 323,
    "access": "別府駅よりお車で１５分",
@@ -254,7 +254,7 @@
    "hotelNo": 188238,
    "name": "別府八湯　御宿　野乃別府（ドーミーイン・御宿野乃　ホテルズグループ）",
    "kana": "べっぷはっとう　おんやどののべっぷ",
-   "minCharge": 12650,
+   "minCharge": 12075,
    "reviewAverage": 4.52,
    "reviewCount": 893,
    "access": "別府駅東口より徒歩約1分！",
@@ -305,7 +305,7 @@
    "hotelNo": 135400,
    "name": "別府鉄輪温泉　和の宿　夢月（なごみのやど　むつき）",
    "kana": "べっぷかんなわおんせん　なごみのやど　むつき",
-   "minCharge": 10100,
+   "minCharge": 9000,
    "reviewAverage": 4.49,
    "reviewCount": 811,
    "access": "大分空港からバスで約１時間　別府インターから車で３分　別府駅から車で１５分",

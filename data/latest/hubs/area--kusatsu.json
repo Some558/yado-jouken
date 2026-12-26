@@ -4,7 +4,7 @@
   "label": "草津",
   "officialName": "草津温泉・白根"
  },
- "dataAsOf": "2026-12-25",
+ "dataAsOf": "2026-12-26",
  "recordCount": 156,
  "conditions": [
   {
@@ -560,7 +560,7 @@
    "hotelNo": 183529,
    "name": "川原湯温泉　山木館",
    "kana": "かわらゆおんせん　やまきかん",
-   "minCharge": 15200,
+   "minCharge": 13680,
    "reviewAverage": 4.61,
    "reviewCount": 68,
    "access": "川原湯温泉駅より徒歩15分(送迎バスあり）",
@@ -1482,7 +1482,7 @@
    "hotelNo": 199396,
    "name": "Ｂ／Ｃ　ＨＯＴＥＬ　草津",
    "kana": "びーばいしーほてるくさつ",
-   "minCharge": 4968,
+   "minCharge": 4782,
    "reviewAverage": 4.18,
    "reviewCount": 193,
    "access": "JR長野原草津口駅→バス約25分→草津温泉BT→徒歩約10分（無料送迎あり）",
@@ -1524,6 +1524,27 @@
    ]
   },
   {
+   "hotelNo": 181654,
+   "name": "和える宿　高松",
+   "kana": "あえるやど　たかまつ",
+   "minCharge": 11000,
+   "reviewAverage": 4.16,
+   "reviewCount": 678,
+   "access": "JR吾妻線長野原草津口駅より路線バスで約30分",
+   "address1": "群馬県",
+   "address2": "吾妻郡草津町草津290-14",
+   "infoUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D181654",
+   "planUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FcHNRi%2F%3Ff_no%3D181654%26f_flg%3DPLAN",
+   "reviewUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FRmfmX%2F%3Ff_hotel_no%3D181654",
+   "thumbnail": "https://img.travel.rakuten.co.jp/HIMG/90/181654.jpg",
+   "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/181654/181654.jpg",
+   "special": "”草津温泉をオアシスで和える”をコンセプトにした和と洋を和えたモダンスタイルのホテルです。",
+   "conditions": [
+    "rotenburo",
+    "sauna"
+   ]
+  },
+  {
    "hotelNo": 4695,
    "name": "草津温泉　旅館八雲（やぐも）",
    "kana": "くさつおんせん　やぐも",
@@ -1540,27 +1561,6 @@
    "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/4695/4695.jpg",
    "special": "【2015年3月全館リニューアル！】立地・お風呂の評価5つ星★湯畑まですぐ！総ひのき岩風呂が人気の宿",
    "conditions": []
-  },
-  {
-   "hotelNo": 181654,
-   "name": "和える宿　高松",
-   "kana": "あえるやど　たかまつ",
-   "minCharge": 12100,
-   "reviewAverage": 4.16,
-   "reviewCount": 678,
-   "access": "JR吾妻線長野原草津口駅より路線バスで約30分",
-   "address1": "群馬県",
-   "address2": "吾妻郡草津町草津290-14",
-   "infoUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D181654",
-   "planUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FcHNRi%2F%3Ff_no%3D181654%26f_flg%3DPLAN",
-   "reviewUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FRmfmX%2F%3Ff_hotel_no%3D181654",
-   "thumbnail": "https://img.travel.rakuten.co.jp/HIMG/90/181654.jpg",
-   "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/181654/181654.jpg",
-   "special": "”草津温泉をオアシスで和える”をコンセプトにした和と洋を和えたモダンスタイルのホテルです。",
-   "conditions": [
-    "rotenburo",
-    "sauna"
-   ]
   },
   {
    "hotelNo": 184445,
@@ -1710,7 +1710,7 @@
    "hotelNo": 183532,
    "name": "亀の井ホテル　草津湯畑",
    "kana": "かめのいほてる　くさつゆばたけ",
-   "minCharge": 10710,
+   "minCharge": 10540,
    "reviewAverage": 4.03,
    "reviewCount": 1067,
    "access": "JR長野原草津口駅よりバスで25分、JR軽井沢駅よりバスで80分 草津温泉バスターミナルから徒歩10分",
@@ -1916,7 +1916,7 @@
    "hotelNo": 52104,
    "name": "草津温泉　民宿　美山",
    "kana": "くさつおんせん　みんしゅく　みやま",
-   "minCharge": 1000,
+   "minCharge": 6000,
    "reviewAverage": 3.38,
    "reviewCount": 275,
    "access": "吾妻線　草津長野原口駅より接続バスにて２５分（草津バスターミナル着）",

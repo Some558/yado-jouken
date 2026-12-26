@@ -9,7 +9,7 @@
   "label": "箱根",
   "officialName": "箱根"
  },
- "dataAsOf": "2026-12-25",
+ "dataAsOf": "2026-12-26",
  "detection": {
   "type": "vacant",
   "checkinDate": "2026-12-26",
@@ -24,7 +24,7 @@
    "label": "箱根エリアの掲載施設数"
   },
   "minPrice": 4800,
-  "medianPrice": 12232,
+  "medianPrice": 12100,
   "reviewAvgMean": 4.3,
   "pricedCount": 41
  },
@@ -135,7 +135,7 @@
    "hotelNo": 188402,
    "name": "ＢＬＩＳＳＴＩＡ箱根仙石原",
    "kana": "ぶりすてぃあ はこねせんごくはら",
-   "minCharge": 16500,
+   "minCharge": 15400,
    "reviewAverage": 4.53,
    "reviewCount": 343,
    "access": "バス停「仙石原小学校前」徒歩2分／箱根湯本駅よりバスで約25分／バスタ新宿より高速バスにて約2時間",

@@ -9,7 +9,7 @@
   "label": "那須",
   "officialName": "那須・板室・黒磯"
  },
- "dataAsOf": "2026-12-25",
+ "dataAsOf": "2026-12-26",
  "detection": {
   "type": "facility"
  },
@@ -283,27 +283,10 @@
    "special": "那須高原の四季と遊ぶ。 愛犬とともに楽しむ 高原のお宿"
   },
   {
-   "hotelNo": 192389,
-   "name": "ドゥカーレリゾートホテル那須　甘露の湯",
-   "kana": "ドゥカーレリゾートホテルナス　カンロノユ",
-   "minCharge": 7100,
-   "reviewAverage": 4.5,
-   "reviewCount": 40,
-   "access": "ＪＲ那須塩原駅よりお車で約３０分、東北自動車道那須ＩＣより約２０分",
-   "address1": "栃木県",
-   "address2": "那須郡那須町湯本203-59",
-   "infoUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D192389",
-   "planUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FcHNRi%2F%3Ff_no%3D192389%26f_flg%3DPLAN",
-   "reviewUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FRmfmX%2F%3Ff_hotel_no%3D192389",
-   "thumbnail": "https://img.travel.rakuten.co.jp/HIMG/90/192389.jpg",
-   "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/192389/192389.jpg",
-   "special": "大自然に囲まれ、温泉とお食事を楽しむ、温泉リゾート・ドームテントグランピングホテル！"
-  },
-  {
    "hotelNo": 128499,
    "name": "森のコテージ　くるみの木",
    "kana": "もりのこてーじ　くるみのき",
-   "minCharge": 8400,
+   "minCharge": 9400,
    "reviewAverage": 4.5,
    "reviewCount": 243,
    "access": "黒磯駅又は那須塩原駅よりお車で50分",
@@ -317,10 +300,27 @@
    "special": "森の中に佇むエコに優しいログコテージで愛犬と一緒にゆったりとくつろぎのひと時を。"
   },
   {
+   "hotelNo": 192389,
+   "name": "ドゥカーレリゾートホテル那須　甘露の湯",
+   "kana": "ドゥカーレリゾートホテルナス　カンロノユ",
+   "minCharge": 9500,
+   "reviewAverage": 4.5,
+   "reviewCount": 40,
+   "access": "ＪＲ那須塩原駅よりお車で約３０分、東北自動車道那須ＩＣより約２０分",
+   "address1": "栃木県",
+   "address2": "那須郡那須町湯本203-59",
+   "infoUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D192389",
+   "planUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FcHNRi%2F%3Ff_no%3D192389%26f_flg%3DPLAN",
+   "reviewUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FRmfmX%2F%3Ff_hotel_no%3D192389",
+   "thumbnail": "https://img.travel.rakuten.co.jp/HIMG/90/192389.jpg",
+   "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/192389/192389.jpg",
+   "special": "大自然に囲まれ、温泉とお食事を楽しむ、温泉リゾート・ドームテントグランピングホテル！"
+  },
+  {
    "hotelNo": 192854,
    "name": "那須温泉　森旬の籠／ヒューイットリゾート",
    "kana": "なすおんせん しんしゅんのかご／ひゅーいっとりぞーと",
-   "minCharge": 30153,
+   "minCharge": 28897,
    "reviewAverage": 4.47,
    "reviewCount": 37,
    "access": "那須塩原駅西口よりバスで約３５分「一軒茶屋」下車徒歩約１２分　那須ＩＣ東北自動車道より湯本・那須街道県道１７号を進む",

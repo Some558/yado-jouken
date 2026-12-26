@@ -4,8 +4,8 @@
   "label": "別府",
   "officialName": "別府・日出"
  },
- "dataAsOf": "2026-12-25",
- "recordCount": 266,
+ "dataAsOf": "2026-12-26",
+ "recordCount": 267,
  "conditions": [
   {
    "condition": "onsen",
@@ -125,6 +125,26 @@
    ]
   },
   {
+   "hotelNo": 202367,
+   "name": "Ｂｌｉｓｓ９　北浜",
+   "kana": "ぶりすないんきたはま",
+   "minCharge": 8667,
+   "reviewAverage": 4.8,
+   "reviewCount": 15,
+   "access": "別府駅より徒歩7分、バスどちらも7分",
+   "address1": "大分県",
+   "address2": "別府市北浜3-3-12",
+   "infoUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D202367",
+   "planUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FcHNRi%2F%3Ff_no%3D202367%26f_flg%3DPLAN",
+   "reviewUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FRmfmX%2F%3Ff_hotel_no%3D202367",
+   "thumbnail": "https://img.travel.rakuten.co.jp/HIMG/90/202367.jpg",
+   "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/202367/202367.jpg",
+   "special": "別府の魅力を遊び尽くす拠点。温泉もグルメも、ここから思いのままに",
+   "conditions": [
+    "kinen"
+   ]
+  },
+  {
    "hotelNo": 107891,
    "name": "別府鉄輪温泉　徳の宿　ふぶ庵",
    "kana": "とくのやど　ふぶあん",
@@ -142,26 +162,6 @@
    "special": "別荘の様なお部屋に露天湯。美人湯と謳われる上質な湯と時空間。当庵は素泊まりの湯宿となっております。",
    "conditions": [
     "kashikiri-buro"
-   ]
-  },
-  {
-   "hotelNo": 202367,
-   "name": "Ｂｌｉｓｓ９　北浜",
-   "kana": "ぶりすないんきたはま",
-   "minCharge": 9334,
-   "reviewAverage": 4.8,
-   "reviewCount": 15,
-   "access": "別府駅より徒歩7分、バスどちらも7分",
-   "address1": "大分県",
-   "address2": "別府市北浜3-3-12",
-   "infoUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D202367",
-   "planUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FcHNRi%2F%3Ff_no%3D202367%26f_flg%3DPLAN",
-   "reviewUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FRmfmX%2F%3Ff_hotel_no%3D202367",
-   "thumbnail": "https://img.travel.rakuten.co.jp/HIMG/90/202367.jpg",
-   "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/202367/202367.jpg",
-   "special": "別府の魅力を遊び尽くす拠点。温泉もグルメも、ここから思いのままに",
-   "conditions": [
-    "kinen"
    ]
   },
   {
@@ -254,7 +254,7 @@
    "hotelNo": 136161,
    "name": "癒しの宿　彩葉",
    "kana": "いやしのやど　いろは",
-   "minCharge": 14300,
+   "minCharge": 13200,
    "reviewAverage": 4.67,
    "reviewCount": 323,
    "access": "別府駅よりお車で１５分",
@@ -627,7 +627,7 @@
    "hotelNo": 136033,
    "name": "別府鉄輪温泉　割烹旅館　かんな和別邸",
    "kana": "べっぷかんなわおんせん　かっぽうりょかん　かんなわべってい",
-   "minCharge": 35550,
+   "minCharge": 17127,
    "reviewAverage": 4.54,
    "reviewCount": 225,
    "access": "ＪＲ　別府駅より亀の井バスにて海地獄で降りてかんなわ交番側にくだる　",
@@ -716,7 +716,7 @@
    "hotelNo": 188238,
    "name": "別府八湯　御宿　野乃別府（ドーミーイン・御宿野乃　ホテルズグループ）",
    "kana": "べっぷはっとう　おんやどののべっぷ",
-   "minCharge": 12650,
+   "minCharge": 12075,
    "reviewAverage": 4.52,
    "reviewCount": 893,
    "access": "別府駅東口より徒歩約1分！",
@@ -834,7 +834,7 @@
    "hotelNo": 135400,
    "name": "別府鉄輪温泉　和の宿　夢月（なごみのやど　むつき）",
    "kana": "べっぷかんなわおんせん　なごみのやど　むつき",
-   "minCharge": 10100,
+   "minCharge": 9000,
    "reviewAverage": 4.49,
    "reviewCount": 811,
    "access": "大分空港からバスで約１時間　別府インターから車で３分　別府駅から車で１５分",
@@ -1017,7 +1017,7 @@
    "hotelNo": 180258,
    "name": "天然温泉　鉄輪の湯　スーパーホテル別府駅前",
    "kana": "すーぱーほてる　べっぷえきまえ　てんねんおんせん　かんなわのゆ",
-   "minCharge": 5190,
+   "minCharge": 5000,
    "reviewAverage": 4.37,
    "reviewCount": 1392,
    "access": "ＪＲ　別府駅　東口より徒歩にて約1分　/　大分空港よりバス(エアライナー)で約1時間　/　別府ICより車で15分",
@@ -1325,7 +1325,7 @@
    "hotelNo": 192915,
    "name": "ＩＳＨＩＮＯＹＡ別府／石のや別府（ＴＫＰ　Ｈｏｔｅｌｓ　＆　Ｒｅｓｏｒｔｓ）",
    "kana": "いしのやべっぷ（てぃーけーぴーほてるずあんどりぞーつ）",
-   "minCharge": 9350,
+   "minCharge": 8415,
    "reviewAverage": 4.28,
    "reviewCount": 60,
    "access": "ＪＲ九州日豊本線　『別府大学駅』より徒歩約３分",
@@ -1735,7 +1735,7 @@
    "hotelNo": 4807,
    "name": "亀の井ホテル　別府",
    "kana": "かめのいほてるべっぷ",
-   "minCharge": 4410,
+   "minCharge": 4200,
    "reviewAverage": 4.04,
    "reviewCount": 5735,
    "access": "ＪＲ別府駅下車、徒歩5分。大分自動車道別府I.Cより車で15分。",

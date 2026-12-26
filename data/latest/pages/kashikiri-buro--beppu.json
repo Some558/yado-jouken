@@ -9,7 +9,7 @@
   "label": "別府",
   "officialName": "別府・日出"
  },
- "dataAsOf": "2026-12-25",
+ "dataAsOf": "2026-12-26",
  "detection": {
   "type": "facility"
  },
@@ -22,7 +22,7 @@
    "label": "当サイト掲載施設(人気上位)数"
   },
   "minPrice": 2500,
-  "medianPrice": 10000,
+  "medianPrice": 9900,
   "reviewAvgMean": 4.4,
   "pricedCount": 34
  },
@@ -201,7 +201,7 @@
    "hotelNo": 136033,
    "name": "別府鉄輪温泉　割烹旅館　かんな和別邸",
    "kana": "べっぷかんなわおんせん　かっぽうりょかん　かんなわべってい",
-   "minCharge": 35550,
+   "minCharge": 17127,
    "reviewAverage": 4.54,
    "reviewCount": 225,
    "access": "ＪＲ　別府駅より亀の井バスにて海地獄で降りてかんなわ交番側にくだる　",
@@ -218,7 +218,7 @@
    "hotelNo": 188238,
    "name": "別府八湯　御宿　野乃別府（ドーミーイン・御宿野乃　ホテルズグループ）",
    "kana": "べっぷはっとう　おんやどののべっぷ",
-   "minCharge": 12650,
+   "minCharge": 12075,
    "reviewAverage": 4.52,
    "reviewCount": 893,
    "access": "別府駅東口より徒歩約1分！",
@@ -269,7 +269,7 @@
    "hotelNo": 135400,
    "name": "別府鉄輪温泉　和の宿　夢月（なごみのやど　むつき）",
    "kana": "べっぷかんなわおんせん　なごみのやど　むつき",
-   "minCharge": 10100,
+   "minCharge": 9000,
    "reviewAverage": 4.49,
    "reviewCount": 811,
    "access": "大分空港からバスで約１時間　別府インターから車で３分　別府駅から車で１５分",

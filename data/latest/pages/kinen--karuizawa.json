@@ -9,7 +9,7 @@
   "label": "軽井沢",
   "officialName": "軽井沢・佐久・小諸"
  },
- "dataAsOf": "2026-12-25",
+ "dataAsOf": "2026-12-26",
  "detection": {
   "type": "vacant",
   "checkinDate": "2026-12-26",
@@ -33,7 +33,7 @@
    "hotelNo": 187920,
    "name": "ふふ　軽井沢　ー陽光の風ー",
    "kana": "ふふ かるいざわ ようこうのかぜ",
-   "minCharge": 32657,
+   "minCharge": 28306,
    "reviewAverage": 4.92,
    "reviewCount": 61,
    "access": "軽井沢駅よりお車で約10分",
@@ -101,7 +101,7 @@
    "hotelNo": 187919,
    "name": "ふふ　旧軽井沢　ー静養の森ー",
    "kana": "ふふ かるいざわ せいようのもり",
-   "minCharge": 66550,
+   "minCharge": 62700,
    "reviewAverage": 4.73,
    "reviewCount": 19,
    "access": "軽井沢駅よりお車にて約5分",
@@ -112,7 +112,7 @@
    "reviewUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FRmfmX%2F%3Ff_hotel_no%3D187919",
    "thumbnail": "https://img.travel.rakuten.co.jp/HIMG/90/187919.jpg",
    "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/187919/187919.jpg",
-   "special": "木洩れ陽のあかり 静養の香り 自由閑閑な軽井沢リゾート"
+   "special": "雲場池のほとりに佇むスモールラグジュアリーリゾート。全室天然温泉と暖炉を備え、信州の美食を愉しむ"
   },
   {
    "hotelNo": 164648,
@@ -265,7 +265,7 @@
    "reviewUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FRmfmX%2F%3Ff_hotel_no%3D168201",
    "thumbnail": "https://img.travel.rakuten.co.jp/HIMG/90/168201.jpg",
    "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/168201/168201.jpg",
-   "special": "【楽天トラベルシルバーアワード2025受賞】ウィリアム・モリスの美に包まれて、ワインを愉しむ大人旅"
+   "special": "全12室のアンティークホテル。無料ワインバーで過ごす軽井沢◇楽天トラベルシルバーアワード2025受賞"
   },
   {
    "hotelNo": 188079,
@@ -305,7 +305,7 @@
    "hotelNo": 67270,
    "name": "軽井沢浅間プリンスホテル",
    "kana": "かるいざわあさまぷりんすほてる",
-   "minCharge": 12297,
+   "minCharge": 12861,
    "reviewAverage": 4.6,
    "reviewCount": 462,
    "access": "上信越道　碓氷軽井沢Ｉ.Ｃ.から5ｋｍ（約6分）/ＪＲ軽井沢駅より7km.車にて約12分・（シャトルバスあり）",

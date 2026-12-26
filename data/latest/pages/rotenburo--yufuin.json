@@ -9,7 +9,7 @@
   "label": "由布院",
   "officialName": "湯布院・湯平"
  },
- "dataAsOf": "2026-12-25",
+ "dataAsOf": "2026-12-26",
  "detection": {
   "type": "facility"
  },
@@ -21,8 +21,8 @@
    "value": 90,
    "label": "当サイト掲載施設(人気上位)数"
   },
-  "minPrice": 5600,
-  "medianPrice": 19130,
+  "minPrice": 5620,
+  "medianPrice": 18800,
   "reviewAvgMean": 4.45,
   "pricedCount": 78
  },
@@ -269,7 +269,7 @@
    "hotelNo": 56821,
    "name": "由布院温泉　癒しの里　観布亭",
    "kana": "ゆふいんおんせん　いやしのさと　かんぷてい",
-   "minCharge": 25200,
+   "minCharge": 27600,
    "reviewAverage": 4.77,
    "reviewCount": 280,
    "access": "由布院駅より車で５分／湯布院ＩＣより車で１０分",
@@ -320,7 +320,7 @@
    "hotelNo": 76377,
    "name": "由布院温泉　朝霧のみえる宿　ゆふいん花由",
    "kana": "あさぎりのみえるやど　ゆふいんはなよし",
-   "minCharge": 27280,
+   "minCharge": 26400,
    "reviewAverage": 4.74,
    "reviewCount": 1115,
    "access": "■湯布院ＩＣから車1分■由布院駅から車で７分程でございます。■無料送迎もございます（電話にて要予約）",

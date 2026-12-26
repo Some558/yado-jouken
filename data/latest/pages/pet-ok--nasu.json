@@ -9,7 +9,7 @@
   "label": "那須",
   "officialName": "那須・板室・黒磯"
  },
- "dataAsOf": "2026-12-25",
+ "dataAsOf": "2026-12-26",
  "detection": {
   "type": "facility"
  },
@@ -22,7 +22,7 @@
    "label": "当サイト掲載施設(人気上位)数"
   },
   "minPrice": 3840,
-  "medianPrice": 8600,
+  "medianPrice": 8880,
   "reviewAvgMean": 4.43,
   "pricedCount": 24
  },
@@ -184,7 +184,7 @@
    "hotelNo": 128499,
    "name": "森のコテージ　くるみの木",
    "kana": "もりのこてーじ　くるみのき",
-   "minCharge": 8400,
+   "minCharge": 9400,
    "reviewAverage": 4.5,
    "reviewCount": 243,
    "access": "黒磯駅又は那須塩原駅よりお車で50分",
@@ -269,7 +269,7 @@
    "hotelNo": 28693,
    "name": "ウェルネスの森　那須（共立リゾート）",
    "kana": "うぇるねすのもり　なす",
-   "minCharge": 11880,
+   "minCharge": 12210,
    "reviewAverage": 4.3,
    "reviewCount": 1964,
    "access": "【ＪＲ】那須塩原駅より無料送迎車有（要予約）【車】那須ICより約10分【高速バス】友愛の森下車、徒歩約10分",
@@ -303,7 +303,7 @@
    "hotelNo": 76430,
    "name": "温泉露天貸切や豪華客室露天の宿　ストリーム",
    "kana": "おんせんろてんかしきりやごうかきゃくしつろてんのやど　すとりーむ",
-   "minCharge": 8800,
+   "minCharge": 4300,
    "reviewAverage": 4.26,
    "reviewCount": 140,
    "access": "お車：東北道 那須ＩＣ－(那須街道 7km)－ファミリーマート左折400m右、バス：黒磯駅－守子坂－徒歩５分",
@@ -335,8 +335,8 @@
   },
   {
    "hotelNo": 167733,
-   "name": "ホテル森の風那須",
-   "kana": "もりのかぜなす",
+   "name": "ホテル森の風那須（２０２７年４月１日〜亀の井ホテル　那須）",
+   "kana": "ほてるもりのかぜなす（２０２７ねん４がつ１にち〜かめのいほてる　なす）",
    "minCharge": 5670,
    "reviewAverage": 4.23,
    "reviewCount": 317,

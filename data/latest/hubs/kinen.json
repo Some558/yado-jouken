@@ -3,7 +3,7 @@
   "slug": "kinen",
   "label": "禁煙ルーム"
  },
- "dataAsOf": "2026-12-25",
+ "dataAsOf": "2026-12-26",
  "areas": [
   {
    "area": {
@@ -15,7 +15,7 @@
    "matchCount": 108,
    "matchRate": 29.3,
    "minPrice": 4800,
-   "medianPrice": 12430,
+   "medianPrice": 12232,
    "reviewAvgMean": 4.32
   },
   {
@@ -27,7 +27,7 @@
    "slug": "kinen--kusatsu",
    "matchCount": 38,
    "matchRate": 24.4,
-   "minPrice": 1000,
+   "minPrice": 4782,
    "medianPrice": 11335,
    "reviewAvgMean": 4.36
   },
@@ -52,7 +52,7 @@
    },
    "slug": "kinen--beppu",
    "matchCount": 102,
-   "matchRate": 38.3,
+   "matchRate": 38.2,
    "minPrice": 2300,
    "medianPrice": 8500,
    "reviewAvgMean": 4.33
@@ -106,7 +106,7 @@
    "matchCount": 150,
    "matchRate": 42.6,
    "minPrice": 3150,
-   "medianPrice": 8325,
+   "medianPrice": 8750,
    "reviewAvgMean": 4.4
   },
   {
