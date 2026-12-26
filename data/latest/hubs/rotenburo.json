@@ -3,7 +3,7 @@
   "slug": "rotenburo",
   "label": "露天風呂"
  },
- "dataAsOf": "2026-12-26",
+ "dataAsOf": "2026-12-27",
  "areas": [
   {
    "area": {
@@ -15,7 +15,7 @@
    "matchCount": 69,
    "matchRate": 76.7,
    "minPrice": 4950,
-   "medianPrice": 14000,
+   "medianPrice": 14520,
    "reviewAvgMean": 4.38
   },
   {
@@ -54,7 +54,7 @@
    "matchCount": 60,
    "matchRate": 66.7,
    "minPrice": 2550,
-   "medianPrice": 10225,
+   "medianPrice": 9950,
    "reviewAvgMean": 4.36
   },
   {
@@ -107,7 +107,7 @@
    "matchRate": 57.8,
    "minPrice": 3150,
    "medianPrice": 10500,
-   "reviewAvgMean": 4.42
+   "reviewAvgMean": 4.43
   },
   {
    "area": {

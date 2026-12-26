@@ -3,7 +3,7 @@
   "slug": "pet-ok",
   "label": "ペット同宿可"
  },
- "dataAsOf": "2026-12-26",
+ "dataAsOf": "2026-12-27",
  "areas": [
   {
    "area": {
@@ -42,7 +42,7 @@
    "matchRate": 11.1,
    "minPrice": 5472,
    "medianPrice": 12440,
-   "reviewAvgMean": 4.35
+   "reviewAvgMean": 4.36
   },
   {
    "area": {
@@ -55,7 +55,7 @@
    "matchRate": 4.4,
    "minPrice": 1500,
    "medianPrice": 7100,
-   "reviewAvgMean": 4.07
+   "reviewAvgMean": 4.06
   },
   {
    "area": {
@@ -68,7 +68,7 @@
    "matchRate": 10.0,
    "minPrice": 10000,
    "medianPrice": 20900,
-   "reviewAvgMean": 4.47
+   "reviewAvgMean": 4.48
   },
   {
    "area": {
@@ -106,7 +106,7 @@
    "matchCount": 24,
    "matchRate": 26.7,
    "minPrice": 3840,
-   "medianPrice": 8880,
+   "medianPrice": 9100,
    "reviewAvgMean": 4.43
   },
   {
@@ -119,7 +119,7 @@
    "matchCount": 18,
    "matchRate": 20.0,
    "minPrice": 2915,
-   "medianPrice": 11100,
+   "medianPrice": 10632,
    "reviewAvgMean": 4.54
   },
   {
@@ -133,7 +133,7 @@
    "matchRate": 4.4,
    "minPrice": 5848,
    "medianPrice": 13150,
-   "reviewAvgMean": 4.39
+   "reviewAvgMean": 4.4
   }
  ]
 }
