@@ -3,7 +3,7 @@
   "slug": "rotenburo",
   "label": "露天風呂"
  },
- "dataAsOf": "2026-12-27",
+ "dataAsOf": "2026-12-28",
  "areas": [
   {
    "area": {
@@ -12,11 +12,11 @@
     "officialName": "箱根"
    },
    "slug": "rotenburo--hakone",
-   "matchCount": 69,
-   "matchRate": 76.7,
-   "minPrice": 4950,
-   "medianPrice": 14520,
-   "reviewAvgMean": 4.38
+   "matchCount": 68,
+   "matchRate": 75.6,
+   "minPrice": 4900,
+   "medianPrice": 14150,
+   "reviewAvgMean": 4.37
   },
   {
    "area": {
@@ -25,11 +25,11 @@
     "officialName": "草津温泉・白根"
    },
    "slug": "rotenburo--kusatsu",
-   "matchCount": 38,
-   "matchRate": 42.2,
+   "matchCount": 39,
+   "matchRate": 43.3,
    "minPrice": 4782,
-   "medianPrice": 11495,
-   "reviewAvgMean": 4.38
+   "medianPrice": 11550,
+   "reviewAvgMean": 4.36
   },
   {
    "area": {
@@ -38,11 +38,11 @@
     "officialName": "熱海"
    },
    "slug": "rotenburo--atami",
-   "matchCount": 66,
-   "matchRate": 73.3,
-   "minPrice": 5120,
+   "matchCount": 65,
+   "matchRate": 72.2,
+   "minPrice": 5000,
    "medianPrice": 12100,
-   "reviewAvgMean": 4.33
+   "reviewAvgMean": 4.32
   },
   {
    "area": {
@@ -64,11 +64,11 @@
     "officialName": "湯布院・湯平"
    },
    "slug": "rotenburo--yufuin",
-   "matchCount": 78,
-   "matchRate": 86.7,
+   "matchCount": 79,
+   "matchRate": 87.8,
    "minPrice": 5620,
-   "medianPrice": 18800,
-   "reviewAvgMean": 4.45
+   "medianPrice": 18150,
+   "reviewAvgMean": 4.46
   },
   {
    "area": {
@@ -103,8 +103,8 @@
     "officialName": "那須・板室・黒磯"
    },
    "slug": "rotenburo--nasu",
-   "matchCount": 52,
-   "matchRate": 57.8,
+   "matchCount": 51,
+   "matchRate": 56.7,
    "minPrice": 3150,
    "medianPrice": 10500,
    "reviewAvgMean": 4.43

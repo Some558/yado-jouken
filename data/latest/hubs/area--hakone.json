@@ -4,7 +4,7 @@
   "label": "箱根",
   "officialName": "箱根"
  },
- "dataAsOf": "2026-12-27",
+ "dataAsOf": "2026-12-28",
  "recordCount": 369,
  "conditions": [
   {
@@ -146,7 +146,7 @@
    "hotelNo": 151465,
    "name": "箱根・翠松園",
    "kana": "はこね・すいしょうえん",
-   "minCharge": 46500,
+   "minCharge": 48950,
    "reviewAverage": 4.8,
    "reviewCount": 98,
    "access": "箱根登山鉄道「小涌谷駅」より送迎（要予約）",
@@ -430,27 +430,6 @@
    ]
   },
   {
-   "hotelNo": 180298,
-   "name": "源泉かけ流しの宿　櫻休庵＜ＯＵＫＹＵＡＮ＞",
-   "kana": "げんせんかけながしのやど　おうきゅうあん",
-   "minCharge": 23800,
-   "reviewAverage": 4.57,
-   "reviewCount": 45,
-   "access": "強羅駅よりお車にて約７分　宮城野橋バス停から徒歩10分",
-   "address1": "神奈川県",
-   "address2": "足柄下郡箱根町宮城野264-2",
-   "infoUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D180298",
-   "planUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FcHNRi%2F%3Ff_no%3D180298%26f_flg%3DPLAN",
-   "reviewUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FRmfmX%2F%3Ff_hotel_no%3D180298",
-   "thumbnail": "https://img.travel.rakuten.co.jp/HIMG/90/180298.jpg",
-   "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/180298/180298.jpg",
-   "special": "８室専用露天風呂付客室！朝夕食部屋食。２０２１年６月全客室改装オープン！",
-   "conditions": [
-    "rotenburo",
-    "kashikiri-buro"
-   ]
-  },
-  {
    "hotelNo": 179644,
    "name": "箱根・強羅　佳ら久（オリックスホテルズ＆リゾーツ）",
    "kana": "はこね・ごうら　からく（おりっくすほてるず＆りぞーと）",
@@ -656,7 +635,7 @@
    "hotelNo": 147481,
    "name": "絶景の癒しの湯宿　箱根　星のあかり",
    "kana": "ぜっけいのいやしのゆやど　はこね　ほしのあかり",
-   "minCharge": 24035,
+   "minCharge": 25300,
    "reviewAverage": 4.47,
    "reviewCount": 683,
    "access": "箱根湯本駅から箱根登山バスにて約３０分、箱根カントリー入口下車（バス停からは送迎有り・要予約）",
@@ -963,7 +942,7 @@
    "hotelNo": 162753,
    "name": "箱根風雅",
    "kana": "はこねふうが",
-   "minCharge": 11000,
+   "minCharge": 9900,
    "reviewAverage": 4.41,
    "reviewCount": 1876,
    "access": "バス停「仙石高原」より徒歩約7分／小田原駅より箱根登山バスにて約50分／バスタ新宿より高速バスにて約2時間",
@@ -1092,27 +1071,6 @@
     "breakfast",
     "dinner",
     "pet-ok"
-   ]
-  },
-  {
-   "hotelNo": 1817,
-   "name": "強羅温泉　ホテルマロウド箱根",
-   "kana": "ごうらおんせん　まろうど　はこね",
-   "minCharge": 11374,
-   "reviewAverage": 4.39,
-   "reviewCount": 1102,
-   "access": "箱根登山鉄道強羅駅より車で５分(無料送迎バス有　9：00～18：00迄)",
-   "address1": "神奈川県",
-   "address2": "足柄下郡箱根町強羅1320",
-   "infoUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D1817",
-   "planUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FcHNRi%2F%3Ff_no%3D1817%26f_flg%3DPLAN",
-   "reviewUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FRmfmX%2F%3Ff_hotel_no%3D1817",
-   "thumbnail": "https://img.travel.rakuten.co.jp/HIMG/90/1817.jpg",
-   "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/1817/1817.jpg",
-   "special": "四季の彩り豊かな自然に包まれ源泉掛け流し・白濁の温泉、お食事は美食フレンチのリゾートホテル",
-   "conditions": [
-    "rotenburo",
-    "sauna"
    ]
   },
   {
@@ -1256,7 +1214,7 @@
    "hotelNo": 164532,
    "name": "仙石原　ススキの原一の湯",
    "kana": "せんごくはら　すすきのはらいちのゆ",
-   "minCharge": 15838,
+   "minCharge": 15324,
    "reviewAverage": 4.35,
    "reviewCount": 1070,
    "access": "箱根湯本駅からお車で約３０分",
@@ -1460,7 +1418,7 @@
    "hotelNo": 15250,
    "name": "ＥＮ　ＲＥＳＯＲＴ　Ｒｅ’Ｃｏｖｅ　Ｈａｋｏｎｅ（旧：リ・カーヴ箱根）",
    "kana": "えん　りぞーと　りかーヴ　はこね",
-   "minCharge": 9900,
+   "minCharge": 10000,
    "reviewAverage": 4.27,
    "reviewCount": 7333,
    "access": "☆箱根登山バス☆小田原駅もしくは箱根湯本駅より桃源台行「仙郷楼前」下車徒歩２分。桃源台方面からは「台ヶ岳」下車徒歩2分",
@@ -1533,7 +1491,7 @@
    "hotelNo": 74776,
    "name": "仙石原　品の木一の湯",
    "kana": "せんごくはら　しなのきいちのゆ",
-   "minCharge": 13678,
+   "minCharge": 13673,
    "reviewAverage": 4.23,
    "reviewCount": 904,
    "access": "品の木箱根ハイランドホテル前下車後徒歩にて１分",
@@ -1572,6 +1530,26 @@
    "special": "楽天シルバーアワード＆日本の宿2024受賞★お食事好評価♪全10室の強羅のにごり湯宿を満喫！",
    "conditions": [
     "kashikiri-buro"
+   ]
+  },
+  {
+   "hotelNo": 79302,
+   "name": "箱根強羅温泉　ホテル佳山水",
+   "kana": "はこねごうらおんせん　ほてるかさんすい",
+   "minCharge": 4900,
+   "reviewAverage": 4.2,
+   "reviewCount": 445,
+   "access": "早雲山駅、強羅駅送迎有り17時半迄（ 17時半を過ぎますとお迎えは出来ませんのでご注意下さいませ）",
+   "address1": "神奈川県",
+   "address2": "足柄下郡箱根町強羅1320-72",
+   "infoUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D79302",
+   "planUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FcHNRi%2F%3Ff_no%3D79302%26f_flg%3DPLAN",
+   "reviewUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FRmfmX%2F%3Ff_hotel_no%3D79302",
+   "thumbnail": "https://img.travel.rakuten.co.jp/HIMG/90/79302.jpg",
+   "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/79302/79302.jpg",
+   "special": "【全10室】喧騒から離れた静かな休日を／源泉掛け流し／高台の大自然に佇む隠れ家的な宿。",
+   "conditions": [
+    "rotenburo"
    ]
   },
   {
@@ -1822,7 +1800,7 @@
    "hotelNo": 158542,
    "name": "天翠茶寮",
    "kana": "てんすいさりょう",
-   "minCharge": 16500,
+   "minCharge": 14300,
    "reviewAverage": 4.09,
    "reviewCount": 550,
    "access": "強羅駅より徒歩約3分／箱根湯本駅よりお車で約25分",
@@ -2121,6 +2099,30 @@
     "rotenburo",
     "sauna",
     "pet-ok"
+   ]
+  },
+  {
+   "hotelNo": 136880,
+   "name": "強羅彩香",
+   "kana": "ごうらさいか",
+   "minCharge": 6006,
+   "reviewAverage": 3.49,
+   "reviewCount": 390,
+   "access": "ＪＲ　小田原駅又は小田急　箱根湯本駅にて箱根登山鉄道へ乗換、強羅駅下車後ケーブルカーへ乗換、公園下駅下車徒歩５分",
+   "address1": "神奈川県",
+   "address2": "足柄下郡箱根町強羅1320-304",
+   "infoUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D136880",
+   "planUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FcHNRi%2F%3Ff_no%3D136880%26f_flg%3DPLAN",
+   "reviewUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FRmfmX%2F%3Ff_hotel_no%3D136880",
+   "thumbnail": "https://img.travel.rakuten.co.jp/HIMG/90/136880.jpg",
+   "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/136880/136880.jpg",
+   "special": "観光名所「大涌谷」からの白濁の湯はまさに名湯。夜はゆっくり創作和懐石を味わえる宿。",
+   "conditions": [
+    "onsen",
+    "daiyokujo",
+    "kinen",
+    "breakfast",
+    "dinner"
    ]
   }
  ]

@@ -9,7 +9,7 @@
   "label": "箱根",
   "officialName": "箱根"
  },
- "dataAsOf": "2026-12-27",
+ "dataAsOf": "2026-12-28",
  "detection": {
   "type": "vacant",
   "checkinDate": "2027-01-02",
@@ -25,8 +25,8 @@
   },
   "minPrice": 4800,
   "medianPrice": 13200,
-  "reviewAvgMean": 4.32,
-  "pricedCount": 44
+  "reviewAvgMean": 4.3,
+  "pricedCount": 45
  },
  "hotels": [
   {
@@ -339,7 +339,7 @@
    "hotelNo": 162753,
    "name": "箱根風雅",
    "kana": "はこねふうが",
-   "minCharge": 11000,
+   "minCharge": 9900,
    "reviewAverage": 4.41,
    "reviewCount": 1876,
    "access": "バス停「仙石高原」より徒歩約7分／小田原駅より箱根登山バスにて約50分／バスタ新宿より高速バスにて約2時間",
@@ -370,5 +370,5 @@
    "special": "★今年4月オープン★ 最大8名定員 プライベートヴィラ｜全室天然温泉付き◎"
   }
  ],
- "listedMatchCount": 44
+ "listedMatchCount": 45
 }

@@ -9,7 +9,7 @@
   "label": "草津",
   "officialName": "草津温泉・白根"
  },
- "dataAsOf": "2026-12-27",
+ "dataAsOf": "2026-12-28",
  "detection": {
   "type": "vacant",
   "checkinDate": "2027-01-02",
@@ -24,9 +24,9 @@
    "label": "草津温泉・白根エリアの掲載施設数"
   },
   "minPrice": 4782,
-  "medianPrice": 10725,
+  "medianPrice": 11000,
   "reviewAvgMean": 4.35,
-  "pricedCount": 48
+  "pricedCount": 47
  },
  "hotels": [
   {
@@ -84,7 +84,7 @@
    "hotelNo": 158422,
    "name": "草津温泉宿　永田屋",
    "kana": "くさつおんせんやど　えいだや",
-   "minCharge": 12114,
+   "minCharge": 13460,
    "reviewAverage": 4.75,
    "reviewCount": 183,
    "access": "草津温泉バスターミナルよりお車にて約２分　当館目の前に駐車場あり！",
@@ -254,7 +254,7 @@
    "hotelNo": 5878,
    "name": "草津温泉　昔心の宿　金みどり",
    "kana": "くさつおんせん　しゃくしんのやど　かねみどり",
-   "minCharge": 11495,
+   "minCharge": 12100,
    "reviewAverage": 4.54,
    "reviewCount": 884,
    "access": "ＪＲ吾妻線長野原草津口駅よりバスにて２５分後、草津温泉バスターミナルから徒歩５分。　関越道渋川伊香保ＩＣより８５分",
@@ -305,7 +305,7 @@
    "hotelNo": 29510,
    "name": "草津温泉　ペンション　ベルクラント",
    "kana": "べるくらんと",
-   "minCharge": 6821,
+   "minCharge": 7180,
    "reviewAverage": 4.5,
    "reviewCount": 56,
    "access": "JR吾妻線長野原草津口下車、接続バス終点草津温泉バスターミナルから送迎がございます(要事前予約)",
@@ -322,7 +322,7 @@
    "hotelNo": 139908,
    "name": "草津温泉　湯畑草菴（そうあん）",
    "kana": "くさつおんせん　ゆばたけそうあん",
-   "minCharge": 9900,
+   "minCharge": 11000,
    "reviewAverage": 4.48,
    "reviewCount": 500,
    "access": "ＪＲ吾妻線　長野原草津口駅下車、接続ＪＲバス草津行きバスにて草津温泉下車、バスターミナルより徒歩5分※送迎なし",
@@ -353,22 +353,22 @@
    "special": "湯畑まで徒歩２分！湯畑源泉かけ流しのお湯を貸切でのんびり楽しめる素朴で昔なつかしい小さな旅館。"
   },
   {
-   "hotelNo": 130140,
-   "name": "草津温泉　前橋館",
-   "kana": "くさつおんせん　まえばしかん",
-   "minCharge": 9750,
-   "reviewAverage": 4.45,
-   "reviewCount": 89,
-   "access": "草津温泉バスターミナルから徒歩で約３分、前橋館から湯畑まで徒歩約３分。",
+   "hotelNo": 9598,
+   "name": "草津温泉　草津ナウリゾートホテル",
+   "kana": "くさつおんせん　くさつなうりぞーとほてる",
+   "minCharge": 20800,
+   "reviewAverage": 4.43,
+   "reviewCount": 3545,
+   "access": "関越道　練馬ＩＣ～渋川伊香保ＩＣ又は信越道碓井・軽井沢ICから草津温泉／ＪＲ吾妻線　長野原草津口駅よりバスで２５分",
    "address1": "群馬県",
-   "address2": "吾妻郡草津町草津289",
-   "infoUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D130140",
-   "planUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FcHNRi%2F%3Ff_no%3D130140%26f_flg%3DPLAN",
-   "reviewUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FRmfmX%2F%3Ff_hotel_no%3D130140",
-   "thumbnail": "https://img.travel.rakuten.co.jp/HIMG/90/130140.jpg",
-   "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/130140/130140.jpg",
-   "special": "上↑　これが貸切　頌徳公園隣接静かな宿湯畑３分地蔵の湯至近、湯畑源泉打たせ湯付き大浴場貸切宿前橋館"
+   "address2": "吾妻郡草津町草津白根750",
+   "infoUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D9598",
+   "planUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FcHNRi%2F%3Ff_no%3D9598%26f_flg%3DPLAN",
+   "reviewUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FRmfmX%2F%3Ff_hotel_no%3D9598",
+   "thumbnail": "https://img.travel.rakuten.co.jp/HIMG/90/9598.jpg",
+   "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/9598/9598.jpg",
+   "special": "自然豊かな森に囲まれたリゾートホテル。草津の名湯と高原ならではのアクティビティが一度に満喫できる。"
   }
  ],
- "listedMatchCount": 48
+ "listedMatchCount": 47
 }

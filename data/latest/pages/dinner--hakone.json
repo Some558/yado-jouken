@@ -9,7 +9,7 @@
   "label": "箱根",
   "officialName": "箱根"
  },
- "dataAsOf": "2026-12-27",
+ "dataAsOf": "2026-12-28",
  "detection": {
   "type": "vacant",
   "checkinDate": "2027-01-02",
@@ -24,9 +24,9 @@
    "label": "箱根エリアの掲載施設数"
   },
   "minPrice": 4800,
-  "medianPrice": 12815,
-  "reviewAvgMean": 4.3,
-  "pricedCount": 42
+  "medianPrice": 12430,
+  "reviewAvgMean": 4.28,
+  "pricedCount": 43
  },
  "hotels": [
   {
@@ -305,7 +305,7 @@
    "hotelNo": 162753,
    "name": "箱根風雅",
    "kana": "はこねふうが",
-   "minCharge": 11000,
+   "minCharge": 9900,
    "reviewAverage": 4.41,
    "reviewCount": 1876,
    "access": "バス停「仙石高原」より徒歩約7分／小田原駅より箱根登山バスにて約50分／バスタ新宿より高速バスにて約2時間",
@@ -370,5 +370,5 @@
    "special": "SNSで話題の水盤テラス＆足湯♪ 色浴衣を身にまとい、五感が喜ぶ温泉リゾートでフォトジェニックな旅を"
   }
  ],
- "listedMatchCount": 42
+ "listedMatchCount": 43
 }

@@ -9,7 +9,7 @@
   "label": "熱海",
   "officialName": "熱海"
  },
- "dataAsOf": "2026-12-27",
+ "dataAsOf": "2026-12-28",
  "detection": {
   "type": "facility"
  },
@@ -21,7 +21,7 @@
    "value": 90,
    "label": "当サイト掲載施設(人気上位)数"
   },
-  "minPrice": 5472,
+  "minPrice": 5525,
   "medianPrice": 12440,
   "reviewAvgMean": 4.36,
   "pricedCount": 10
@@ -48,7 +48,7 @@
    "hotelNo": 198040,
    "name": "エンゼルフォレスト熱海",
    "kana": "えんぜるふぉれすとあたみ",
-   "minCharge": 7410,
+   "minCharge": 7800,
    "reviewAverage": 4.71,
    "reviewCount": 140,
    "access": "熱海駅よりお車で約20分",
@@ -150,7 +150,7 @@
    "hotelNo": 176941,
    "name": "エンゼルフォレスト熱海自然郷",
    "kana": "えんぜるふぉれすとあたみしぜんきょう",
-   "minCharge": 5472,
+   "minCharge": 5760,
    "reviewAverage": 4.11,
    "reviewCount": 300,
    "access": "ＪＲ　熱海駅よりお車にて約２５分",

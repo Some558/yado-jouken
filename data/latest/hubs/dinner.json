@@ -3,7 +3,7 @@
   "slug": "dinner",
   "label": "夕食付きプラン"
  },
- "dataAsOf": "2026-12-27",
+ "dataAsOf": "2026-12-28",
  "areas": [
   {
    "area": {
@@ -15,8 +15,8 @@
    "matchCount": 62,
    "matchRate": 16.8,
    "minPrice": 4800,
-   "medianPrice": 12815,
-   "reviewAvgMean": 4.3
+   "medianPrice": 12430,
+   "reviewAvgMean": 4.28
   },
   {
    "area": {
@@ -28,7 +28,7 @@
    "matchCount": 35,
    "matchRate": 22.4,
    "minPrice": 5061,
-   "medianPrice": 11432,
+   "medianPrice": 11000,
    "reviewAvgMean": 4.32
   },
   {
@@ -41,8 +41,8 @@
    "matchCount": 50,
    "matchRate": 18.0,
    "minPrice": 2700,
-   "medianPrice": 11850,
-   "reviewAvgMean": 4.31
+   "medianPrice": 11600,
+   "reviewAvgMean": 4.29
   },
   {
    "area": {
@@ -54,7 +54,7 @@
    "matchCount": 56,
    "matchRate": 21.0,
    "minPrice": 1500,
-   "medianPrice": 8800,
+   "medianPrice": 9000,
    "reviewAvgMean": 4.31
   },
   {
@@ -67,8 +67,8 @@
    "matchCount": 52,
    "matchRate": 16.0,
    "minPrice": 5620,
-   "medianPrice": 18700,
-   "reviewAvgMean": 4.44
+   "medianPrice": 18150,
+   "reviewAvgMean": 4.43
   },
   {
    "area": {
@@ -106,7 +106,7 @@
    "matchCount": 83,
    "matchRate": 23.6,
    "minPrice": 3150,
-   "medianPrice": 9350,
+   "medianPrice": 8925,
    "reviewAvgMean": 4.41
   },
   {

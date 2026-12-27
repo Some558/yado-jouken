@@ -3,7 +3,7 @@
   "slug": "onsen",
   "label": "温泉"
  },
- "dataAsOf": "2026-12-27",
+ "dataAsOf": "2026-12-28",
  "areas": [
   {
    "area": {
@@ -15,8 +15,8 @@
    "matchCount": 68,
    "matchRate": 18.4,
    "minPrice": 4800,
-   "medianPrice": 12815,
-   "reviewAvgMean": 4.31
+   "medianPrice": 12430,
+   "reviewAvgMean": 4.3
   },
   {
    "area": {
@@ -29,7 +29,7 @@
    "matchRate": 35.9,
    "minPrice": 4782,
    "medianPrice": 11000,
-   "reviewAvgMean": 4.36
+   "reviewAvgMean": 4.35
   },
   {
    "area": {
@@ -41,8 +41,8 @@
    "matchCount": 65,
    "matchRate": 23.4,
    "minPrice": 2700,
-   "medianPrice": 11100,
-   "reviewAvgMean": 4.28
+   "medianPrice": 11000,
+   "reviewAvgMean": 4.27
   },
   {
    "area": {
@@ -54,7 +54,7 @@
    "matchCount": 78,
    "matchRate": 29.2,
    "minPrice": 1500,
-   "medianPrice": 8257,
+   "medianPrice": 8415,
    "reviewAvgMean": 4.31
   },
   {
@@ -67,7 +67,7 @@
    "matchCount": 68,
    "matchRate": 20.9,
    "minPrice": 4896,
-   "medianPrice": 15690,
+   "medianPrice": 15700,
    "reviewAvgMean": 4.42
   },
   {
@@ -132,7 +132,7 @@
    "matchCount": 35,
    "matchRate": 19.6,
    "minPrice": 3200,
-   "medianPrice": 9130,
+   "medianPrice": 9350,
    "reviewAvgMean": 4.34
   }
  ]

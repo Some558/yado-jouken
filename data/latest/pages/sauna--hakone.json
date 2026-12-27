@@ -9,22 +9,22 @@
   "label": "箱根",
   "officialName": "箱根"
  },
- "dataAsOf": "2026-12-27",
+ "dataAsOf": "2026-12-28",
  "detection": {
   "type": "facility"
  },
  "stats": {
-  "matchCount": 41,
-  "matchRate": 45.6,
+  "matchCount": 40,
+  "matchRate": 44.4,
   "denominator": {
    "type": "listed_top",
    "value": 90,
    "label": "当サイト掲載施設(人気上位)数"
   },
   "minPrice": 4950,
-  "medianPrice": 15400,
+  "medianPrice": 15250,
   "reviewAvgMean": 4.37,
-  "pricedCount": 41
+  "pricedCount": 40
  },
  "hotels": [
   {
@@ -65,7 +65,7 @@
    "hotelNo": 151465,
    "name": "箱根・翠松園",
    "kana": "はこね・すいしょうえん",
-   "minCharge": 46500,
+   "minCharge": 48950,
    "reviewAverage": 4.8,
    "reviewCount": 98,
    "access": "箱根登山鉄道「小涌谷駅」より送迎（要予約）",
@@ -303,7 +303,7 @@
    "hotelNo": 162753,
    "name": "箱根風雅",
    "kana": "はこねふうが",
-   "minCharge": 11000,
+   "minCharge": 9900,
    "reviewAverage": 4.41,
    "reviewCount": 1876,
    "access": "バス停「仙石高原」より徒歩約7分／小田原駅より箱根登山バスにて約50分／バスタ新宿より高速バスにて約2時間",
@@ -351,22 +351,22 @@
    "special": "箱根湯本駅より徒歩3分。箱根観光の拠点に最適。多彩な客室と自慢の温泉・本格料理で寛ぐ休日。"
   },
   {
-   "hotelNo": 1817,
-   "name": "強羅温泉　ホテルマロウド箱根",
-   "kana": "ごうらおんせん　まろうど　はこね",
-   "minCharge": 11374,
+   "hotelNo": 162650,
+   "name": "箱根・芦ノ湖　はなをり（オリックスホテルズ＆リゾーツ）",
+   "kana": "はこね・あしのこ　はなをり（おりっくすほてるず＆りぞーと）",
+   "minCharge": 20400,
    "reviewAverage": 4.39,
-   "reviewCount": 1102,
-   "access": "箱根登山鉄道強羅駅より車で５分(無料送迎バス有　9：00～18：00迄)",
+   "reviewCount": 1572,
+   "access": "桃源台駅より徒歩にて約2分",
    "address1": "神奈川県",
-   "address2": "足柄下郡箱根町強羅1320",
-   "infoUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D1817",
-   "planUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FcHNRi%2F%3Ff_no%3D1817%26f_flg%3DPLAN",
-   "reviewUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FRmfmX%2F%3Ff_hotel_no%3D1817",
-   "thumbnail": "https://img.travel.rakuten.co.jp/HIMG/90/1817.jpg",
-   "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/1817/1817.jpg",
-   "special": "四季の彩り豊かな自然に包まれ源泉掛け流し・白濁の温泉、お食事は美食フレンチのリゾートホテル"
+   "address2": "足柄下郡箱根町元箱根桃源台160",
+   "infoUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D162650",
+   "planUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FcHNRi%2F%3Ff_no%3D162650%26f_flg%3DPLAN",
+   "reviewUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FRmfmX%2F%3Ff_hotel_no%3D162650",
+   "thumbnail": "https://img.travel.rakuten.co.jp/HIMG/90/162650.jpg",
+   "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/162650/162650.jpg",
+   "special": "SNSで話題の水盤テラス＆足湯♪ 色浴衣を身にまとい、五感が喜ぶ温泉リゾートでフォトジェニックな旅を"
   }
  ],
- "listedMatchCount": 41
+ "listedMatchCount": 40
 }

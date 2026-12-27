@@ -9,41 +9,24 @@
   "label": "熱海",
   "officialName": "熱海"
  },
- "dataAsOf": "2026-12-27",
+ "dataAsOf": "2026-12-28",
  "detection": {
   "type": "facility"
  },
  "stats": {
-  "matchCount": 36,
-  "matchRate": 40.0,
+  "matchCount": 35,
+  "matchRate": 38.9,
   "denominator": {
    "type": "listed_top",
    "value": 90,
    "label": "当サイト掲載施設(人気上位)数"
   },
   "minPrice": 4500,
-  "medianPrice": 12306,
-  "reviewAvgMean": 4.26,
-  "pricedCount": 36
+  "medianPrice": 12100,
+  "reviewAvgMean": 4.24,
+  "pricedCount": 35
  },
  "hotels": [
-  {
-   "hotelNo": 196361,
-   "name": "ＮＩＰＰＯＮ　ＲＥＳＯＲＴ　無為自然－ＡＴＡＭＩ－",
-   "kana": "にっぽん　りぞーと　むいしぜん　あたみ",
-   "minCharge": 70000,
-   "reviewAverage": 4.92,
-   "reviewCount": 21,
-   "access": "JR熱海駅経由　JR伊東線「網代」駅下車、タクシー約10分",
-   "address1": "静岡県",
-   "address2": "熱海市網代591-38",
-   "infoUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D196361",
-   "planUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FcHNRi%2F%3Ff_no%3D196361%26f_flg%3DPLAN",
-   "reviewUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FRmfmX%2F%3Ff_hotel_no%3D196361",
-   "thumbnail": "https://img.travel.rakuten.co.jp/HIMG/90/196361.jpg",
-   "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/196361/196361.jpg",
-   "special": "森、海、静けさ。 喧騒を忘れ、あるがままの自然に、あるがままの自分と向き合う。"
-  },
   {
    "hotelNo": 198716,
    "name": "珀－ＨａＫｕ－熱海来宮　〜夜を愉しむ湯宿〜",
@@ -82,7 +65,7 @@
    "hotelNo": 198040,
    "name": "エンゼルフォレスト熱海",
    "kana": "えんぜるふぉれすとあたみ",
-   "minCharge": 7410,
+   "minCharge": 7800,
    "reviewAverage": 4.71,
    "reviewCount": 140,
    "access": "熱海駅よりお車で約20分",
@@ -150,7 +133,7 @@
    "hotelNo": 179717,
    "name": "ＩＳＨＩＮＯＹＡ熱海／石のや熱海｜ＪＡＰＡＮ　ＢＥＡＵＴＹ　ＲｅＦａ　ＲＯＯＭ",
    "kana": "いしのやあたみ｜じゃぱんびゅーてぃーりふぁるーむ",
-   "minCharge": 23760,
+   "minCharge": 26400,
    "reviewAverage": 4.6,
    "reviewCount": 350,
    "access": "ＪＲ東海道線・熱海駅より車で約10分・熱海駅より無料送迎あり",
@@ -201,7 +184,7 @@
    "hotelNo": 196679,
    "name": "ラビスタ熱海テラス（共立リゾート）",
    "kana": "らびすたあたみてらす",
-   "minCharge": 12900,
+   "minCharge": 12500,
    "reviewAverage": 4.48,
    "reviewCount": 320,
    "access": "JR熱海駅より徒歩8分",
@@ -218,7 +201,7 @@
    "hotelNo": 142952,
    "name": "ホテルグランバッハ熱海クレッシェンド",
    "kana": "ほてるぐらんばっはあたみくれっしぇんど",
-   "minCharge": 34650,
+   "minCharge": 46200,
    "reviewAverage": 4.48,
    "reviewCount": 86,
    "access": "ＪＲ熱海駅よりお車にて約１５分  タクシーで１,５００円程度　　　改装　：2024年8月1日リニューアルOPEN",
@@ -303,7 +286,7 @@
    "hotelNo": 198719,
    "name": "ヴィラージュ熱海",
    "kana": "ヴぃらーじゅあたみ",
-   "minCharge": 14193,
+   "minCharge": 15770,
    "reviewAverage": 4.28,
    "reviewCount": 188,
    "access": "【JR】東海道線「熱海駅」徒歩14分、【JR】伊東線「来宮駅」徒歩12分",
@@ -366,7 +349,24 @@
    "thumbnail": "https://img.travel.rakuten.co.jp/HIMG/90/182519.jpg",
    "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/182519/182519.jpg",
    "special": "目前に広がる圧巻の大パノラマオーシャンビュー　全客室オーシャンビュー・天然温泉露天風呂付"
+  },
+  {
+   "hotelNo": 108981,
+   "name": "熱海伊豆山温泉　ハートピア熱海",
+   "kana": "あたみいずさんおんせん　はーとぴああたみ",
+   "minCharge": 12100,
+   "reviewAverage": 4.2,
+   "reviewCount": 492,
+   "access": "熱海駅前バスロータリー⑥～⑨番乗り場　10:50～16：40の間で無料送迎バスあり（マクドナルド・ファミリーマート前）",
+   "address1": "静岡県",
+   "address2": "熱海市伊豆山717-18",
+   "infoUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D108981",
+   "planUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FcHNRi%2F%3Ff_no%3D108981%26f_flg%3DPLAN",
+   "reviewUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FRmfmX%2F%3Ff_hotel_no%3D108981",
+   "thumbnail": "https://img.travel.rakuten.co.jp/HIMG/90/108981.jpg",
+   "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/108981/108981.jpg",
+   "special": "相模灘の絶景と新鮮な海の幸を満喫！源泉2本の天然温泉など魅力満載♪"
   }
  ],
- "listedMatchCount": 36
+ "listedMatchCount": 35
 }

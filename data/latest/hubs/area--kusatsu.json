@@ -4,7 +4,7 @@
   "label": "草津",
   "officialName": "草津温泉・白根"
  },
- "dataAsOf": "2026-12-27",
+ "dataAsOf": "2026-12-28",
  "recordCount": 156,
  "conditions": [
   {
@@ -226,30 +226,6 @@
    ]
   },
   {
-   "hotelNo": 158422,
-   "name": "草津温泉宿　永田屋",
-   "kana": "くさつおんせんやど　えいだや",
-   "minCharge": 12114,
-   "reviewAverage": 4.75,
-   "reviewCount": 183,
-   "access": "草津温泉バスターミナルよりお車にて約２分　当館目の前に駐車場あり！",
-   "address1": "群馬県",
-   "address2": "吾妻郡草津町草津464-285",
-   "infoUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D158422",
-   "planUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FcHNRi%2F%3Ff_no%3D158422%26f_flg%3DPLAN",
-   "reviewUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FRmfmX%2F%3Ff_hotel_no%3D158422",
-   "thumbnail": "https://img.travel.rakuten.co.jp/HIMG/90/158422.jpg",
-   "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/158422/158422.jpg",
-   "special": "駐車場がすぐの宿で朝から駐車可、アウト後もそのまま駐車して観光OKで大変便利！全館Wi-Fi無料！",
-   "conditions": [
-    "onsen",
-    "kinen",
-    "breakfast",
-    "dinner",
-    "kashikiri-buro"
-   ]
-  },
-  {
    "hotelNo": 184611,
    "name": "うり房旅館仲通り　うら房",
    "kana": "うりぼうりょかんなかどおり　うらぼう",
@@ -266,6 +242,30 @@
    "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/184611/184611.jpg",
    "special": "草津温泉バスターミナルまで徒歩２分、湯畑まで徒歩5分。仲通りに佇む温泉宿です。",
    "conditions": [
+    "kashikiri-buro"
+   ]
+  },
+  {
+   "hotelNo": 158422,
+   "name": "草津温泉宿　永田屋",
+   "kana": "くさつおんせんやど　えいだや",
+   "minCharge": 13460,
+   "reviewAverage": 4.75,
+   "reviewCount": 183,
+   "access": "草津温泉バスターミナルよりお車にて約２分　当館目の前に駐車場あり！",
+   "address1": "群馬県",
+   "address2": "吾妻郡草津町草津464-285",
+   "infoUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D158422",
+   "planUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FcHNRi%2F%3Ff_no%3D158422%26f_flg%3DPLAN",
+   "reviewUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FRmfmX%2F%3Ff_hotel_no%3D158422",
+   "thumbnail": "https://img.travel.rakuten.co.jp/HIMG/90/158422.jpg",
+   "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/158422/158422.jpg",
+   "special": "駐車場がすぐの宿で朝から駐車可、アウト後もそのまま駐車して観光OKで大変便利！全館Wi-Fi無料！",
+   "conditions": [
+    "onsen",
+    "kinen",
+    "breakfast",
+    "dinner",
     "kashikiri-buro"
    ]
   },
@@ -707,7 +707,7 @@
    "hotelNo": 5878,
    "name": "草津温泉　昔心の宿　金みどり",
    "kana": "くさつおんせん　しゃくしんのやど　かねみどり",
-   "minCharge": 11495,
+   "minCharge": 12100,
    "reviewAverage": 4.54,
    "reviewCount": 884,
    "access": "ＪＲ吾妻線長野原草津口駅よりバスにて２５分後、草津温泉バスターミナルから徒歩５分。　関越道渋川伊香保ＩＣより８５分",
@@ -823,7 +823,7 @@
    "hotelNo": 29510,
    "name": "草津温泉　ペンション　ベルクラント",
    "kana": "べるくらんと",
-   "minCharge": 6821,
+   "minCharge": 7180,
    "reviewAverage": 4.5,
    "reviewCount": 56,
    "access": "JR吾妻線長野原草津口下車、接続バス終点草津温泉バスターミナルから送迎がございます(要事前予約)",
@@ -883,7 +883,7 @@
    "hotelNo": 139908,
    "name": "草津温泉　湯畑草菴（そうあん）",
    "kana": "くさつおんせん　ゆばたけそうあん",
-   "minCharge": 9900,
+   "minCharge": 11000,
    "reviewAverage": 4.48,
    "reviewCount": 500,
    "access": "ＪＲ吾妻線　長野原草津口駅下車、接続ＪＲバス草津行きバスにて草津温泉下車、バスターミナルより徒歩5分※送迎なし",
@@ -942,29 +942,6 @@
    ]
   },
   {
-   "hotelNo": 130140,
-   "name": "草津温泉　前橋館",
-   "kana": "くさつおんせん　まえばしかん",
-   "minCharge": 9750,
-   "reviewAverage": 4.45,
-   "reviewCount": 89,
-   "access": "草津温泉バスターミナルから徒歩で約３分、前橋館から湯畑まで徒歩約３分。",
-   "address1": "群馬県",
-   "address2": "吾妻郡草津町草津289",
-   "infoUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D130140",
-   "planUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FcHNRi%2F%3Ff_no%3D130140%26f_flg%3DPLAN",
-   "reviewUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FRmfmX%2F%3Ff_hotel_no%3D130140",
-   "thumbnail": "https://img.travel.rakuten.co.jp/HIMG/90/130140.jpg",
-   "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/130140/130140.jpg",
-   "special": "上↑　これが貸切　頌徳公園隣接静かな宿湯畑３分地蔵の湯至近、湯畑源泉打たせ湯付き大浴場貸切宿前橋館",
-   "conditions": [
-    "onsen",
-    "daiyokujo",
-    "kinen",
-    "kashikiri-buro"
-   ]
-  },
-  {
    "hotelNo": 108688,
    "name": "草津温泉　客室露天風呂と旬彩の宿　湯宿　いわふじ",
    "kana": "くさつおんせん　きゃくしつろてんぶろとしゅんさいのやど　ゆやど　いわふじ",
@@ -1015,7 +992,7 @@
    "hotelNo": 180101,
    "name": "湯川テラス",
    "kana": "ゆがわてらす",
-   "minCharge": 24435,
+   "minCharge": 27150,
    "reviewAverage": 4.43,
    "reviewCount": 38,
    "access": "JR長野原草津口下車、路線バス25分",
@@ -1595,7 +1572,7 @@
    "hotelNo": 184445,
    "name": "草津温泉　裏草津　蕩",
    "kana": "くさつおんせん　うらくさつ　とう",
-   "minCharge": 11370,
+   "minCharge": 10829,
    "reviewAverage": 4.16,
    "reviewCount": 577,
    "access": "草津温泉バスターミナルより徒歩5分、『長野原草津口駅』からバスで約28分、関越自動車道『渋川伊香保IC』より車で約90分",
@@ -1684,6 +1661,29 @@
    "conditions": []
   },
   {
+   "hotelNo": 38293,
+   "name": "草津温泉　ペンション　ブルーベル＜群馬県＞",
+   "kana": "くさつおんせん　ぶるーべる＜ぐんまけん＞",
+   "minCharge": 9900,
+   "reviewAverage": 4.13,
+   "reviewCount": 58,
+   "access": "ＪＲ長野原草津口ＪＲバス２５分草津温泉バスターミナル／関越自動車道　渋川伊香保ＩＣ下車８０分",
+   "address1": "群馬県",
+   "address2": "吾妻郡草津町464-424",
+   "infoUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D38293",
+   "planUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FcHNRi%2F%3Ff_no%3D38293%26f_flg%3DPLAN",
+   "reviewUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FRmfmX%2F%3Ff_hotel_no%3D38293",
+   "thumbnail": "https://img.travel.rakuten.co.jp/HIMG/90/38293.jpg",
+   "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/38293/38293.jpg",
+   "special": "貸しきり天然温泉、美味しい料理、猫のサスケ君",
+   "conditions": [
+    "onsen",
+    "breakfast",
+    "dinner",
+    "kashikiri-buro"
+   ]
+  },
+  {
    "hotelNo": 7128,
    "name": "草津温泉　日新館",
    "kana": "くさつおんせん　にっしんかん",
@@ -1700,28 +1700,6 @@
    "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/7128/7128.jpg",
    "special": "湯畑の湯を守り続ける草津最古の老舗宿。保養に最適。",
    "conditions": []
-  },
-  {
-   "hotelNo": 136294,
-   "name": "草津温泉　松坂屋旅館＜群馬県＞",
-   "kana": "まつざかやりょかん",
-   "minCharge": 6000,
-   "reviewAverage": 4.1,
-   "reviewCount": 64,
-   "access": "吾妻線JR長野原草津口駅から路線バスに乗り換え、終点草津バスターミナルまで約25分、下車後徒歩5分",
-   "address1": "群馬県",
-   "address2": "吾妻郡草津町178-4",
-   "infoUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D136294",
-   "planUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FcHNRi%2F%3Ff_no%3D136294%26f_flg%3DPLAN",
-   "reviewUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FRmfmX%2F%3Ff_hotel_no%3D136294",
-   "thumbnail": "https://img.travel.rakuten.co.jp/HIMG/90/136294.jpg",
-   "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/136294/136294.jpg",
-   "special": "湯畑源泉とヒノキ（檜）のお風呂。湯治滞在歓迎。湯畑源泉の貸切風呂とおふくろの味、素泊まりも大歓迎！！",
-   "conditions": [
-    "onsen",
-    "kinen",
-    "kashikiri-buro"
-   ]
   },
   {
    "hotelNo": 76810,
@@ -1857,6 +1835,29 @@
     "rotenburo",
     "sauna",
     "kashikiri-buro"
+   ]
+  },
+  {
+   "hotelNo": 184476,
+   "name": "草津セゾニエ",
+   "kana": "くさつせぞにえ",
+   "minCharge": 6006,
+   "reviewAverage": 3.92,
+   "reviewCount": 88,
+   "access": "ＪＲ　長野原草津口駅よりＪＲ関東バス草津温泉行き終点下車「草津温泉」より徒歩約16分",
+   "address1": "群馬県",
+   "address2": "吾妻郡草津町大字草津464-1",
+   "infoUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D184476",
+   "planUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FcHNRi%2F%3Ff_no%3D184476%26f_flg%3DPLAN",
+   "reviewUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FRmfmX%2F%3Ff_hotel_no%3D184476",
+   "thumbnail": "https://img.travel.rakuten.co.jp/HIMG/90/184476.jpg",
+   "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/184476/184476.jpg",
+   "special": "★草津温泉スキー場まで徒歩5分！！★万代鉱源泉掛け流しの温泉が自慢♪",
+   "conditions": [
+    "onsen",
+    "daiyokujo",
+    "kinen",
+    "rotenburo"
    ]
   },
   {

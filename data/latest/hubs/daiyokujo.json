@@ -3,7 +3,7 @@
   "slug": "daiyokujo",
   "label": "大浴場"
  },
- "dataAsOf": "2026-12-27",
+ "dataAsOf": "2026-12-28",
  "areas": [
   {
    "area": {
@@ -16,7 +16,7 @@
    "matchRate": 17.3,
    "minPrice": 4950,
    "medianPrice": 13200,
-   "reviewAvgMean": 4.29
+   "reviewAvgMean": 4.27
   },
   {
    "area": {
@@ -29,7 +29,7 @@
    "matchRate": 23.7,
    "minPrice": 4782,
    "medianPrice": 11000,
-   "reviewAvgMean": 4.32
+   "reviewAvgMean": 4.3
   },
   {
    "area": {
@@ -68,7 +68,7 @@
    "matchRate": 8.3,
    "minPrice": 8480,
    "medianPrice": 17600,
-   "reviewAvgMean": 4.41
+   "reviewAvgMean": 4.37
   },
   {
    "area": {
@@ -106,7 +106,7 @@
    "matchCount": 32,
    "matchRate": 9.1,
    "minPrice": 3150,
-   "medianPrice": 7425,
+   "medianPrice": 7325,
    "reviewAvgMean": 4.31
   },
   {

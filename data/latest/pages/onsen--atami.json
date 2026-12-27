@@ -9,7 +9,7 @@
   "label": "熱海",
   "officialName": "熱海"
  },
- "dataAsOf": "2026-12-27",
+ "dataAsOf": "2026-12-28",
  "detection": {
   "type": "vacant",
   "checkinDate": "2027-01-02",
@@ -24,9 +24,9 @@
    "label": "熱海エリアの掲載施設数"
   },
   "minPrice": 2700,
-  "medianPrice": 11100,
-  "reviewAvgMean": 4.28,
-  "pricedCount": 54
+  "medianPrice": 11000,
+  "reviewAvgMean": 4.27,
+  "pricedCount": 53
  },
  "hotels": [
   {
@@ -45,23 +45,6 @@
    "thumbnail": "https://img.travel.rakuten.co.jp/HIMG/90/199079.jpg",
    "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/199079/199079.jpg",
    "special": "2026年7月18日リニューアルオープン！全室海一望温泉露天風呂付、全8室大人の隠れ宿"
-  },
-  {
-   "hotelNo": 196361,
-   "name": "ＮＩＰＰＯＮ　ＲＥＳＯＲＴ　無為自然－ＡＴＡＭＩ－",
-   "kana": "にっぽん　りぞーと　むいしぜん　あたみ",
-   "minCharge": 70000,
-   "reviewAverage": 4.92,
-   "reviewCount": 21,
-   "access": "JR熱海駅経由　JR伊東線「網代」駅下車、タクシー約10分",
-   "address1": "静岡県",
-   "address2": "熱海市網代591-38",
-   "infoUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D196361",
-   "planUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FcHNRi%2F%3Ff_no%3D196361%26f_flg%3DPLAN",
-   "reviewUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FRmfmX%2F%3Ff_hotel_no%3D196361",
-   "thumbnail": "https://img.travel.rakuten.co.jp/HIMG/90/196361.jpg",
-   "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/196361/196361.jpg",
-   "special": "森、海、静けさ。 喧騒を忘れ、あるがままの自然に、あるがままの自分と向き合う。"
   },
   {
    "hotelNo": 198716,
@@ -152,7 +135,7 @@
    "hotelNo": 179717,
    "name": "ＩＳＨＩＮＯＹＡ熱海／石のや熱海｜ＪＡＰＡＮ　ＢＥＡＵＴＹ　ＲｅＦａ　ＲＯＯＭ",
    "kana": "いしのやあたみ｜じゃぱんびゅーてぃーりふぁるーむ",
-   "minCharge": 23760,
+   "minCharge": 26400,
    "reviewAverage": 4.6,
    "reviewCount": 350,
    "access": "ＪＲ東海道線・熱海駅より車で約10分・熱海駅より無料送迎あり",
@@ -237,7 +220,7 @@
    "hotelNo": 75291,
    "name": "熱海倶楽部　迎賓館",
    "kana": "あたみくらぶ　げいひんかん",
-   "minCharge": 36300,
+   "minCharge": 39050,
    "reviewAverage": 4.56,
    "reviewCount": 4517,
    "access": "熱海駅より車で約８分。タクシーでお越しの場合は「熱海ゴルフ倶楽部」とお伝え下さい。",
@@ -368,7 +351,24 @@
    "thumbnail": "https://img.travel.rakuten.co.jp/HIMG/90/151233.jpg",
    "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/151233/151233.jpg",
    "special": "全12室 源泉露天風呂付き客室☆ 正統派オーベルジュ"
+  },
+  {
+   "hotelNo": 32113,
+   "name": "熱海温泉　お部屋食と源泉かけ流しの宿　ホテル貫一",
+   "kana": "あたみおんせん　おへやしょくとげんせんかけながしのやど　ほてるかんいち",
+   "minCharge": 10000,
+   "reviewAverage": 4.42,
+   "reviewCount": 1893,
+   "access": "熱海駅よりタクシー（１メーター）　徒歩13分　駐車場有（1泊1,650円）",
+   "address1": "静岡県",
+   "address2": "熱海市東海岸町1-2",
+   "infoUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D32113",
+   "planUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FcHNRi%2F%3Ff_no%3D32113%26f_flg%3DPLAN",
+   "reviewUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FRmfmX%2F%3Ff_hotel_no%3D32113",
+   "thumbnail": "https://img.travel.rakuten.co.jp/HIMG/90/32113.jpg",
+   "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/32113/32113.jpg",
+   "special": "贅沢なお部屋食＆源泉かけ流し７つのお風呂で温泉ざんまい！アワード６年連続受賞★熱海駅より徒歩約15分"
   }
  ],
- "listedMatchCount": 54
+ "listedMatchCount": 53
 }
