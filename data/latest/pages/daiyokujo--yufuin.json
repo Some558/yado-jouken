@@ -9,7 +9,7 @@
   "label": "由布院",
   "officialName": "湯布院・湯平"
  },
- "dataAsOf": "2026-12-28",
+ "dataAsOf": "2026-12-29",
  "detection": {
   "type": "vacant",
   "checkinDate": "2027-01-02",
@@ -132,6 +132,23 @@
    "special": "客室温泉レストラン全てから金鱗湖を望めます。ホームページ刷新！p-toyonokuniで検索！"
   },
   {
+   "hotelNo": 14835,
+   "name": "由布院温泉　旅館光の家",
+   "kana": "ゆふいんおんせん　りょかんひかりのいえ",
+   "minCharge": 9900,
+   "reviewAverage": 4.6,
+   "reviewCount": 122,
+   "access": "由布院駅より車で５分／湯布院ＩＣから１０分",
+   "address1": "大分県",
+   "address2": "由布市湯布院町川上2490",
+   "infoUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D14835",
+   "planUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FcHNRi%2F%3Ff_no%3D14835%26f_flg%3DPLAN",
+   "reviewUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FRmfmX%2F%3Ff_hotel_no%3D14835",
+   "thumbnail": "https://img.travel.rakuten.co.jp/HIMG/90/14835.jpg",
+   "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/14835/14835.jpg",
+   "special": "由布岳の麓通りにある小さな湯宿 -盆地の傍 静かな暮らしを‐ 古道具屋、古着屋、図書室、茶室を備える"
+  },
+  {
    "hotelNo": 104780,
    "name": "由布院温泉　お宿　有楽",
    "kana": "おやど　うらく",
@@ -149,27 +166,10 @@
    "special": "由布院駅や湯の坪街道にも徒歩約５分の位置にある母屋と離れ全１０室のおもてなし宿。"
   },
   {
-   "hotelNo": 14835,
-   "name": "由布院温泉　旅館光の家",
-   "kana": "ゆふいんおんせん　りょかんひかりのいえ",
-   "minCharge": 11000,
-   "reviewAverage": 4.6,
-   "reviewCount": 122,
-   "access": "由布院駅より車で５分／湯布院ＩＣから１０分",
-   "address1": "大分県",
-   "address2": "由布市湯布院町川上2490",
-   "infoUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D14835",
-   "planUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FcHNRi%2F%3Ff_no%3D14835%26f_flg%3DPLAN",
-   "reviewUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FRmfmX%2F%3Ff_hotel_no%3D14835",
-   "thumbnail": "https://img.travel.rakuten.co.jp/HIMG/90/14835.jpg",
-   "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/14835/14835.jpg",
-   "special": "由布岳の麓通りにある小さな湯宿 -盆地の傍 静かな暮らしを‐ 古道具屋、古着屋、図書室、茶室を備える"
-  },
-  {
    "hotelNo": 38277,
    "name": "由布院温泉　旅亭　田乃倉",
    "kana": "たのくら",
-   "minCharge": 36900,
+   "minCharge": 36180,
    "reviewAverage": 4.6,
    "reviewCount": 119,
    "access": "駅よりタクシーで5分  金鱗湖徒歩２分",
@@ -203,7 +203,7 @@
    "hotelNo": 32476,
    "name": "由布院温泉　湯布院　山灯館",
    "kana": "ゆふいんおんせん　ゆふいん　さんとうかん",
-   "minCharge": 21250,
+   "minCharge": 19250,
    "reviewAverage": 4.54,
    "reviewCount": 58,
    "access": "JR　由布院駅より車で５分　徒歩で１５分　金鱗湖に近く　ショッピング湯の坪街道に便利な立地",

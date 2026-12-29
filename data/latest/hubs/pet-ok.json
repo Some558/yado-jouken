@@ -3,7 +3,7 @@
   "slug": "pet-ok",
   "label": "ペット同宿可"
  },
- "dataAsOf": "2026-12-28",
+ "dataAsOf": "2026-12-29",
  "areas": [
   {
    "area": {
@@ -40,7 +40,7 @@
    "slug": "pet-ok--atami",
    "matchCount": 10,
    "matchRate": 11.1,
-   "minPrice": 5525,
+   "minPrice": 4675,
    "medianPrice": 12440,
    "reviewAvgMean": 4.36
   },
@@ -66,7 +66,7 @@
    "slug": "pet-ok--yufuin",
    "matchCount": 9,
    "matchRate": 10.0,
-   "minPrice": 10000,
+   "minPrice": 9500,
    "medianPrice": 20900,
    "reviewAvgMean": 4.48
   },
@@ -92,7 +92,7 @@
    "slug": "pet-ok--ikaho",
    "matchCount": 6,
    "matchRate": 8.5,
-   "minPrice": 1500,
+   "minPrice": 6980,
    "medianPrice": 9975,
    "reviewAvgMean": 4.05
   },

@@ -9,7 +9,7 @@
   "label": "城崎",
   "officialName": "城崎温泉・豊岡・出石・神鍋"
  },
- "dataAsOf": "2026-12-28",
+ "dataAsOf": "2026-12-29",
  "detection": {
   "type": "facility"
  },
@@ -22,9 +22,9 @@
    "label": "当サイト掲載施設(人気上位)数"
   },
   "minPrice": 4400,
-  "medianPrice": 17000,
+  "medianPrice": 15400,
   "reviewAvgMean": 4.34,
-  "pricedCount": 26
+  "pricedCount": 25
  },
  "hotels": [
   {
@@ -184,7 +184,7 @@
    "hotelNo": 28079,
    "name": "城崎温泉　ときわ別館",
    "kana": "きのさきおんせん　ときわべっかん",
-   "minCharge": 27500,
+   "minCharge": null,
    "reviewAverage": 4.55,
    "reviewCount": 216,
    "access": "JR山陰本線「城崎温泉駅」、無料バスで5分 ／北近畿豊岡道「但馬空港IC」より国道312号線、県道3号線経由で約30分。",
@@ -196,6 +196,23 @@
    "thumbnail": "https://img.travel.rakuten.co.jp/HIMG/90/28079.jpg",
    "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/28079/28079.jpg",
    "special": "夕朝お部屋食・露天風呂付き客室で、静かに籠る休日を。ラウンジでの無料ドリンクサービス有"
+  },
+  {
+   "hotelNo": 7020,
+   "name": "日和山温泉　ホテル金波楼",
+   "kana": "きんぱろう",
+   "minCharge": 20400,
+   "reviewAverage": 4.5,
+   "reviewCount": 618,
+   "access": "城崎マリンワールド隣接（ホテル宿泊者は入場半額券付）城崎温泉駅車約10分（送迎予約制）（城崎温泉街散策バス運行）",
+   "address1": "兵庫県",
+   "address2": "豊岡市瀬戸1090",
+   "infoUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D7020",
+   "planUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FcHNRi%2F%3Ff_no%3D7020%26f_flg%3DPLAN",
+   "reviewUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FRmfmX%2F%3Ff_hotel_no%3D7020",
+   "thumbnail": "https://img.travel.rakuten.co.jp/HIMG/90/7020.jpg",
+   "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/7020/7020.jpg",
+   "special": "城崎マリンワールド徒歩１分！日本海の迫力ある大パノラマ絶景に露天風呂★城崎温泉車10分（送迎あり）"
   },
   {
    "hotelNo": 10829,
@@ -213,23 +230,6 @@
    "thumbnail": "https://img.travel.rakuten.co.jp/HIMG/90/10829.jpg",
    "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/10829/10829.jpg",
    "special": "大正モダンの伝統的な美しさと現代の快適さが融合した新しい「深山」をお楽しみください。"
-  },
-  {
-   "hotelNo": 7020,
-   "name": "日和山温泉　ホテル金波楼",
-   "kana": "きんぱろう",
-   "minCharge": 21600,
-   "reviewAverage": 4.5,
-   "reviewCount": 618,
-   "access": "城崎マリンワールド隣接（ホテル宿泊者は入場半額券付）城崎温泉駅車約10分（送迎予約制）（城崎温泉街散策バス運行）",
-   "address1": "兵庫県",
-   "address2": "豊岡市瀬戸1090",
-   "infoUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D7020",
-   "planUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FcHNRi%2F%3Ff_no%3D7020%26f_flg%3DPLAN",
-   "reviewUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FRmfmX%2F%3Ff_hotel_no%3D7020",
-   "thumbnail": "https://img.travel.rakuten.co.jp/HIMG/90/7020.jpg",
-   "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/7020/7020.jpg",
-   "special": "城崎マリンワールド徒歩１分！日本海の迫力ある大パノラマ絶景に露天風呂★城崎温泉車10分（送迎あり）"
   },
   {
    "hotelNo": 18412,
@@ -337,7 +337,7 @@
    "hotelNo": 18819,
    "name": "城崎温泉　旅館　お宿　白山",
    "kana": "きのさきおんせん　おやど　はくさん",
-   "minCharge": 23650,
+   "minCharge": 15400,
    "reviewAverage": 4.25,
    "reviewCount": 2793,
    "access": "ＪＲ城崎温泉駅より徒歩７分／  中国自動車道吉川IC～舞鶴自動車道～北近畿豊岡自動車⇒大阪池田ICより約２時間３０分",

@@ -9,7 +9,7 @@
   "label": "熱海",
   "officialName": "熱海"
  },
- "dataAsOf": "2026-12-28",
+ "dataAsOf": "2026-12-29",
  "detection": {
   "type": "facility"
  },
@@ -22,9 +22,9 @@
    "label": "当サイト掲載施設(人気上位)数"
   },
   "minPrice": 4500,
-  "medianPrice": 12100,
+  "medianPrice": 11850,
   "reviewAvgMean": 4.24,
-  "pricedCount": 35
+  "pricedCount": 34
  },
  "hotels": [
   {
@@ -82,7 +82,7 @@
    "hotelNo": 165597,
    "name": "ふふ　熱海",
    "kana": "ふふ　あたみ",
-   "minCharge": 57750,
+   "minCharge": 48400,
    "reviewAverage": 4.63,
    "reviewCount": 182,
    "access": "ＪＲ　熱海駅",
@@ -201,7 +201,7 @@
    "hotelNo": 142952,
    "name": "ホテルグランバッハ熱海クレッシェンド",
    "kana": "ほてるぐらんばっはあたみくれっしぇんど",
-   "minCharge": 46200,
+   "minCharge": 34650,
    "reviewAverage": 4.48,
    "reviewCount": 86,
    "access": "ＪＲ熱海駅よりお車にて約１５分  タクシーで１,５００円程度　　　改装　：2024年8月1日リニューアルOPEN",
@@ -235,7 +235,7 @@
    "hotelNo": 1656,
    "name": "熱海温泉　熱海後楽園ホテル",
    "kana": "あたみおんせん　あたみこうらくえんほてる",
-   "minCharge": 9790,
+   "minCharge": 11000,
    "reviewAverage": 4.43,
    "reviewCount": 3410,
    "access": "東京から新幹線で50分！熱海駅よりタクシーで約10分。送迎バス　9:40～19:00まで40分毎",
@@ -286,7 +286,7 @@
    "hotelNo": 198719,
    "name": "ヴィラージュ熱海",
    "kana": "ヴぃらーじゅあたみ",
-   "minCharge": 15770,
+   "minCharge": 14193,
    "reviewAverage": 4.28,
    "reviewCount": 188,
    "access": "【JR】東海道線「熱海駅」徒歩14分、【JR】伊東線「来宮駅」徒歩12分",
@@ -306,7 +306,7 @@
    "minCharge": 12100,
    "reviewAverage": 4.25,
    "reviewCount": 222,
-   "access": "お車：熱海駅より約20分／公共：熱海駅より七尾原循環バスで約20分",
+   "access": "JR熱海駅より車で約20分／公共：JR熱海駅より七尾原循環バスで約20分",
    "address1": "静岡県",
    "address2": "熱海市泉411-292",
    "infoUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D193293",
@@ -337,7 +337,7 @@
    "hotelNo": 182519,
    "name": "リブマックスリゾート熱海Ｏｃｅａｎ",
    "kana": "りぶまっくすりぞーとあたみおーしゃん",
-   "minCharge": 12512,
+   "minCharge": 11512,
    "reviewAverage": 4.22,
    "reviewCount": 1305,
    "access": "JR東海道本線/東海道新幹線「熱海」駅より車で約10分",

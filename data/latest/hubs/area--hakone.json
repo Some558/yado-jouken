@@ -4,7 +4,7 @@
   "label": "箱根",
   "officialName": "箱根"
  },
- "dataAsOf": "2026-12-28",
+ "dataAsOf": "2026-12-29",
  "recordCount": 369,
  "conditions": [
   {
@@ -363,7 +363,7 @@
    "hotelNo": 49387,
    "name": "オーベルジュ　箱根フォンテーヌブロー仙石亭",
    "kana": "おーべるじゅ　はこね　ふぉんてーぬぶろー　せんごくてい",
-   "minCharge": 28875,
+   "minCharge": 25300,
    "reviewAverage": 4.63,
    "reviewCount": 701,
    "access": "箱根仙石原。お車で：東名御殿場ＩＣより車で３０分。ＪＲで：小田原駅下車湖尻桃源台行バス「箱根カントリー入口」下車",
@@ -459,7 +459,7 @@
    "hotelNo": 19786,
    "name": "箱根湯本温泉　女性に優しい癒しの宿　ホテルマイユクール祥月",
    "kana": "はこねゆもとおんせん　じょせいにやさしいいやしのやど　ほてるまいゆくーるしょうげつ",
-   "minCharge": 14750,
+   "minCharge": 11500,
    "reviewAverage": 4.55,
    "reviewCount": 6832,
    "access": "箱根湯本駅下車徒歩１２分／小田原厚木道路箱根口ＩＣから2ｋｍ　箱根神社約40分／箱根ターンパイク約10分",
@@ -745,7 +745,7 @@
    "hotelNo": 149477,
    "name": "月の宿　紗ら（共立リゾート）",
    "kana": "つきのやど　さら",
-   "minCharge": 19360,
+   "minCharge": 20350,
    "reviewAverage": 4.45,
    "reviewCount": 1095,
    "access": "JR新宿駅より小田急ロマンスカーで終点箱根湯本駅下車　徒歩約10分",
@@ -968,7 +968,7 @@
    "hotelNo": 19684,
    "name": "箱根湯本温泉　ホテル　おかだ",
    "kana": "はこねゆもとおんせん　おかだ",
-   "minCharge": 11000,
+   "minCharge": 11200,
    "reviewAverage": 4.4,
    "reviewCount": 1978,
    "access": "箱根湯本駅～徒歩２０分（温泉郷共同バス有料（詳細は公式ＨＰをご参照下さい）／小田原厚木道路・箱根口～国道１号線経由１５分",
@@ -1030,7 +1030,7 @@
    "hotelNo": 195644,
    "name": "Ｒａｋｕｔｅｎ　ＳＴＡＹ　ＶＩＬＬＡ　箱根強羅",
    "kana": null,
-   "minCharge": 7360,
+   "minCharge": 7680,
    "reviewAverage": 4.39,
    "reviewCount": 158,
    "access": "箱根登山鉄道「強羅駅」より徒歩7分｜「箱根口IC」より車で約30分",
@@ -1077,7 +1077,7 @@
    "hotelNo": 162650,
    "name": "箱根・芦ノ湖　はなをり（オリックスホテルズ＆リゾーツ）",
    "kana": "はこね・あしのこ　はなをり（おりっくすほてるず＆りぞーと）",
-   "minCharge": 20400,
+   "minCharge": 19737,
    "reviewAverage": 4.39,
    "reviewCount": 1572,
    "access": "桃源台駅より徒歩にて約2分",
@@ -1214,7 +1214,7 @@
    "hotelNo": 164532,
    "name": "仙石原　ススキの原一の湯",
    "kana": "せんごくはら　すすきのはらいちのゆ",
-   "minCharge": 15324,
+   "minCharge": 15838,
    "reviewAverage": 4.35,
    "reviewCount": 1070,
    "access": "箱根湯本駅からお車で約３０分",
@@ -1418,7 +1418,7 @@
    "hotelNo": 15250,
    "name": "ＥＮ　ＲＥＳＯＲＴ　Ｒｅ’Ｃｏｖｅ　Ｈａｋｏｎｅ（旧：リ・カーヴ箱根）",
    "kana": "えん　りぞーと　りかーヴ　はこね",
-   "minCharge": 10000,
+   "minCharge": 9900,
    "reviewAverage": 4.27,
    "reviewCount": 7333,
    "access": "☆箱根登山バス☆小田原駅もしくは箱根湯本駅より桃源台行「仙郷楼前」下車徒歩２分。桃源台方面からは「台ヶ岳」下車徒歩2分",
@@ -1468,30 +1468,10 @@
    ]
   },
   {
-   "hotelNo": 29804,
-   "name": "箱根木賀温泉　ＫＫＲ箱根宮の下（国家公務員共済組合連合会宮の下保養所）",
-   "kana": "はこねきがおんせん　けーけーあーるはこねみやのした",
-   "minCharge": 13000,
-   "reviewAverage": 4.23,
-   "reviewCount": 342,
-   "access": "登山バス宮ノ下温泉登山鉄道「宮の下駅」より徒歩２０分　送迎１４時から１７時／小田原厚木道路・箱根口ＩＣ１０ｋｍ約２０分",
-   "address1": "神奈川県",
-   "address2": "足柄下郡箱根町木賀1014",
-   "infoUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D29804",
-   "planUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FcHNRi%2F%3Ff_no%3D29804%26f_flg%3DPLAN",
-   "reviewUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FRmfmX%2F%3Ff_hotel_no%3D29804",
-   "thumbnail": "https://img.travel.rakuten.co.jp/HIMG/90/29804.jpg",
-   "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/29804/29804.jpg",
-   "special": "箱根七湯の一つ木賀温泉、豊富な自家源泉かけ流しの温泉を満喫できます。",
-   "conditions": [
-    "rotenburo"
-   ]
-  },
-  {
    "hotelNo": 74776,
    "name": "仙石原　品の木一の湯",
    "kana": "せんごくはら　しなのきいちのゆ",
-   "minCharge": 13673,
+   "minCharge": 13564,
    "reviewAverage": 4.23,
    "reviewCount": 904,
    "access": "品の木箱根ハイランドホテル前下車後徒歩にて１分",
@@ -1530,6 +1510,26 @@
    "special": "楽天シルバーアワード＆日本の宿2024受賞★お食事好評価♪全10室の強羅のにごり湯宿を満喫！",
    "conditions": [
     "kashikiri-buro"
+   ]
+  },
+  {
+   "hotelNo": 29804,
+   "name": "箱根木賀温泉　ＫＫＲ箱根宮の下（国家公務員共済組合連合会宮の下保養所）",
+   "kana": "はこねきがおんせん　けーけーあーるはこねみやのした",
+   "minCharge": null,
+   "reviewAverage": 4.23,
+   "reviewCount": 342,
+   "access": "登山バス宮ノ下温泉登山鉄道「宮の下駅」より徒歩２０分　送迎１４時から１７時／小田原厚木道路・箱根口ＩＣ１０ｋｍ約２０分",
+   "address1": "神奈川県",
+   "address2": "足柄下郡箱根町木賀1014",
+   "infoUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D29804",
+   "planUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FcHNRi%2F%3Ff_no%3D29804%26f_flg%3DPLAN",
+   "reviewUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FRmfmX%2F%3Ff_hotel_no%3D29804",
+   "thumbnail": "https://img.travel.rakuten.co.jp/HIMG/90/29804.jpg",
+   "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/29804/29804.jpg",
+   "special": "箱根七湯の一つ木賀温泉、豊富な自家源泉かけ流しの温泉を満喫できます。",
+   "conditions": [
+    "rotenburo"
    ]
   },
   {
@@ -1702,27 +1702,6 @@
    ]
   },
   {
-   "hotelNo": 76832,
-   "name": "ダイヤモンド箱根ソサエティ",
-   "kana": "だいやもんどはこねそさえてぃ",
-   "minCharge": 8250,
-   "reviewAverage": 4.12,
-   "reviewCount": 185,
-   "access": "芦ノ湖畔にある箱根ロープウェイ桃源台駅・湖尻ターミナルより、お車5分（送迎あり）／箱根登山鉄道強羅駅より、お車約20分",
-   "address1": "神奈川県",
-   "address2": "足柄下郡箱根町元箱根159-146",
-   "infoUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D76832",
-   "planUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FcHNRi%2F%3Ff_no%3D76832%26f_flg%3DPLAN",
-   "reviewUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FRmfmX%2F%3Ff_hotel_no%3D76832",
-   "thumbnail": "https://img.travel.rakuten.co.jp/HIMG/90/76832.jpg",
-   "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/76832/76832.jpg",
-   "special": "会員制ホテル体験キャンペーン◆富士山と芦ノ湖を望むラウンジテラス・季節のお料理・美肌の湯でおもてなし",
-   "conditions": [
-    "rotenburo",
-    "sauna"
-   ]
-  },
-  {
    "hotelNo": 192229,
    "name": "ゆるり箱根ｗｉｔｈＤＯＧＳ",
    "kana": "ゆるりはこねうぃずどっぐず",
@@ -1745,6 +1724,27 @@
     "breakfast",
     "dinner",
     "pet-ok"
+   ]
+  },
+  {
+   "hotelNo": 76832,
+   "name": "ダイヤモンド箱根ソサエティ",
+   "kana": "だいやもんどはこねそさえてぃ",
+   "minCharge": null,
+   "reviewAverage": 4.12,
+   "reviewCount": 185,
+   "access": "芦ノ湖畔にある箱根ロープウェイ桃源台駅・湖尻ターミナルより、お車5分（送迎あり）／箱根登山鉄道強羅駅より、お車約20分",
+   "address1": "神奈川県",
+   "address2": "足柄下郡箱根町元箱根159-146",
+   "infoUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D76832",
+   "planUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FcHNRi%2F%3Ff_no%3D76832%26f_flg%3DPLAN",
+   "reviewUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FRmfmX%2F%3Ff_hotel_no%3D76832",
+   "thumbnail": "https://img.travel.rakuten.co.jp/HIMG/90/76832.jpg",
+   "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/76832/76832.jpg",
+   "special": "会員制ホテル体験キャンペーン◆富士山と芦ノ湖を望むラウンジテラス・季節のお料理・美肌の湯でおもてなし",
+   "conditions": [
+    "rotenburo",
+    "sauna"
    ]
   },
   {
@@ -1943,7 +1943,7 @@
    "hotelNo": 139460,
    "name": "箱根ヴェルデの森（旧　小涌谷温泉　ウィスタリアンライフクラブ　ヴェルデの森）",
    "kana": "はこね&#12436;ぇるでのもり",
-   "minCharge": 6330,
+   "minCharge": 6298,
    "reviewAverage": 4.02,
    "reviewCount": 506,
    "access": "箱根湯本駅からバスにて約２５分、箱根登山鉄道強羅駅より箱根小涌園無料シャトルバスにて約５分（要問い合わせ）",

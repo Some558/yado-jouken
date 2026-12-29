@@ -9,7 +9,7 @@
   "label": "那須",
   "officialName": "那須・板室・黒磯"
  },
- "dataAsOf": "2026-12-28",
+ "dataAsOf": "2026-12-29",
  "detection": {
   "type": "vacant",
   "checkinDate": "2027-01-02",
@@ -203,7 +203,7 @@
    "hotelNo": 193086,
    "name": "山のリゾートホテルエイト",
    "kana": "やまのりぞーとほてるえいと",
-   "minCharge": 18000,
+   "minCharge": 17100,
    "reviewAverage": 4.64,
    "reviewCount": 56,
    "access": "那須塩原駅より車で40分",
@@ -303,9 +303,9 @@
   },
   {
    "hotelNo": 167732,
-   "name": "ホテル四季の館那須",
-   "kana": "ほてるしきのやかたなす",
-   "minCharge": 9660,
+   "name": "ホテル四季の館那須（２０２７年４月１日〜わらや鹿泉）",
+   "kana": "ほてるしきのやかたなす（２０２７ねん４がつ１にち〜わらやろくせん）",
+   "minCharge": 11655,
    "reviewAverage": 4.54,
    "reviewCount": 93,
    "access": "【お車】東北自動車道 那須ICより10分、【電車】東北新幹線 那須塩原駅より無料送迎バスにて30分（要予約）",

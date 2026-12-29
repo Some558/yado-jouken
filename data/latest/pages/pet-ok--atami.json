@@ -9,7 +9,7 @@
   "label": "熱海",
   "officialName": "熱海"
  },
- "dataAsOf": "2026-12-28",
+ "dataAsOf": "2026-12-29",
  "detection": {
   "type": "facility"
  },
@@ -21,7 +21,7 @@
    "value": 90,
    "label": "当サイト掲載施設(人気上位)数"
   },
-  "minPrice": 5525,
+  "minPrice": 4675,
   "medianPrice": 12440,
   "reviewAvgMean": 4.36,
   "pricedCount": 10
@@ -116,7 +116,7 @@
    "hotelNo": 186096,
    "name": "Ｒａｋｕｔｅｎ　ＳＴＡＹ　熱海",
    "kana": null,
-   "minCharge": 5525,
+   "minCharge": 4675,
    "reviewAverage": 4.34,
    "reviewCount": 533,
    "access": "JR上野東京ライン 熱海駅から徒歩約20分、車約10分/路線バス「大野屋前」バス停下車徒歩1分。",
@@ -136,7 +136,7 @@
    "minCharge": 12100,
    "reviewAverage": 4.25,
    "reviewCount": 222,
-   "access": "お車：熱海駅より約20分／公共：熱海駅より七尾原循環バスで約20分",
+   "access": "JR熱海駅より車で約20分／公共：JR熱海駅より七尾原循環バスで約20分",
    "address1": "静岡県",
    "address2": "熱海市泉411-292",
    "infoUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D193293",
@@ -167,7 +167,7 @@
    "hotelNo": 167646,
    "name": "リブマックスリゾート熱海シーフロント",
    "kana": "りぶまっくすりぞーとあたみしーふろんと",
-   "minCharge": 14500,
+   "minCharge": 13500,
    "reviewAverage": 4.01,
    "reviewCount": 581,
    "access": "熱海駅よりバスで約7分／東京駅から熱海駅までこだまで約47分！",

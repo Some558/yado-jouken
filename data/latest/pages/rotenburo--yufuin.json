@@ -9,7 +9,7 @@
   "label": "由布院",
   "officialName": "湯布院・湯平"
  },
- "dataAsOf": "2026-12-28",
+ "dataAsOf": "2026-12-29",
  "detection": {
   "type": "facility"
  },
@@ -21,10 +21,10 @@
    "value": 90,
    "label": "当サイト掲載施設(人気上位)数"
   },
-  "minPrice": 5620,
-  "medianPrice": 18150,
+  "minPrice": 5600,
+  "medianPrice": 17975,
   "reviewAvgMean": 4.46,
-  "pricedCount": 79
+  "pricedCount": 78
  },
  "hotels": [
   {
@@ -65,7 +65,7 @@
    "hotelNo": 176658,
    "name": "由布院温泉　御宿　田　離宮",
    "kana": "ゆふいんおんせん　おんやど　でん　りきゅう",
-   "minCharge": 33000,
+   "minCharge": 31000,
    "reviewAverage": 4.89,
    "reviewCount": 63,
    "access": "ＪＲ　由布院駅より徒歩にて約１０分／大分自動車道　湯布院ＩＣよりお車にて約５分",
@@ -252,7 +252,7 @@
    "hotelNo": 139452,
    "name": "由布院温泉　草庵秋桜",
    "kana": "ゆふいんおんせん　そうあんこすもす",
-   "minCharge": 21205,
+   "minCharge": 26626,
    "reviewAverage": 4.78,
    "reviewCount": 255,
    "access": "大分空港より車or高速バスで約50分。福岡空港より車or高速バスで約1時間30分。由布院駅より徒歩約15分or車約5分。",

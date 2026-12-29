@@ -9,7 +9,7 @@
   "label": "伊香保",
   "officialName": "伊香保温泉・渋川"
  },
- "dataAsOf": "2026-12-28",
+ "dataAsOf": "2026-12-29",
  "detection": {
   "type": "vacant",
   "checkinDate": "2027-01-02",
@@ -23,8 +23,8 @@
    "value": 71,
    "label": "伊香保温泉・渋川エリアの掲載施設数"
   },
-  "minPrice": 1500,
-  "medianPrice": 9000,
+  "minPrice": 5500,
+  "medianPrice": 8800,
   "reviewAvgMean": 4.13,
   "pricedCount": 19
  },
@@ -129,13 +129,13 @@
    "reviewUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FRmfmX%2F%3Ff_hotel_no%3D7050",
    "thumbnail": "https://img.travel.rakuten.co.jp/HIMG/90/7050.jpg",
    "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/7050/7050.jpg",
-   "special": "5と0のつく日に使える10%OFFクーポン対象(12月)☆露天風呂付客室や貸切風呂が人気"
+   "special": "5と0のつく日に使える10%OFFクーポン対象☆露天風呂付客室や貸切風呂が人気"
   },
   {
    "hotelNo": 28606,
    "name": "伊香保温泉　福一",
    "kana": "いかほおんせん　ふくいち",
-   "minCharge": 9900,
+   "minCharge": 7700,
    "reviewAverage": 4.35,
    "reviewCount": 1765,
    "access": "渋川駅より伊香保温泉行きバス30分、終点伊香保温泉下車。新宿駅新南口発着の高速バス有※バス停から徒歩数分バス停まで送迎有",
@@ -322,7 +322,7 @@
    "hotelNo": 7517,
    "name": "伊香保温泉　ホテルいかほ銀水",
    "kana": "いかほおんせん　いかほぎんすい",
-   "minCharge": 1500,
+   "minCharge": 6980,
    "reviewAverage": 3.36,
    "reviewCount": 354,
    "access": "関越道 伊香保・渋川ＩＣより１５分。ＪＲ上越線「渋川駅」から乗り継ぎバス２０分。",

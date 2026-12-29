@@ -9,7 +9,7 @@
   "label": "城崎",
   "officialName": "城崎温泉・豊岡・出石・神鍋"
  },
- "dataAsOf": "2026-12-28",
+ "dataAsOf": "2026-12-29",
  "detection": {
   "type": "vacant",
   "checkinDate": "2027-01-02",
@@ -101,7 +101,7 @@
    "hotelNo": 165044,
    "name": "城崎温泉　花小路　彩月",
    "kana": "きのさきおんせん　はなこうじ　さいげつ",
-   "minCharge": 18700,
+   "minCharge": 16830,
    "reviewAverage": 4.59,
    "reviewCount": 245,
    "access": "ＪＲ　城崎温泉駅より徒歩にて約３分",
@@ -206,7 +206,7 @@
    "minCharge": 10920,
    "reviewAverage": 4.45,
    "reviewCount": 83,
-   "access": "JR山陰本線 竹野駅より車で5分（駅まで送迎を承ります！） /　京阪神方面より2時間半",
+   "access": "ＪＲ山陰本線 竹野駅より車で５分（無料で送迎します！）／お車は大阪・神戸から約２時間４０分、京都から約３時間２０分",
    "address1": "兵庫県",
    "address2": "豊岡市竹野町切浜621-2",
    "infoUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D19746",
@@ -214,7 +214,7 @@
    "reviewUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FRmfmX%2F%3Ff_hotel_no%3D19746",
    "thumbnail": "https://img.travel.rakuten.co.jp/HIMG/90/19746.jpg",
    "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/19746/19746.jpg",
-   "special": "ボリュームたっぷりのカニ料理にお腹も心も大満足！海辺の宿でゆったりのんびり、くつろぎのひとときを。"
+   "special": "ボリュームたっぷりのかに料理を、ご家族みんなで！海まで歩いて１分、６名さままでのお部屋もあります♪"
   },
   {
    "hotelNo": 5307,

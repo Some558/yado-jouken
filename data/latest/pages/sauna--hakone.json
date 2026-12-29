@@ -9,7 +9,7 @@
   "label": "箱根",
   "officialName": "箱根"
  },
- "dataAsOf": "2026-12-28",
+ "dataAsOf": "2026-12-29",
  "detection": {
   "type": "facility"
  },
@@ -22,9 +22,9 @@
    "label": "当サイト掲載施設(人気上位)数"
   },
   "minPrice": 4950,
-  "medianPrice": 15250,
+  "medianPrice": 15400,
   "reviewAvgMean": 4.37,
-  "pricedCount": 40
+  "pricedCount": 39
  },
  "hotels": [
   {
@@ -184,7 +184,7 @@
    "hotelNo": 19786,
    "name": "箱根湯本温泉　女性に優しい癒しの宿　ホテルマイユクール祥月",
    "kana": "はこねゆもとおんせん　じょせいにやさしいいやしのやど　ほてるまいゆくーるしょうげつ",
-   "minCharge": 14750,
+   "minCharge": 11500,
    "reviewAverage": 4.55,
    "reviewCount": 6832,
    "access": "箱根湯本駅下車徒歩１２分／小田原厚木道路箱根口ＩＣから2ｋｍ　箱根神社約40分／箱根ターンパイク約10分",
@@ -252,7 +252,7 @@
    "hotelNo": 149477,
    "name": "月の宿　紗ら（共立リゾート）",
    "kana": "つきのやど　さら",
-   "minCharge": 19360,
+   "minCharge": 20350,
    "reviewAverage": 4.45,
    "reviewCount": 1095,
    "access": "JR新宿駅より小田急ロマンスカーで終点箱根湯本駅下車　徒歩約10分",
@@ -320,7 +320,7 @@
    "hotelNo": 19684,
    "name": "箱根湯本温泉　ホテル　おかだ",
    "kana": "はこねゆもとおんせん　おかだ",
-   "minCharge": 11000,
+   "minCharge": 11200,
    "reviewAverage": 4.4,
    "reviewCount": 1978,
    "access": "箱根湯本駅～徒歩２０分（温泉郷共同バス有料（詳細は公式ＨＰをご参照下さい）／小田原厚木道路・箱根口～国道１号線経由１５分",
@@ -354,7 +354,7 @@
    "hotelNo": 162650,
    "name": "箱根・芦ノ湖　はなをり（オリックスホテルズ＆リゾーツ）",
    "kana": "はこね・あしのこ　はなをり（おりっくすほてるず＆りぞーと）",
-   "minCharge": 20400,
+   "minCharge": 19737,
    "reviewAverage": 4.39,
    "reviewCount": 1572,
    "access": "桃源台駅より徒歩にて約2分",

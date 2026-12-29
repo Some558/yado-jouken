@@ -3,7 +3,7 @@
   "slug": "onsen",
   "label": "温泉"
  },
- "dataAsOf": "2026-12-28",
+ "dataAsOf": "2026-12-29",
  "areas": [
   {
    "area": {
@@ -28,7 +28,7 @@
    "matchCount": 56,
    "matchRate": 35.9,
    "minPrice": 4782,
-   "medianPrice": 11000,
+   "medianPrice": 10914,
    "reviewAvgMean": 4.35
   },
   {
@@ -67,7 +67,7 @@
    "matchCount": 68,
    "matchRate": 20.9,
    "minPrice": 4896,
-   "medianPrice": 15700,
+   "medianPrice": 15400,
    "reviewAvgMean": 4.42
   },
   {
@@ -92,8 +92,8 @@
    "slug": "onsen--ikaho",
    "matchCount": 21,
    "matchRate": 29.6,
-   "minPrice": 1500,
-   "medianPrice": 9000,
+   "minPrice": 4220,
+   "medianPrice": 8800,
    "reviewAvgMean": 4.18
   },
   {
@@ -132,7 +132,7 @@
    "matchCount": 35,
    "matchRate": 19.6,
    "minPrice": 3200,
-   "medianPrice": 9350,
+   "medianPrice": 9130,
    "reviewAvgMean": 4.34
   }
  ]

@@ -4,7 +4,7 @@
   "label": "軽井沢",
   "officialName": "軽井沢・佐久・小諸"
  },
- "dataAsOf": "2026-12-28",
+ "dataAsOf": "2026-12-29",
  "recordCount": 284,
  "conditions": [
   {
@@ -304,7 +304,7 @@
    "hotelNo": 196141,
    "name": "グランディスタイル旧軽井沢ホテル＆リゾート",
    "kana": "ぐらんでぃすたいるきゅうかるいざわほてるあんどりぞーと",
-   "minCharge": 22935,
+   "minCharge": 20460,
    "reviewAverage": 4.71,
    "reviewCount": 246,
    "access": "軽井沢駅より車で約５分",
@@ -423,7 +423,7 @@
    "hotelNo": 136825,
    "name": "軽井沢　ホテル鹿島ノ森（オークラホテルズ＆リゾーツ）",
    "kana": "かじまのもりおーくらほてるずあんどりぞーつ",
-   "minCharge": 23800,
+   "minCharge": 22610,
    "reviewAverage": 4.64,
    "reviewCount": 305,
    "access": "お車：上信越自動車道 碓氷軽井沢ICから約20分　新幹線：JR軽井沢駅下車、タクシーで約7分　駅からの送迎はございません",
@@ -490,7 +490,7 @@
    "hotelNo": 167027,
    "name": "旧軽井沢ＫＩＫＹＯキュリオ・コレクションｂｙヒルトン",
    "kana": "きゅうかるいざわききょうきゅりおこれくしょんばいひるとん",
-   "minCharge": 21821,
+   "minCharge": 20729,
    "reviewAverage": 4.63,
    "reviewCount": 215,
    "access": "軽井沢駅より送迎車で約５分（無料送迎サービスはご宿泊者限定）／徒歩にて約１５分",
@@ -784,7 +784,7 @@
    "hotelNo": 74000,
    "name": "ホテルハーヴェスト旧軽井沢",
    "kana": "はーヴぇすときゅうかるいざわ",
-   "minCharge": 17700,
+   "minCharge": 16920,
    "reviewAverage": 4.51,
    "reviewCount": 1250,
    "access": "軽井沢駅より徒歩11分",
@@ -1004,6 +1004,28 @@
    ]
   },
   {
+   "hotelNo": 178974,
+   "name": "ＴＷＩＮ－ＬＩＮＥ　ＨＯＴＥＬ　ＫＡＲＵＩＺＡＷＡ　ＪＡＰＡＮ",
+   "kana": "ついんらいん　ほてる　かるいざわ　じゃぱん",
+   "minCharge": 9405,
+   "reviewAverage": 4.43,
+   "reviewCount": 607,
+   "access": "軽井沢駅北口よりツインラインホテルまで徒歩約7分/東京からは北陸新幹線にて約1時間20分",
+   "address1": "長野県",
+   "address2": "北佐久郡軽井沢町軽井沢1151-11",
+   "infoUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D178974",
+   "planUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FcHNRi%2F%3Ff_no%3D178974%26f_flg%3DPLAN",
+   "reviewUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FRmfmX%2F%3Ff_hotel_no%3D178974",
+   "thumbnail": "https://img.travel.rakuten.co.jp/HIMG/90/178974.jpg",
+   "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/178974/178974.jpg",
+   "special": "【楽天トラベルシルバーアワード2025受賞】フリーフロー毎日開催！話題の美顔器貸出などサービス満載",
+   "conditions": [
+    "kinen",
+    "breakfast",
+    "dinner"
+   ]
+  },
+  {
    "hotelNo": 172066,
    "name": "ＭＯＲＩＨＡＫＵ",
    "kana": "もりはく",
@@ -1022,28 +1044,6 @@
    "conditions": [
     "kinen",
     "pet-ok"
-   ]
-  },
-  {
-   "hotelNo": 178974,
-   "name": "ＴＷＩＮ－ＬＩＮＥ　ＨＯＴＥＬ　ＫＡＲＵＩＺＡＷＡ　ＪＡＰＡＮ",
-   "kana": "ついんらいん　ほてる　かるいざわ　じゃぱん",
-   "minCharge": 10450,
-   "reviewAverage": 4.43,
-   "reviewCount": 607,
-   "access": "軽井沢駅北口よりツインラインホテルまで徒歩約7分/東京からは北陸新幹線にて約1時間20分",
-   "address1": "長野県",
-   "address2": "北佐久郡軽井沢町軽井沢1151-11",
-   "infoUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D178974",
-   "planUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FcHNRi%2F%3Ff_no%3D178974%26f_flg%3DPLAN",
-   "reviewUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FRmfmX%2F%3Ff_hotel_no%3D178974",
-   "thumbnail": "https://img.travel.rakuten.co.jp/HIMG/90/178974.jpg",
-   "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/178974/178974.jpg",
-   "special": "【楽天トラベルシルバーアワード2025受賞】フリーフロー毎日開催！話題の美顔器貸出などサービス満載",
-   "conditions": [
-    "kinen",
-    "breakfast",
-    "dinner"
    ]
   },
   {
@@ -1394,7 +1394,7 @@
    "hotelNo": 178462,
    "name": "ＳＯＲＡ　ＨＯＴＥＬ　ＫＡＲＵＩＺＡＷＡ　ＯＵＴＬＥＴ",
    "kana": "そら　ほてる　かるいざわ　あうとれっと",
-   "minCharge": 6700,
+   "minCharge": 6365,
    "reviewAverage": 4.23,
    "reviewCount": 164,
    "access": "長野新幹線　軽井沢駅よりお車にて約５分",
@@ -1508,7 +1508,7 @@
    "hotelNo": 1229,
    "name": "ホテルルートイン小諸",
    "kana": "ほてるるーといんこもろ",
-   "minCharge": 7100,
+   "minCharge": null,
    "reviewAverage": 4.11,
    "reviewCount": 321,
    "access": "JR小海線　小諸駅より車で約5分/上信越自動車道　小諸ICより3.1km 車で約6分",

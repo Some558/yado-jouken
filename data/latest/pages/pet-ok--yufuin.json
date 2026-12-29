@@ -9,7 +9,7 @@
   "label": "由布院",
   "officialName": "湯布院・湯平"
  },
- "dataAsOf": "2026-12-28",
+ "dataAsOf": "2026-12-29",
  "detection": {
   "type": "facility"
  },
@@ -21,7 +21,7 @@
    "value": 90,
    "label": "当サイト掲載施設(人気上位)数"
   },
-  "minPrice": 10000,
+  "minPrice": 9500,
   "medianPrice": 20900,
   "reviewAvgMean": 4.48,
   "pricedCount": 9
@@ -167,7 +167,7 @@
    "hotelNo": 166507,
    "name": "和モダンな温泉旅館　湯布院らんぷの宿",
    "kana": "わもだんなおんせんりょかん　ゆふいんらんぷのやど",
-   "minCharge": 10000,
+   "minCharge": 9500,
    "reviewAverage": 3.91,
    "reviewCount": 155,
    "access": "由布院駅より徒歩にて約5分",

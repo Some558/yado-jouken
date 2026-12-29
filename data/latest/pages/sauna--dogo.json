@@ -9,7 +9,7 @@
   "label": "道後",
   "officialName": "松山・道後"
  },
- "dataAsOf": "2026-12-28",
+ "dataAsOf": "2026-12-29",
  "detection": {
   "type": "facility"
  },
@@ -22,9 +22,9 @@
    "label": "当サイト掲載施設(人気上位)数"
   },
   "minPrice": 3500,
-  "medianPrice": 6950,
+  "medianPrice": 6000,
   "reviewAvgMean": 4.31,
-  "pricedCount": 28
+  "pricedCount": 27
  },
  "hotels": [
   {
@@ -48,7 +48,7 @@
    "hotelNo": 11332,
    "name": "道後温泉　ふなや",
    "kana": "どうごおんせん　ふなや",
-   "minCharge": 18128,
+   "minCharge": 17600,
    "reviewAverage": 4.74,
    "reviewCount": 2106,
    "access": "道後温泉駅から徒歩3分 松山ＩＣより車で25分 ＪＲ松山駅前から市内電車で30分 空港からリムジンバスで35分",
@@ -116,7 +116,7 @@
    "hotelNo": 8384,
    "name": "道後プリンスホテル〜旬華趣湯　あったらいいな、が湧く湯宿〜",
    "kana": "どうごおんせん　どうごぷりんすほてる",
-   "minCharge": 9900,
+   "minCharge": 8910,
    "reviewAverage": 4.5,
    "reviewCount": 2380,
    "access": "【車】松山道松山ICより30分。【リムジンバス】松山空港より40分。松山観光港より45分。道後温泉駅到着後、電話で送迎有",
@@ -150,7 +150,7 @@
    "hotelNo": 183045,
    "name": "レフ松山市駅　ｂｙ　ベッセルホテルズ｜ＲＥＦ松山市駅｜サウナ付大浴場（松山市駅隣接）",
    "kana": "れふまつやましえき　ばい　べっせるほてるず",
-   "minCharge": 6030,
+   "minCharge": 5760,
    "reviewAverage": 4.49,
    "reviewCount": 1214,
    "access": "伊予鉄「松山市駅」から徒歩1分■松山空港から約24分 ■松山自動車道松山ICから車で約15分■松山港から約26分",
@@ -218,7 +218,7 @@
    "hotelNo": 15313,
    "name": "松山・道後温泉　ＫＫＲ道後ゆづき（国家公務員共済組合連合会道後保養所）",
    "kana": "けーけーあーる　どうご　ゆづき",
-   "minCharge": 7650,
+   "minCharge": null,
    "reviewAverage": 4.42,
    "reviewCount": 470,
    "access": "市電 道後温泉方面 公園前停留所／松山ICより道後方面へ 車で約20分",
@@ -252,7 +252,7 @@
    "hotelNo": 165105,
    "name": "天然温泉　石手の湯　ドーミーイン松山（ドーミーイン・御宿野乃　ホテルズグループ）",
    "kana": "てんねんおんせん　いしてのゆ　どーみーいんまつやま",
-   "minCharge": 7187,
+   "minCharge": 6562,
    "reviewAverage": 4.37,
    "reviewCount": 1584,
    "access": "伊予鉄城南線「大街道」徒歩2分／伊予鉄「松山市駅」徒歩13分／空港リムジンバス30分／松山自動車道「松山ＩＣ」より25分",

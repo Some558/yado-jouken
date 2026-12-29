@@ -9,7 +9,7 @@
   "label": "由布院",
   "officialName": "湯布院・湯平"
  },
- "dataAsOf": "2026-12-28",
+ "dataAsOf": "2026-12-29",
  "detection": {
   "type": "facility"
  },
@@ -22,9 +22,9 @@
    "label": "当サイト掲載施設(人気上位)数"
   },
   "minPrice": 4896,
-  "medianPrice": 16400,
+  "medianPrice": 16300,
   "reviewAvgMean": 4.37,
-  "pricedCount": 36
+  "pricedCount": 35
  },
  "hotels": [
   {
@@ -133,7 +133,7 @@
    "hotelNo": 139452,
    "name": "由布院温泉　草庵秋桜",
    "kana": "ゆふいんおんせん　そうあんこすもす",
-   "minCharge": 21205,
+   "minCharge": 26626,
    "reviewAverage": 4.78,
    "reviewCount": 255,
    "access": "大分空港より車or高速バスで約50分。福岡空港より車or高速バスで約1時間30分。由布院駅より徒歩約15分or車約5分。",
@@ -218,7 +218,7 @@
    "hotelNo": 20590,
    "name": "由布院温泉　湯布院　やわらぎの郷　やどや",
    "kana": "ゆふいんおんせん　ゆふいん　やわらぎのさと　やどや",
-   "minCharge": 19800,
+   "minCharge": 16500,
    "reviewAverage": 4.68,
    "reviewCount": 1035,
    "access": "ＪＲ久大線　由布院駅よりお車で5分／大分道　湯布院ICより15分",
@@ -320,7 +320,7 @@
    "hotelNo": 68226,
    "name": "湯布院温泉　御宿　由府両築",
    "kana": "おんやど　ゆふりょうちく",
-   "minCharge": 24520,
+   "minCharge": null,
    "reviewAverage": 4.5,
    "reviewCount": 218,
    "access": "■JR由布院駅から徒歩10分程、お車で3分■湯布院 ICより車で7分■湯布院の中心・湯の坪街道まで徒歩30秒",

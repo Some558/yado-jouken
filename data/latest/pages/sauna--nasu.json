@@ -9,7 +9,7 @@
   "label": "那須",
   "officialName": "那須・板室・黒磯"
  },
- "dataAsOf": "2026-12-28",
+ "dataAsOf": "2026-12-29",
  "detection": {
   "type": "facility"
  },
@@ -22,7 +22,7 @@
    "label": "当サイト掲載施設(人気上位)数"
   },
   "minPrice": 3150,
-  "medianPrice": 11500,
+  "medianPrice": 10920,
   "reviewAvgMean": 4.38,
   "pricedCount": 21
  },
@@ -65,7 +65,7 @@
    "hotelNo": 167342,
    "name": "ＴＨＥ　ＫＥＹ　ＨＩＧＨＬＡＮＤ　ＮＡＳＵ",
    "kana": "ざ　きー　はいらんど　なす",
-   "minCharge": 26400,
+   "minCharge": 25080,
    "reviewAverage": 4.66,
    "reviewCount": 579,
    "access": "車：那須I.C.より約18ｋｍ／電車：那須塩原駅から無料送迎約40分（5日前迄の事前予約制）、黒磯駅からタクシー約25分",
@@ -252,7 +252,7 @@
    "hotelNo": 167733,
    "name": "ホテル森の風那須（２０２７年４月１日〜亀の井ホテル　那須）",
    "kana": "ほてるもりのかぜなす（２０２７ねん４がつ１にち〜かめのいほてる　なす）",
-   "minCharge": 5670,
+   "minCharge": 7875,
    "reviewAverage": 4.27,
    "reviewCount": 330,
    "access": "【お車】東北自動車道 那須ICより10分、【電車】東北新幹線 那須塩原駅より送迎バスで30分（要予約）",
@@ -354,7 +354,7 @@
    "hotelNo": 184489,
    "name": "那須温泉グランピング　Ｎｅｎｎ（ネン）",
    "kana": "なすおんせんぐらんぴんぐ　ねん",
-   "minCharge": 14040,
+   "minCharge": 10920,
    "reviewAverage": 4.13,
    "reviewCount": 256,
    "access": "東北道那須ICより車で約15分／JR那須塩原駅より車で約30分／バス停「チーズガーデン前」より徒歩3分",

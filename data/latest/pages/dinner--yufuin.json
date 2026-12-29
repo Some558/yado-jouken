@@ -9,7 +9,7 @@
   "label": "由布院",
   "officialName": "湯布院・湯平"
  },
- "dataAsOf": "2026-12-28",
+ "dataAsOf": "2026-12-29",
  "detection": {
   "type": "vacant",
   "checkinDate": "2027-01-02",
@@ -23,7 +23,7 @@
    "value": 325,
    "label": "湯布院・湯平エリアの掲載施設数"
   },
-  "minPrice": 5620,
+  "minPrice": 5600,
   "medianPrice": 18150,
   "reviewAvgMean": 4.43,
   "pricedCount": 32
@@ -33,7 +33,7 @@
    "hotelNo": 176658,
    "name": "由布院温泉　御宿　田　離宮",
    "kana": "ゆふいんおんせん　おんやど　でん　りきゅう",
-   "minCharge": 33000,
+   "minCharge": 31000,
    "reviewAverage": 4.89,
    "reviewCount": 63,
    "access": "ＪＲ　由布院駅より徒歩にて約１０分／大分自動車道　湯布院ＩＣよりお車にて約５分",
@@ -237,7 +237,7 @@
    "hotelNo": 38277,
    "name": "由布院温泉　旅亭　田乃倉",
    "kana": "たのくら",
-   "minCharge": 36900,
+   "minCharge": 36180,
    "reviewAverage": 4.6,
    "reviewCount": 119,
    "access": "駅よりタクシーで5分  金鱗湖徒歩２分",
@@ -288,7 +288,7 @@
    "hotelNo": 32476,
    "name": "由布院温泉　湯布院　山灯館",
    "kana": "ゆふいんおんせん　ゆふいん　さんとうかん",
-   "minCharge": 21250,
+   "minCharge": 19250,
    "reviewAverage": 4.54,
    "reviewCount": 58,
    "access": "JR　由布院駅より車で５分　徒歩で１５分　金鱗湖に近く　ショッピング湯の坪街道に便利な立地",
@@ -305,7 +305,7 @@
    "hotelNo": 41833,
    "name": "由布院温泉　山荘　四季庵",
    "kana": "ゆふいんおんせん　さんそう　しきあん",
-   "minCharge": 14300,
+   "minCharge": 13200,
    "reviewAverage": 4.5,
    "reviewCount": 777,
    "access": "湯布院駅より車で１５分／湯布院ＩＣより車で２５分",

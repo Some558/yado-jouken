@@ -9,7 +9,7 @@
   "label": "熱海",
   "officialName": "熱海"
  },
- "dataAsOf": "2026-12-28",
+ "dataAsOf": "2026-12-29",
  "detection": {
   "type": "vacant",
   "checkinDate": "2027-01-02",
@@ -24,7 +24,7 @@
    "label": "熱海エリアの掲載施設数"
   },
   "minPrice": 2700,
-  "medianPrice": 12100,
+  "medianPrice": 11850,
   "reviewAvgMean": 4.3,
   "pricedCount": 50
  },
@@ -118,7 +118,7 @@
    "hotelNo": 165597,
    "name": "ふふ　熱海",
    "kana": "ふふ　あたみ",
-   "minCharge": 57750,
+   "minCharge": 48400,
    "reviewAverage": 4.63,
    "reviewCount": 182,
    "access": "ＪＲ　熱海駅",
@@ -339,7 +339,7 @@
    "hotelNo": 1656,
    "name": "熱海温泉　熱海後楽園ホテル",
    "kana": "あたみおんせん　あたみこうらくえんほてる",
-   "minCharge": 9790,
+   "minCharge": 11000,
    "reviewAverage": 4.43,
    "reviewCount": 3410,
    "access": "東京から新幹線で50分！熱海駅よりタクシーで約10分。送迎バス　9:40～19:00まで40分毎",

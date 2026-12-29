@@ -9,7 +9,7 @@
   "label": "那須",
   "officialName": "那須・板室・黒磯"
  },
- "dataAsOf": "2026-12-28",
+ "dataAsOf": "2026-12-29",
  "detection": {
   "type": "vacant",
   "checkinDate": "2027-01-02",
@@ -24,7 +24,7 @@
    "label": "那須・板室・黒磯エリアの掲載施設数"
   },
   "minPrice": 3150,
-  "medianPrice": 7325,
+  "medianPrice": 7600,
   "reviewAvgMean": 4.31,
   "pricedCount": 26
  },
@@ -288,7 +288,7 @@
    "hotelNo": 167733,
    "name": "ホテル森の風那須（２０２７年４月１日〜亀の井ホテル　那須）",
    "kana": "ほてるもりのかぜなす（２０２７ねん４がつ１にち〜かめのいほてる　なす）",
-   "minCharge": 5670,
+   "minCharge": 7875,
    "reviewAverage": 4.27,
    "reviewCount": 330,
    "access": "【お車】東北自動車道 那須ICより10分、【電車】東北新幹線 那須塩原駅より送迎バスで30分（要予約）",

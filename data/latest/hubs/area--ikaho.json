@@ -4,7 +4,7 @@
   "label": "伊香保",
   "officialName": "伊香保温泉・渋川"
  },
- "dataAsOf": "2026-12-28",
+ "dataAsOf": "2026-12-29",
  "recordCount": 71,
  "conditions": [
   {
@@ -500,7 +500,7 @@
    "reviewUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FRmfmX%2F%3Ff_hotel_no%3D7050",
    "thumbnail": "https://img.travel.rakuten.co.jp/HIMG/90/7050.jpg",
    "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/7050/7050.jpg",
-   "special": "5と0のつく日に使える10%OFFクーポン対象(12月)☆露天風呂付客室や貸切風呂が人気",
+   "special": "5と0のつく日に使える10%OFFクーポン対象☆露天風呂付客室や貸切風呂が人気",
    "conditions": [
     "onsen",
     "daiyokujo",
@@ -537,7 +537,7 @@
    "hotelNo": 28606,
    "name": "伊香保温泉　福一",
    "kana": "いかほおんせん　ふくいち",
-   "minCharge": 9900,
+   "minCharge": 7700,
    "reviewAverage": 4.35,
    "reviewCount": 1765,
    "access": "渋川駅より伊香保温泉行きバス30分、終点伊香保温泉下車。新宿駅新南口発着の高速バス有※バス停から徒歩数分バス停まで送迎有",
@@ -839,24 +839,6 @@
    ]
   },
   {
-   "hotelNo": 78153,
-   "name": "ホテルルートイン渋川",
-   "kana": "るーといんしぶかわ",
-   "minCharge": 6200,
-   "reviewAverage": 4.15,
-   "reviewCount": 936,
-   "access": "ＪＲ上越線　渋川駅から徒歩で約15分 　渋川伊香保インターよりお車約4分　伊香保温泉まで20分",
-   "address1": "群馬県",
-   "address2": "渋川市渋川1186-1",
-   "infoUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D78153",
-   "planUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FcHNRi%2F%3Ff_no%3D78153%26f_flg%3DPLAN",
-   "reviewUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FRmfmX%2F%3Ff_hotel_no%3D78153",
-   "thumbnail": "https://img.travel.rakuten.co.jp/HIMG/90/78153.jpg",
-   "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/78153/78153.jpg",
-   "special": "渋川伊香保インターよりお車で5分！伊香保温泉まで好アクセス！榛名湖観光もお勧め！！",
-   "conditions": []
-  },
-  {
    "hotelNo": 18861,
    "name": "一冨士ホテル",
    "kana": "いちふじほてる",
@@ -880,6 +862,24 @@
     "rotenburo",
     "pet-ok"
    ]
+  },
+  {
+   "hotelNo": 78153,
+   "name": "ホテルルートイン渋川",
+   "kana": "るーといんしぶかわ",
+   "minCharge": null,
+   "reviewAverage": 4.15,
+   "reviewCount": 936,
+   "access": "ＪＲ上越線　渋川駅から徒歩で約15分 　渋川伊香保インターよりお車約4分　伊香保温泉まで20分",
+   "address1": "群馬県",
+   "address2": "渋川市渋川1186-1",
+   "infoUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D78153",
+   "planUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FcHNRi%2F%3Ff_no%3D78153%26f_flg%3DPLAN",
+   "reviewUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FRmfmX%2F%3Ff_hotel_no%3D78153",
+   "thumbnail": "https://img.travel.rakuten.co.jp/HIMG/90/78153.jpg",
+   "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/78153/78153.jpg",
+   "special": "渋川伊香保インターよりお車で5分！伊香保温泉まで好アクセス！榛名湖観光もお勧め！！",
+   "conditions": []
   },
   {
    "hotelNo": 177613,
@@ -1188,7 +1188,7 @@
    "hotelNo": 7517,
    "name": "伊香保温泉　ホテルいかほ銀水",
    "kana": "いかほおんせん　いかほぎんすい",
-   "minCharge": 1500,
+   "minCharge": 6980,
    "reviewAverage": 3.36,
    "reviewCount": 354,
    "access": "関越道 伊香保・渋川ＩＣより１５分。ＪＲ上越線「渋川駅」から乗り継ぎバス２０分。",
