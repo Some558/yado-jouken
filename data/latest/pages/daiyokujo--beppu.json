@@ -9,7 +9,7 @@
   "label": "別府",
   "officialName": "別府・日出"
  },
- "dataAsOf": "2026-12-29",
+ "dataAsOf": "2026-12-30",
  "detection": {
   "type": "vacant",
   "checkinDate": "2027-01-02",
@@ -33,7 +33,7 @@
    "hotelNo": 41836,
    "name": "鉄輪温泉　湯けむりの里　東屋",
    "kana": "かんなわおんせん　ゆけむりのさと　あずまや",
-   "minCharge": 12900,
+   "minCharge": 11800,
    "reviewAverage": 4.71,
    "reviewCount": 574,
    "access": "別府駅より車で１５分／別府ＩＣより車で７分",
@@ -322,7 +322,7 @@
    "hotelNo": 180258,
    "name": "天然温泉　鉄輪の湯　スーパーホテル別府駅前",
    "kana": "すーぱーほてる　べっぷえきまえ　てんねんおんせん　かんなわのゆ",
-   "minCharge": 5100,
+   "minCharge": 5150,
    "reviewAverage": 4.37,
    "reviewCount": 1408,
    "access": "ＪＲ　別府駅　東口より徒歩にて約1分　/　大分空港よりバス(エアライナー)で約1時間　/　別府ICより車で15分",

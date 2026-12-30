@@ -9,7 +9,7 @@
   "label": "那須",
   "officialName": "那須・板室・黒磯"
  },
- "dataAsOf": "2026-12-29",
+ "dataAsOf": "2026-12-30",
  "detection": {
   "type": "vacant",
   "checkinDate": "2027-01-02",
@@ -23,7 +23,7 @@
    "value": 352,
    "label": "那須・板室・黒磯エリアの掲載施設数"
   },
-  "minPrice": 3150,
+  "minPrice": 3200,
   "medianPrice": 8500,
   "reviewAvgMean": 4.36,
   "pricedCount": 41

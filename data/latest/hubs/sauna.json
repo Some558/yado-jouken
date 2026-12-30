@@ -3,7 +3,7 @@
   "slug": "sauna",
   "label": "サウナ"
  },
- "dataAsOf": "2026-12-29",
+ "dataAsOf": "2026-12-30",
  "areas": [
   {
    "area": {
@@ -15,7 +15,7 @@
    "matchCount": 40,
    "matchRate": 44.4,
    "minPrice": 4950,
-   "medianPrice": 15400,
+   "medianPrice": 15250,
    "reviewAvgMean": 4.37
   },
   {
@@ -105,8 +105,8 @@
    "slug": "sauna--nasu",
    "matchCount": 21,
    "matchRate": 23.3,
-   "minPrice": 3150,
-   "medianPrice": 10920,
+   "minPrice": 3810,
+   "medianPrice": 10890,
    "reviewAvgMean": 4.38
   },
   {
@@ -132,7 +132,7 @@
    "matchCount": 28,
    "matchRate": 31.1,
    "minPrice": 3500,
-   "medianPrice": 6000,
+   "medianPrice": 6450,
    "reviewAvgMean": 4.31
   }
  ]

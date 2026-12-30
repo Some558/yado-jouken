@@ -9,7 +9,7 @@
   "label": "別府",
   "officialName": "別府・日出"
  },
- "dataAsOf": "2026-12-29",
+ "dataAsOf": "2026-12-30",
  "detection": {
   "type": "vacant",
   "checkinDate": "2027-01-02",
@@ -50,7 +50,7 @@
    "hotelNo": 41836,
    "name": "鉄輪温泉　湯けむりの里　東屋",
    "kana": "かんなわおんせん　ゆけむりのさと　あずまや",
-   "minCharge": 12900,
+   "minCharge": 11800,
    "reviewAverage": 4.71,
    "reviewCount": 574,
    "access": "別府駅より車で１５分／別府ＩＣより車で７分",
@@ -268,6 +268,23 @@
    "special": "最上階に大浴場完備、別府湾の絶景を見ながらの入浴！サウナはセルフロウリュウを完備。"
   },
   {
+   "hotelNo": 183136,
+   "name": "ＳＥＫＩＹＡ　ＲＥＳＯＲＴ　ＧＡＬＬＥＲＩＡ　ＭＩＤＯＢＡＲＵ",
+   "kana": "せきや　りぞーと　がれりあ　みどうばる",
+   "minCharge": 14917,
+   "reviewAverage": 4.52,
+   "reviewCount": 154,
+   "access": "別府駅西口（山側）よりタクシーで約15分／別府ICより約3分",
+   "address1": "大分県",
+   "address2": "別府市堀田町5番57号",
+   "infoUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D183136",
+   "planUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FcHNRi%2F%3Ff_no%3D183136%26f_flg%3DPLAN",
+   "reviewUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FRmfmX%2F%3Ff_hotel_no%3D183136",
+   "thumbnail": "https://img.travel.rakuten.co.jp/HIMG/90/183136.jpg",
+   "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/183136/183136.jpg",
+   "special": "ここにしかないアートな旅を体験するホテル／全室オーシャンビューの半露天風呂付き"
+  },
+  {
    "hotelNo": 158425,
    "name": "別府鉄輪温泉　山荘　神和苑",
    "kana": "さんそう　かんなわえん",
@@ -300,23 +317,6 @@
    "thumbnail": "https://img.travel.rakuten.co.jp/HIMG/90/30691.jpg",
    "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/30691/30691.jpg",
    "special": "2026年3月6日リニューアルオープン。オールインクルーシブラウンジを備えた「竹籠リトリート空間」"
-  },
-  {
-   "hotelNo": 183136,
-   "name": "ＳＥＫＩＹＡ　ＲＥＳＯＲＴ　ＧＡＬＬＥＲＩＡ　ＭＩＤＯＢＡＲＵ",
-   "kana": "せきや　りぞーと　がれりあ　みどうばる",
-   "minCharge": 18583,
-   "reviewAverage": 4.52,
-   "reviewCount": 154,
-   "access": "別府駅西口（山側）よりタクシーで約15分／別府ICより約3分",
-   "address1": "大分県",
-   "address2": "別府市堀田町5番57号",
-   "infoUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D183136",
-   "planUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FcHNRi%2F%3Ff_no%3D183136%26f_flg%3DPLAN",
-   "reviewUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FRmfmX%2F%3Ff_hotel_no%3D183136",
-   "thumbnail": "https://img.travel.rakuten.co.jp/HIMG/90/183136.jpg",
-   "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/183136/183136.jpg",
-   "special": "ここにしかないアートな旅を体験するホテル／全室オーシャンビューの半露天風呂付き"
   },
   {
    "hotelNo": 12700,

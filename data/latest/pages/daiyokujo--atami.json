@@ -9,7 +9,7 @@
   "label": "熱海",
   "officialName": "熱海"
  },
- "dataAsOf": "2026-12-29",
+ "dataAsOf": "2026-12-30",
  "detection": {
   "type": "vacant",
   "checkinDate": "2027-01-02",
@@ -305,7 +305,7 @@
    "hotelNo": 1970,
    "name": "源泉湯宿　大成館（ＴＡＩＳＥＩＫＡＮ）",
    "kana": "たいせいかん",
-   "minCharge": 10000,
+   "minCharge": 8130,
    "reviewAverage": 4.41,
    "reviewCount": 650,
    "access": "電車：ＪＲ熱海駅から３駅目（約１５分）〜ＪＲ伊東線・網代駅徒歩３分　／　車：熱海中心地から約１５分",
@@ -339,7 +339,7 @@
    "hotelNo": 149439,
    "name": "絶景掛け流しの宿　熱海月右衛門",
    "kana": "ぜっけいかけながしのやど　あたみつきえもん",
-   "minCharge": 16100,
+   "minCharge": 14300,
    "reviewAverage": 4.36,
    "reviewCount": 8211,
    "access": "来宮駅よりタクシーで約5分です。 熱海駅よりタクシーで約10分です",

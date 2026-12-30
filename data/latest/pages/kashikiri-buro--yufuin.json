@@ -9,7 +9,7 @@
   "label": "由布院",
   "officialName": "湯布院・湯平"
  },
- "dataAsOf": "2026-12-29",
+ "dataAsOf": "2026-12-30",
  "detection": {
   "type": "facility"
  },
@@ -22,9 +22,9 @@
    "label": "当サイト掲載施設(人気上位)数"
   },
   "minPrice": 4896,
-  "medianPrice": 16300,
+  "medianPrice": 16400,
   "reviewAvgMean": 4.37,
-  "pricedCount": 35
+  "pricedCount": 36
  },
  "hotels": [
   {
@@ -320,7 +320,7 @@
    "hotelNo": 68226,
    "name": "湯布院温泉　御宿　由府両築",
    "kana": "おんやど　ゆふりょうちく",
-   "minCharge": null,
+   "minCharge": 22350,
    "reviewAverage": 4.5,
    "reviewCount": 218,
    "access": "■JR由布院駅から徒歩10分程、お車で3分■湯布院 ICより車で7分■湯布院の中心・湯の坪街道まで徒歩30秒",

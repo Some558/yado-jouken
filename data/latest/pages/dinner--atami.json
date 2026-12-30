@@ -9,7 +9,7 @@
   "label": "熱海",
   "officialName": "熱海"
  },
- "dataAsOf": "2026-12-29",
+ "dataAsOf": "2026-12-30",
  "detection": {
   "type": "vacant",
   "checkinDate": "2027-01-02",
@@ -319,6 +319,23 @@
    "special": "全12室 源泉露天風呂付き客室☆ 正統派オーベルジュ"
   },
   {
+   "hotelNo": 1970,
+   "name": "源泉湯宿　大成館（ＴＡＩＳＥＩＫＡＮ）",
+   "kana": "たいせいかん",
+   "minCharge": 8130,
+   "reviewAverage": 4.41,
+   "reviewCount": 650,
+   "access": "電車：ＪＲ熱海駅から３駅目（約１５分）〜ＪＲ伊東線・網代駅徒歩３分　／　車：熱海中心地から約１５分",
+   "address1": "静岡県",
+   "address2": "熱海市下多賀141",
+   "infoUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D1970",
+   "planUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FcHNRi%2F%3Ff_no%3D1970%26f_flg%3DPLAN",
+   "reviewUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FRmfmX%2F%3Ff_hotel_no%3D1970",
+   "thumbnail": "https://img.travel.rakuten.co.jp/HIMG/90/1970.jpg",
+   "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/1970/1970.jpg",
+   "special": "敷地湧出のハイクオリティ天然温泉源泉かけ流し／成分熱海平均２倍"
+  },
+  {
    "hotelNo": 187532,
    "name": "ホテルブリーズベイ熱海ＡＮＮＥＸ",
    "kana": "ほてるぶりーずべいあたみあねっくす",
@@ -334,23 +351,6 @@
    "thumbnail": "https://img.travel.rakuten.co.jp/HIMG/90/187532.jpg",
    "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/187532/187532.jpg",
    "special": "熱海駅よりお車で約5分 伊豆山温泉 オーシャンビューの宿"
-  },
-  {
-   "hotelNo": 1970,
-   "name": "源泉湯宿　大成館（ＴＡＩＳＥＩＫＡＮ）",
-   "kana": "たいせいかん",
-   "minCharge": 10000,
-   "reviewAverage": 4.41,
-   "reviewCount": 650,
-   "access": "電車：ＪＲ熱海駅から３駅目（約１５分）〜ＪＲ伊東線・網代駅徒歩３分　／　車：熱海中心地から約１５分",
-   "address1": "静岡県",
-   "address2": "熱海市下多賀141",
-   "infoUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D1970",
-   "planUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FcHNRi%2F%3Ff_no%3D1970%26f_flg%3DPLAN",
-   "reviewUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FRmfmX%2F%3Ff_hotel_no%3D1970",
-   "thumbnail": "https://img.travel.rakuten.co.jp/HIMG/90/1970.jpg",
-   "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/1970/1970.jpg",
-   "special": "敷地湧出のハイクオリティ天然温泉源泉かけ流し／成分熱海平均２倍"
   },
   {
    "hotelNo": 73924,
