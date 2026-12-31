@@ -3,7 +3,7 @@
   "slug": "daiyokujo",
   "label": "大浴場"
  },
- "dataAsOf": "2026-12-30",
+ "dataAsOf": "2026-12-31",
  "areas": [
   {
    "area": {
@@ -27,7 +27,7 @@
    "slug": "daiyokujo--kusatsu",
    "matchCount": 37,
    "matchRate": 23.7,
-   "minPrice": 4782,
+   "minPrice": 3995,
    "medianPrice": 10829,
    "reviewAvgMean": 4.3
   },
@@ -54,7 +54,7 @@
    "matchCount": 56,
    "matchRate": 21.0,
    "minPrice": 2300,
-   "medianPrice": 8000,
+   "medianPrice": 7850,
    "reviewAvgMean": 4.29
   },
   {
@@ -132,7 +132,7 @@
    "matchCount": 36,
    "matchRate": 20.1,
    "minPrice": 3200,
-   "medianPrice": 7745,
+   "medianPrice": 7600,
    "reviewAvgMean": 4.31
   }
  ]

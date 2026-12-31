@@ -4,7 +4,7 @@
   "label": "軽井沢",
   "officialName": "軽井沢・佐久・小諸"
  },
- "dataAsOf": "2026-12-30",
+ "dataAsOf": "2026-12-31",
  "recordCount": 284,
  "conditions": [
   {
@@ -80,7 +80,7 @@
    "hotelNo": 192929,
    "name": "ＧＬＡＭＤＡＹ　ＳＴＹＬＥ　ＨＯＴＥＬ　ＳＵＩＴＥ　山ノ麓",
    "kana": "グランディスタイル ホテルスイート ヤマノフモト",
-   "minCharge": 48950,
+   "minCharge": 41690,
    "reviewAverage": 5.0,
    "reviewCount": 6,
    "access": "軽井沢駅よりお車で約２分、軽井沢ＩＣよりお車で約１５分",
@@ -1547,7 +1547,7 @@
    "hotelNo": 177042,
    "name": "ザ　グラン　リゾート　エレガンテ軽井沢",
    "kana": "ざ　ぐらん　りぞーと　えれがんて　かるいざわ",
-   "minCharge": 5500,
+   "minCharge": 5000,
    "reviewAverage": 4.08,
    "reviewCount": 306,
    "access": "軽井沢駅北口よりタクシーにて３分  徒歩で12分　　お車利用の場合は、軽井沢駅を目指してください。　",
@@ -1712,7 +1712,7 @@
    "hotelNo": 67463,
    "name": "東横ＩＮＮ佐久平駅浅間口",
    "kana": "とうよこいんさくだいらえきあさまぐち",
-   "minCharge": 5761,
+   "minCharge": 6195,
    "reviewAverage": 3.95,
    "reviewCount": 1080,
    "access": "ＪＲ北陸新幹線　佐久平駅から浅間口出口より徒歩１分",

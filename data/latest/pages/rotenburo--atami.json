@@ -9,7 +9,7 @@
   "label": "熱海",
   "officialName": "熱海"
  },
- "dataAsOf": "2026-12-30",
+ "dataAsOf": "2026-12-31",
  "detection": {
   "type": "facility"
  },
@@ -21,7 +21,7 @@
    "value": 90,
    "label": "当サイト掲載施設(人気上位)数"
   },
-  "minPrice": 5000,
+  "minPrice": 5120,
   "medianPrice": 11625,
   "reviewAvgMean": 4.32,
   "pricedCount": 64

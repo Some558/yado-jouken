@@ -3,7 +3,7 @@
   "slug": "rotenburo",
   "label": "露天風呂"
  },
- "dataAsOf": "2026-12-30",
+ "dataAsOf": "2026-12-31",
  "areas": [
   {
    "area": {
@@ -27,7 +27,7 @@
    "slug": "rotenburo--kusatsu",
    "matchCount": 39,
    "matchRate": 43.3,
-   "minPrice": 4782,
+   "minPrice": 3995,
    "medianPrice": 11550,
    "reviewAvgMean": 4.36
   },
@@ -40,7 +40,7 @@
    "slug": "rotenburo--atami",
    "matchCount": 65,
    "matchRate": 72.2,
-   "minPrice": 5000,
+   "minPrice": 5120,
    "medianPrice": 11625,
    "reviewAvgMean": 4.32
   },
@@ -54,7 +54,7 @@
    "matchCount": 60,
    "matchRate": 66.7,
    "minPrice": 2550,
-   "medianPrice": 9950,
+   "medianPrice": 9900,
    "reviewAvgMean": 4.36
   },
   {
@@ -67,7 +67,7 @@
    "matchCount": 79,
    "matchRate": 87.8,
    "minPrice": 5600,
-   "medianPrice": 18150,
+   "medianPrice": 17600,
    "reviewAvgMean": 4.46
   },
   {
@@ -80,7 +80,7 @@
    "matchCount": 26,
    "matchRate": 28.9,
    "minPrice": 4400,
-   "medianPrice": 15400,
+   "medianPrice": 15950,
    "reviewAvgMean": 4.34
   },
   {
@@ -106,7 +106,7 @@
    "matchCount": 51,
    "matchRate": 56.7,
    "minPrice": 3200,
-   "medianPrice": 10890,
+   "medianPrice": 10920,
    "reviewAvgMean": 4.43
   },
   {
@@ -132,7 +132,7 @@
    "matchCount": 35,
    "matchRate": 38.9,
    "minPrice": 3000,
-   "medianPrice": 8085,
+   "medianPrice": 7990,
    "reviewAvgMean": 4.35
   }
  ]

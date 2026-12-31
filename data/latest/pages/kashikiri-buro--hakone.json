@@ -9,7 +9,7 @@
   "label": "箱根",
   "officialName": "箱根"
  },
- "dataAsOf": "2026-12-30",
+ "dataAsOf": "2026-12-31",
  "detection": {
   "type": "facility"
  },
@@ -31,7 +31,7 @@
    "hotelNo": 16108,
    "name": "はつはな",
    "kana": "はつはな",
-   "minCharge": 44070,
+   "minCharge": 46330,
    "reviewAverage": 4.88,
    "reviewCount": 670,
    "access": "箱根湯本駅より箱根登山バスまたは箱根湯本温泉組合バスで約10分「はつはな前」下車、正面／箱根新道「須雲川IC」目の前",
@@ -99,7 +99,7 @@
    "hotelNo": 180299,
    "name": "源泉かけ流しの宿　櫻休庵　別亭　凛",
    "kana": "げんせんかけながしのやど　おうきゅうあん　べってい　りん",
-   "minCharge": 21800,
+   "minCharge": 19400,
    "reviewAverage": 4.72,
    "reviewCount": 80,
    "access": "強羅駅よりお車にて約7分　宮城野バス停から徒歩7分",

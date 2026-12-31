@@ -9,7 +9,7 @@
   "label": "由布院",
   "officialName": "湯布院・湯平"
  },
- "dataAsOf": "2026-12-30",
+ "dataAsOf": "2026-12-31",
  "detection": {
   "type": "vacant",
   "checkinDate": "2027-01-02",
@@ -23,7 +23,7 @@
    "value": 325,
    "label": "湯布院・湯平エリアの掲載施設数"
   },
-  "minPrice": 4896,
+  "minPrice": 4032,
   "medianPrice": 15250,
   "reviewAvgMean": 4.45,
   "pricedCount": 36

@@ -9,7 +9,7 @@
   "label": "別府",
   "officialName": "別府・日出"
  },
- "dataAsOf": "2026-12-30",
+ "dataAsOf": "2026-12-31",
  "detection": {
   "type": "facility"
  },
@@ -24,7 +24,7 @@
   "minPrice": 2500,
   "medianPrice": 9900,
   "reviewAvgMean": 4.4,
-  "pricedCount": 34
+  "pricedCount": 33
  },
  "hotels": [
   {
@@ -218,7 +218,7 @@
    "hotelNo": 188238,
    "name": "別府八湯　御宿　野乃別府（ドーミーイン・御宿野乃　ホテルズグループ）",
    "kana": "べっぷはっとう　おんやどののべっぷ",
-   "minCharge": 10500,
+   "minCharge": 11500,
    "reviewAverage": 4.52,
    "reviewCount": 908,
    "access": "別府駅東口より徒歩約1分！",
@@ -230,23 +230,6 @@
    "thumbnail": "https://img.travel.rakuten.co.jp/HIMG/90/188238.jpg",
    "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/188238/188238.jpg",
    "special": "最上階に大浴場完備、別府湾の絶景を見ながらの入浴！サウナはセルフロウリュウを完備。"
-  },
-  {
-   "hotelNo": 30691,
-   "name": "別府温泉　竹と椿のお宿　花べっぷ",
-   "kana": "たけとつばきのおやど　なはべっぷ",
-   "minCharge": 17787,
-   "reviewAverage": 4.52,
-   "reviewCount": 1287,
-   "access": "ＪＲ別府駅より徒歩６分／高速道路別府ＩＣより５．３ｋｍ",
-   "address1": "大分県",
-   "address2": "別府市上田の湯町16-50",
-   "infoUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D30691",
-   "planUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FcHNRi%2F%3Ff_no%3D30691%26f_flg%3DPLAN",
-   "reviewUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FRmfmX%2F%3Ff_hotel_no%3D30691",
-   "thumbnail": "https://img.travel.rakuten.co.jp/HIMG/90/30691.jpg",
-   "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/30691/30691.jpg",
-   "special": "2026年3月6日リニューアルオープン。オールインクルーシブラウンジを備えた「竹籠リトリート空間」"
   },
   {
    "hotelNo": 183153,
@@ -264,6 +247,23 @@
    "thumbnail": "https://img.travel.rakuten.co.jp/HIMG/90/183153.jpg",
    "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/183153/183153.jpg",
    "special": "【１日８室限定】湯けむりに佇む、関あじ・豊後牛など大分県産の食材をふんだんに使用した料理宿"
+  },
+  {
+   "hotelNo": 30691,
+   "name": "別府温泉　竹と椿のお宿　花べっぷ",
+   "kana": "たけとつばきのおやど　なはべっぷ",
+   "minCharge": null,
+   "reviewAverage": 4.52,
+   "reviewCount": 1287,
+   "access": "ＪＲ別府駅より徒歩６分／高速道路別府ＩＣより５．３ｋｍ",
+   "address1": "大分県",
+   "address2": "別府市上田の湯町16-50",
+   "infoUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D30691",
+   "planUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FcHNRi%2F%3Ff_no%3D30691%26f_flg%3DPLAN",
+   "reviewUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FRmfmX%2F%3Ff_hotel_no%3D30691",
+   "thumbnail": "https://img.travel.rakuten.co.jp/HIMG/90/30691.jpg",
+   "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/30691/30691.jpg",
+   "special": "2026年3月6日リニューアルオープン。オールインクルーシブラウンジを備えた「竹籠リトリート空間」"
   },
   {
    "hotelNo": 135400,

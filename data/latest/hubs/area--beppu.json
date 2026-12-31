@@ -4,7 +4,7 @@
   "label": "別府",
   "officialName": "別府・日出"
  },
- "dataAsOf": "2026-12-30",
+ "dataAsOf": "2026-12-31",
  "recordCount": 267,
  "conditions": [
   {
@@ -362,7 +362,7 @@
    "hotelNo": 184774,
    "name": "ととのいの宿　春燈庵",
    "kana": "ととのいのやど　しゅんとうあん",
-   "minCharge": 11590,
+   "minCharge": 9000,
    "reviewAverage": 4.62,
    "reviewCount": 110,
    "access": "別府ICよりお車で5分 扇山町バス停より徒歩４分 自衛隊前バス停より徒歩10分 別府駅→車で13分 大分空港→車で45分",
@@ -586,7 +586,7 @@
    "hotelNo": 166919,
    "name": "日本旅館　器　別府鉄輪",
    "kana": "にほんりょかん　うつわ　べっぷかんなわ",
-   "minCharge": 9350,
+   "minCharge": 9900,
    "reviewAverage": 4.55,
    "reviewCount": 346,
    "access": "鉄輪バスターミナルより徒歩5分・別府ICより車で10分・別府駅より車で15分・大分空港より車で50分",
@@ -728,7 +728,7 @@
    "hotelNo": 188238,
    "name": "別府八湯　御宿　野乃別府（ドーミーイン・御宿野乃　ホテルズグループ）",
    "kana": "べっぷはっとう　おんやどののべっぷ",
-   "minCharge": 10500,
+   "minCharge": 11500,
    "reviewAverage": 4.52,
    "reviewCount": 908,
    "access": "別府駅東口より徒歩約1分！",
@@ -801,10 +801,31 @@
    ]
   },
   {
+   "hotelNo": 183153,
+   "name": "鉄輪温泉　八葉",
+   "kana": "かんなわおんせん　はちよう",
+   "minCharge": 20900,
+   "reviewAverage": 4.52,
+   "reviewCount": 82,
+   "access": "別府駅から車で約15分、別府ICから車で約10分",
+   "address1": "大分県",
+   "address2": "別府市鉄輪上5組",
+   "infoUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D183153",
+   "planUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FcHNRi%2F%3Ff_no%3D183153%26f_flg%3DPLAN",
+   "reviewUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FRmfmX%2F%3Ff_hotel_no%3D183153",
+   "thumbnail": "https://img.travel.rakuten.co.jp/HIMG/90/183153.jpg",
+   "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/183153/183153.jpg",
+   "special": "【１日８室限定】湯けむりに佇む、関あじ・豊後牛など大分県産の食材をふんだんに使用した料理宿",
+   "conditions": [
+    "rotenburo",
+    "kashikiri-buro"
+   ]
+  },
+  {
    "hotelNo": 30691,
    "name": "別府温泉　竹と椿のお宿　花べっぷ",
    "kana": "たけとつばきのおやど　なはべっぷ",
-   "minCharge": 17787,
+   "minCharge": null,
    "reviewAverage": 4.52,
    "reviewCount": 1287,
    "access": "ＪＲ別府駅より徒歩６分／高速道路別府ＩＣより５．３ｋｍ",
@@ -822,27 +843,6 @@
     "kinen",
     "breakfast",
     "dinner",
-    "rotenburo",
-    "kashikiri-buro"
-   ]
-  },
-  {
-   "hotelNo": 183153,
-   "name": "鉄輪温泉　八葉",
-   "kana": "かんなわおんせん　はちよう",
-   "minCharge": 20900,
-   "reviewAverage": 4.52,
-   "reviewCount": 82,
-   "access": "別府駅から車で約15分、別府ICから車で約10分",
-   "address1": "大分県",
-   "address2": "別府市鉄輪上5組",
-   "infoUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D183153",
-   "planUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FcHNRi%2F%3Ff_no%3D183153%26f_flg%3DPLAN",
-   "reviewUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FRmfmX%2F%3Ff_hotel_no%3D183153",
-   "thumbnail": "https://img.travel.rakuten.co.jp/HIMG/90/183153.jpg",
-   "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/183153/183153.jpg",
-   "special": "【１日８室限定】湯けむりに佇む、関あじ・豊後牛など大分県産の食材をふんだんに使用した料理宿",
-   "conditions": [
     "rotenburo",
     "kashikiri-buro"
    ]
@@ -1456,7 +1456,7 @@
    "hotelNo": 8950,
    "name": "グランドメルキュール別府湾リゾート＆スパ",
    "kana": "ぐらんどめるきゅーるべっぷわんりぞーとあんどすぱ",
-   "minCharge": 6115,
+   "minCharge": 6277,
    "reviewAverage": 4.2,
    "reviewCount": 3724,
    "access": "東九州自動車道『速見IC』より車で10分 / 大分空港より車で30分 / JR日豊本線別府駅より車で約20分",
@@ -1955,7 +1955,7 @@
    "hotelNo": 31521,
    "name": "Ｔａｂｉｓｔ　アークイン松美",
    "kana": "たびすと あーくいんまつみ",
-   "minCharge": 4590,
+   "minCharge": 4500,
    "reviewAverage": 3.92,
    "reviewCount": 828,
    "access": "別府駅より徒歩約3分。北浜バスセンターより徒歩約3分。大分道別府ＩＣより車で約15分。",

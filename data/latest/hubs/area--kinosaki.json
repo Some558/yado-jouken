@@ -4,7 +4,7 @@
   "label": "城崎",
   "officialName": "城崎温泉・豊岡・出石・神鍋"
  },
- "dataAsOf": "2026-12-30",
+ "dataAsOf": "2026-12-31",
  "recordCount": 158,
  "conditions": [
   {
@@ -783,7 +783,7 @@
    "hotelNo": 28079,
    "name": "城崎温泉　ときわ別館",
    "kana": "きのさきおんせん　ときわべっかん",
-   "minCharge": null,
+   "minCharge": 27500,
    "reviewAverage": 4.55,
    "reviewCount": 216,
    "access": "JR山陰本線「城崎温泉駅」、無料バスで5分 ／北近畿豊岡道「但馬空港IC」より国道312号線、県道3号線経由で約30分。",

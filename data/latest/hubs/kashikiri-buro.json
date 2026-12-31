@@ -3,7 +3,7 @@
   "slug": "kashikiri-buro",
   "label": "貸切風呂・家族風呂"
  },
- "dataAsOf": "2026-12-30",
+ "dataAsOf": "2026-12-31",
  "areas": [
   {
    "area": {
@@ -66,8 +66,8 @@
    "slug": "kashikiri-buro--yufuin",
    "matchCount": 36,
    "matchRate": 40.0,
-   "minPrice": 4896,
-   "medianPrice": 16400,
+   "minPrice": 4032,
+   "medianPrice": 16150,
    "reviewAvgMean": 4.37
   },
   {

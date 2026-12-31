@@ -3,7 +3,7 @@
   "slug": "dinner",
   "label": "夕食付きプラン"
  },
- "dataAsOf": "2026-12-30",
+ "dataAsOf": "2026-12-31",
  "areas": [
   {
    "area": {
@@ -15,7 +15,7 @@
    "matchCount": 62,
    "matchRate": 16.8,
    "minPrice": 4800,
-   "medianPrice": 12430,
+   "medianPrice": 12232,
    "reviewAvgMean": 4.28
   },
   {
@@ -54,7 +54,7 @@
    "matchCount": 56,
    "matchRate": 21.0,
    "minPrice": 1500,
-   "medianPrice": 9000,
+   "medianPrice": 8900,
    "reviewAvgMean": 4.31
   },
   {

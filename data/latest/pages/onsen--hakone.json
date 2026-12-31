@@ -9,7 +9,7 @@
   "label": "箱根",
   "officialName": "箱根"
  },
- "dataAsOf": "2026-12-30",
+ "dataAsOf": "2026-12-31",
  "detection": {
   "type": "vacant",
   "checkinDate": "2027-01-02",
@@ -24,7 +24,7 @@
    "label": "箱根エリアの掲載施設数"
   },
   "minPrice": 4800,
-  "medianPrice": 12430,
+  "medianPrice": 12232,
   "reviewAvgMean": 4.3,
   "pricedCount": 47
  },

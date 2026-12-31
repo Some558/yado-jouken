@@ -4,7 +4,7 @@
   "label": "熱海",
   "officialName": "熱海"
  },
- "dataAsOf": "2026-12-30",
+ "dataAsOf": "2026-12-31",
  "recordCount": 278,
  "conditions": [
   {
@@ -546,7 +546,7 @@
    "hotelNo": 75291,
    "name": "熱海倶楽部　迎賓館",
    "kana": "あたみくらぶ　げいひんかん",
-   "minCharge": 39050,
+   "minCharge": 36300,
    "reviewAverage": 4.56,
    "reviewCount": 4517,
    "access": "熱海駅より車で約８分。タクシーでお越しの場合は「熱海ゴルフ倶楽部」とお伝え下さい。",
@@ -1500,7 +1500,7 @@
    "hotelNo": 28514,
    "name": "貸切温泉のコンドミニアム　グランビュー熱海",
    "kana": "かしきりおんせんのこんどみにあむ　ぐらんびゅー　あたみ",
-   "minCharge": 5000,
+   "minCharge": 5500,
    "reviewAverage": 4.11,
    "reviewCount": 1375,
    "access": "熱海駅から徒歩7分！熱海サンビーチまで徒歩3分！熱海滞在に便利な立地で飲食店は周辺に多数あり♪",
@@ -1751,7 +1751,7 @@
    "hotelNo": 177016,
    "name": "ザ　グラン　リゾート　エレガンテ熱海",
    "kana": "ざぐらんりぞーとえれがんてあたみ",
-   "minCharge": 4500,
+   "minCharge": 3500,
    "reviewAverage": 3.99,
    "reviewCount": 241,
    "access": "ＪＲ熱海駅より徒歩にて約２０分　タクシーでワンメーター　急な登り坂ですのでタクシー利用がおススメ",

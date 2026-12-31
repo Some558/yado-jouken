@@ -9,7 +9,7 @@
   "label": "道後",
   "officialName": "松山・道後"
  },
- "dataAsOf": "2026-12-30",
+ "dataAsOf": "2026-12-31",
  "detection": {
   "type": "facility"
  },
@@ -22,7 +22,7 @@
    "label": "当サイト掲載施設(人気上位)数"
   },
   "minPrice": 3000,
-  "medianPrice": 8085,
+  "medianPrice": 7990,
   "reviewAvgMean": 4.35,
   "pricedCount": 35
  },
@@ -201,7 +201,7 @@
    "hotelNo": 188927,
    "name": "サウナ＆スパホテル　喜助の宿　松山駅前店",
    "kana": "さうなあんどすぱほてる　きすけのやど　まつやまえきまえてん",
-   "minCharge": 5100,
+   "minCharge": 5400,
    "reviewAverage": 4.55,
    "reviewCount": 894,
    "access": "ＪＲ　松山駅より徒歩約３分",
@@ -252,7 +252,7 @@
    "hotelNo": 8384,
    "name": "道後プリンスホテル〜旬華趣湯　あったらいいな、が湧く湯宿〜",
    "kana": "どうごおんせん　どうごぷりんすほてる",
-   "minCharge": 8910,
+   "minCharge": 7700,
    "reviewAverage": 4.5,
    "reviewCount": 2380,
    "access": "【車】松山道松山ICより30分。【リムジンバス】松山空港より40分。松山観光港より45分。道後温泉駅到着後、電話で送迎有",
