@@ -9,7 +9,7 @@
   "label": "熱海",
   "officialName": "熱海"
  },
- "dataAsOf": "2026-12-31",
+ "dataAsOf": "2027-01-01",
  "detection": {
   "type": "vacant",
   "checkinDate": "2027-01-02",
@@ -24,7 +24,7 @@
    "label": "熱海エリアの掲載施設数"
   },
   "minPrice": 2700,
-  "medianPrice": 11512,
+  "medianPrice": 11000,
   "reviewAvgMean": 4.29,
   "pricedCount": 45
  },
@@ -186,7 +186,7 @@
    "hotelNo": 75291,
    "name": "熱海倶楽部　迎賓館",
    "kana": "あたみくらぶ　げいひんかん",
-   "minCharge": 36300,
+   "minCharge": 39050,
    "reviewAverage": 4.56,
    "reviewCount": 4517,
    "access": "熱海駅より車で約８分。タクシーでお越しの場合は「熱海ゴルフ倶楽部」とお伝え下さい。",
@@ -220,7 +220,7 @@
    "hotelNo": 1854,
    "name": "熱海温泉　湯の宿　平鶴（ひらつる）",
    "kana": "あたみおんせん　ゆのやど　ひらつる　",
-   "minCharge": 11200,
+   "minCharge": 10200,
    "reviewAverage": 4.51,
    "reviewCount": 1129,
    "access": "国道１３５号線を熱海より伊東方面へ７ｋｍ　ＪＲ伊東線網代駅下車徒歩５分　海は目の前　国道よりも海よりの温泉旅館",

@@ -9,7 +9,7 @@
   "label": "箱根",
   "officialName": "箱根"
  },
- "dataAsOf": "2026-12-31",
+ "dataAsOf": "2027-01-01",
  "detection": {
   "type": "facility"
  },
@@ -22,9 +22,9 @@
    "label": "当サイト掲載施設(人気上位)数"
   },
   "minPrice": 4900,
-  "medianPrice": 14000,
+  "medianPrice": 13782,
   "reviewAvgMean": 4.37,
-  "pricedCount": 67
+  "pricedCount": 68
  },
  "hotels": [
   {
@@ -235,7 +235,7 @@
    "hotelNo": 59637,
    "name": "ザ・プリンス　箱根芦ノ湖",
    "kana": "ざ・ぷりんすはこね",
-   "minCharge": 8000,
+   "minCharge": 7700,
    "reviewAverage": 4.58,
    "reviewCount": 1463,
    "access": "小田原駅西口より無料送迎バス（定時運行・要予約）にて45分／箱根湯本駅から伊豆箱根バス約65分／元箱根より循環バスあり",
@@ -320,7 +320,7 @@
    "hotelNo": 16106,
    "name": "小田急　山のホテル",
    "kana": "おだきゅう　やまのほてる",
-   "minCharge": 17600,
+   "minCharge": 15600,
    "reviewAverage": 4.51,
    "reviewCount": 1382,
    "access": "箱根湯本駅より路線バス箱根町行きにて約４０分、元箱根港下車。小田急バスタ新宿から直通高速バス有",

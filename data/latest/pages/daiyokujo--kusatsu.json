@@ -9,7 +9,7 @@
   "label": "草津",
   "officialName": "草津温泉・白根"
  },
- "dataAsOf": "2026-12-31",
+ "dataAsOf": "2027-01-01",
  "detection": {
   "type": "vacant",
   "checkinDate": "2027-01-02",
@@ -24,7 +24,7 @@
    "label": "草津温泉・白根エリアの掲載施設数"
   },
   "minPrice": 3995,
-  "medianPrice": 10829,
+  "medianPrice": 11000,
   "reviewAvgMean": 4.3,
   "pricedCount": 33
  },
@@ -203,7 +203,7 @@
    "hotelNo": 139908,
    "name": "草津温泉　湯畑草菴（そうあん）",
    "kana": "くさつおんせん　ゆばたけそうあん",
-   "minCharge": 9900,
+   "minCharge": 12600,
    "reviewAverage": 4.48,
    "reviewCount": 500,
    "access": "ＪＲ吾妻線　長野原草津口駅下車、接続ＪＲバス草津行きバスにて草津温泉下車、バスターミナルより徒歩5分※送迎なし",

@@ -4,7 +4,7 @@
   "label": "別府",
   "officialName": "別府・日出"
  },
- "dataAsOf": "2026-12-31",
+ "dataAsOf": "2027-01-01",
  "recordCount": 267,
  "conditions": [
   {
@@ -58,7 +58,7 @@
    "hotelNo": 198992,
    "name": "御宿　湯のしずく",
    "kana": "おやど　ゆのしずく",
-   "minCharge": 15600,
+   "minCharge": 16800,
    "reviewAverage": 4.89,
    "reviewCount": 18,
    "access": "JR別府駅より車で１２分",
@@ -121,7 +121,7 @@
    "hotelNo": 202367,
    "name": "Ｂｌｉｓｓ９　北浜",
    "kana": "ぶりすないんきたはま",
-   "minCharge": 8667,
+   "minCharge": 8000,
    "reviewAverage": 4.8,
    "reviewCount": 15,
    "access": "別府駅より徒歩7分、バスどちらも7分",
@@ -683,7 +683,7 @@
    "hotelNo": 136033,
    "name": "別府鉄輪温泉　割烹旅館　かんな和別邸",
    "kana": "べっぷかんなわおんせん　かっぽうりょかん　かんなわべってい",
-   "minCharge": 17950,
+   "minCharge": 15257,
    "reviewAverage": 4.53,
    "reviewCount": 228,
    "access": "ＪＲ　別府駅より亀の井バスにて海地獄で降りてかんなわ交番側にくだる　",
@@ -801,31 +801,10 @@
    ]
   },
   {
-   "hotelNo": 183153,
-   "name": "鉄輪温泉　八葉",
-   "kana": "かんなわおんせん　はちよう",
-   "minCharge": 20900,
-   "reviewAverage": 4.52,
-   "reviewCount": 82,
-   "access": "別府駅から車で約15分、別府ICから車で約10分",
-   "address1": "大分県",
-   "address2": "別府市鉄輪上5組",
-   "infoUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D183153",
-   "planUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FcHNRi%2F%3Ff_no%3D183153%26f_flg%3DPLAN",
-   "reviewUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FRmfmX%2F%3Ff_hotel_no%3D183153",
-   "thumbnail": "https://img.travel.rakuten.co.jp/HIMG/90/183153.jpg",
-   "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/183153/183153.jpg",
-   "special": "【１日８室限定】湯けむりに佇む、関あじ・豊後牛など大分県産の食材をふんだんに使用した料理宿",
-   "conditions": [
-    "rotenburo",
-    "kashikiri-buro"
-   ]
-  },
-  {
    "hotelNo": 30691,
    "name": "別府温泉　竹と椿のお宿　花べっぷ",
    "kana": "たけとつばきのおやど　なはべっぷ",
-   "minCharge": null,
+   "minCharge": 17787,
    "reviewAverage": 4.52,
    "reviewCount": 1287,
    "access": "ＪＲ別府駅より徒歩６分／高速道路別府ＩＣより５．３ｋｍ",
@@ -843,6 +822,27 @@
     "kinen",
     "breakfast",
     "dinner",
+    "rotenburo",
+    "kashikiri-buro"
+   ]
+  },
+  {
+   "hotelNo": 183153,
+   "name": "鉄輪温泉　八葉",
+   "kana": "かんなわおんせん　はちよう",
+   "minCharge": 20900,
+   "reviewAverage": 4.52,
+   "reviewCount": 82,
+   "access": "別府駅から車で約15分、別府ICから車で約10分",
+   "address1": "大分県",
+   "address2": "別府市鉄輪上5組",
+   "infoUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D183153",
+   "planUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FcHNRi%2F%3Ff_no%3D183153%26f_flg%3DPLAN",
+   "reviewUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FRmfmX%2F%3Ff_hotel_no%3D183153",
+   "thumbnail": "https://img.travel.rakuten.co.jp/HIMG/90/183153.jpg",
+   "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/183153/183153.jpg",
+   "special": "【１日８室限定】湯けむりに佇む、関あじ・豊後牛など大分県産の食材をふんだんに使用した料理宿",
+   "conditions": [
     "rotenburo",
     "kashikiri-buro"
    ]
@@ -946,7 +946,7 @@
    "hotelNo": 151164,
    "name": "ＳＥＫＩＹＡ　ＲＥＳＯＲＴ　テラス御堂原",
    "kana": "せきや　りぞーと　てらす　みどうばる",
-   "minCharge": 15913,
+   "minCharge": 13823,
    "reviewAverage": 4.42,
    "reviewCount": 179,
    "access": "ＪＲ別府駅からタクシーで約１５分　高速別府ICから３分",

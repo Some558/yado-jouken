@@ -3,7 +3,7 @@
   "slug": "breakfast",
   "label": "朝食付きプラン"
  },
- "dataAsOf": "2026-12-31",
+ "dataAsOf": "2027-01-01",
  "areas": [
   {
    "area": {
@@ -41,7 +41,7 @@
    "matchCount": 59,
    "matchRate": 21.2,
    "minPrice": 2700,
-   "medianPrice": 11850,
+   "medianPrice": 11506,
    "reviewAvgMean": 4.3
   },
   {
@@ -54,7 +54,7 @@
    "matchCount": 74,
    "matchRate": 27.7,
    "minPrice": 1500,
-   "medianPrice": 7850,
+   "medianPrice": 8000,
    "reviewAvgMean": 4.31
   },
   {
@@ -67,7 +67,7 @@
    "matchCount": 59,
    "matchRate": 18.2,
    "minPrice": 5600,
-   "medianPrice": 16500,
+   "medianPrice": 16250,
    "reviewAvgMean": 4.43
   },
   {
@@ -105,7 +105,7 @@
    "slug": "breakfast--nasu",
    "matchCount": 95,
    "matchRate": 27.0,
-   "minPrice": 3200,
+   "minPrice": 3000,
    "medianPrice": 8250,
    "reviewAvgMean": 4.38
   },

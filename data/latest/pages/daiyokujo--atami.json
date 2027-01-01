@@ -9,7 +9,7 @@
   "label": "熱海",
   "officialName": "熱海"
  },
- "dataAsOf": "2026-12-31",
+ "dataAsOf": "2027-01-01",
  "detection": {
   "type": "vacant",
   "checkinDate": "2027-01-02",
@@ -24,7 +24,7 @@
    "label": "熱海エリアの掲載施設数"
   },
   "minPrice": 2700,
-  "medianPrice": 11000,
+  "medianPrice": 10200,
   "reviewAvgMean": 4.24,
   "pricedCount": 45
  },
@@ -50,7 +50,7 @@
    "hotelNo": 197709,
    "name": "熱海　ホテル渚館",
    "kana": "あたみ　ほてるなぎさかん",
-   "minCharge": 15246,
+   "minCharge": 13721,
    "reviewAverage": 4.66,
    "reviewCount": 132,
    "access": "熱海駅3・6・7番乗り場から乗車し、7分ほどの「銀座(海岸)」バス停にて下車、徒歩1分",
@@ -203,7 +203,7 @@
    "hotelNo": 1854,
    "name": "熱海温泉　湯の宿　平鶴（ひらつる）",
    "kana": "あたみおんせん　ゆのやど　ひらつる　",
-   "minCharge": 11200,
+   "minCharge": 10200,
    "reviewAverage": 4.51,
    "reviewCount": 1129,
    "access": "国道１３５号線を熱海より伊東方面へ７ｋｍ　ＪＲ伊東線網代駅下車徒歩５分　海は目の前　国道よりも海よりの温泉旅館",
@@ -356,7 +356,7 @@
    "hotelNo": 186096,
    "name": "Ｒａｋｕｔｅｎ　ＳＴＡＹ　熱海",
    "kana": null,
-   "minCharge": 4675,
+   "minCharge": 4950,
    "reviewAverage": 4.34,
    "reviewCount": 533,
    "access": "JR上野東京ライン 熱海駅から徒歩約20分、車約10分/路線バス「大野屋前」バス停下車徒歩1分。",

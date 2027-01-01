@@ -4,7 +4,7 @@
   "label": "城崎",
   "officialName": "城崎温泉・豊岡・出石・神鍋"
  },
- "dataAsOf": "2026-12-31",
+ "dataAsOf": "2027-01-01",
  "recordCount": 158,
  "conditions": [
   {
@@ -215,7 +215,7 @@
    "hotelNo": 79381,
    "name": "城崎温泉　料理旅館　よしはる",
    "kana": "きのさきおんせん　りょうりりょかん　よしはる",
-   "minCharge": 26840,
+   "minCharge": 23650,
    "reviewAverage": 4.8,
    "reviewCount": 268,
    "access": "ＪＲ　城崎温泉駅より徒歩にて３分",
@@ -1666,7 +1666,7 @@
    "hotelNo": 19296,
    "name": "誕生の宿　奥城崎シーサイドホテル",
    "kana": "たんじょうのやど　おくきのさきしーさいどほてる",
-   "minCharge": 12100,
+   "minCharge": 11000,
    "reviewAverage": 4.07,
    "reviewCount": 625,
    "access": "ＪＲ山陰本線「JR竹野駅」より送迎車（事前要予約）で５分。お車：北近畿豊岡道「但馬空港IC」よりR178で約40分",
@@ -1965,7 +1965,7 @@
    "hotelNo": 188143,
    "name": "城崎温泉　晴嵐亭",
    "kana": "きのさきおんせん　せいらんてい",
-   "minCharge": 11000,
+   "minCharge": 9900,
    "reviewAverage": null,
    "reviewCount": 3,
    "access": "城崎温泉駅から送迎バスで約8分（徒歩約22分）",

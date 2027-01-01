@@ -3,7 +3,7 @@
   "slug": "pet-ok",
   "label": "ペット同宿可"
  },
- "dataAsOf": "2026-12-31",
+ "dataAsOf": "2027-01-01",
  "areas": [
   {
    "area": {
@@ -40,8 +40,8 @@
    "slug": "pet-ok--atami",
    "matchCount": 10,
    "matchRate": 11.1,
-   "minPrice": 4675,
-   "medianPrice": 12440,
+   "minPrice": 4950,
+   "medianPrice": 10700,
    "reviewAvgMean": 4.36
   },
   {

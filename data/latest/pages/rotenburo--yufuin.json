@@ -9,7 +9,7 @@
   "label": "由布院",
   "officialName": "湯布院・湯平"
  },
- "dataAsOf": "2026-12-31",
+ "dataAsOf": "2027-01-01",
  "detection": {
   "type": "facility"
  },
@@ -22,9 +22,9 @@
    "label": "当サイト掲載施設(人気上位)数"
   },
   "minPrice": 5600,
-  "medianPrice": 17600,
+  "medianPrice": 17270,
   "reviewAvgMean": 4.46,
-  "pricedCount": 79
+  "pricedCount": 78
  },
  "hotels": [
   {
@@ -269,7 +269,7 @@
    "hotelNo": 158659,
    "name": "Ｙｕｆｕｉｎ　Ｌｕｘｕｒｙ　Ｖｉｌｌａ　－ｚａｋｕｒｏ－",
    "kana": "ゆふいん　らぐじゅありー　ヴぃら　　ざくろ",
-   "minCharge": 74000,
+   "minCharge": 70000,
    "reviewAverage": 4.78,
    "reviewCount": 84,
    "access": "由布院駅よりお車にて約５分",

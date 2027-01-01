@@ -4,7 +4,7 @@
   "label": "那須",
   "officialName": "那須・板室・黒磯"
  },
- "dataAsOf": "2026-12-31",
+ "dataAsOf": "2027-01-01",
  "recordCount": 352,
  "conditions": [
   {
@@ -75,6 +75,31 @@
    ]
   },
   {
+   "hotelNo": 18978,
+   "name": "那須温泉　愛犬と泊まれる美味しいプチホテル　ザ・ハートフィールド・イン",
+   "kana": "なすおんせん　あいけんととまれるおいしいぷちほてる　ざ・はーとふぃーるど・いん",
+   "minCharge": 18000,
+   "reviewAverage": 5.0,
+   "reviewCount": 117,
+   "access": "東北新幹線「那須塩原」駅・宇都宮線「黒磯」駅から車で35分／東北自動車道「那須IC」「白河IC」から車で20分",
+   "address1": "栃木県",
+   "address2": "那須郡那須町高久丙3245-150",
+   "infoUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D18978",
+   "planUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FcHNRi%2F%3Ff_no%3D18978%26f_flg%3DPLAN",
+   "reviewUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FRmfmX%2F%3Ff_hotel_no%3D18978",
+   "thumbnail": "https://img.travel.rakuten.co.jp/HIMG/90/18978.jpg",
+   "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/18978/18978.jpg",
+   "special": "★愛犬と一緒にご宿泊可能♪シェフ自慢のイタリア料理と貸切露天風呂を堪能！",
+   "conditions": [
+    "onsen",
+    "kinen",
+    "breakfast",
+    "dinner",
+    "rotenburo",
+    "pet-ok"
+   ]
+  },
+  {
    "hotelNo": 148980,
    "name": "那須高原山房　小啄木",
    "kana": "なすこうげんさんぼう　こげら",
@@ -96,31 +121,6 @@
     "breakfast",
     "dinner",
     "rotenburo"
-   ]
-  },
-  {
-   "hotelNo": 18978,
-   "name": "那須温泉　愛犬と泊まれる美味しいプチホテル　ザ・ハートフィールド・イン",
-   "kana": "なすおんせん　あいけんととまれるおいしいぷちほてる　ざ・はーとふぃーるど・いん",
-   "minCharge": 21000,
-   "reviewAverage": 5.0,
-   "reviewCount": 117,
-   "access": "東北新幹線「那須塩原」駅・宇都宮線「黒磯」駅から車で35分／東北自動車道「那須IC」「白河IC」から車で20分",
-   "address1": "栃木県",
-   "address2": "那須郡那須町高久丙3245-150",
-   "infoUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D18978",
-   "planUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FcHNRi%2F%3Ff_no%3D18978%26f_flg%3DPLAN",
-   "reviewUrl": "https://hb.afl.rakuten.co.jp/hgc/1b181ff9.a7b47385.1b181ffa.294cb7e7/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FRmfmX%2F%3Ff_hotel_no%3D18978",
-   "thumbnail": "https://img.travel.rakuten.co.jp/HIMG/90/18978.jpg",
-   "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/18978/18978.jpg",
-   "special": "★愛犬と一緒にご宿泊可能♪シェフ自慢のイタリア料理と貸切露天風呂を堪能！",
-   "conditions": [
-    "onsen",
-    "kinen",
-    "breakfast",
-    "dinner",
-    "rotenburo",
-    "pet-ok"
    ]
   },
   {
@@ -822,7 +822,7 @@
    "hotelNo": 128499,
    "name": "森のコテージ　くるみの木",
    "kana": "もりのこてーじ　くるみのき",
-   "minCharge": 10900,
+   "minCharge": 11400,
    "reviewAverage": 4.51,
    "reviewCount": 244,
    "access": "黒磯駅又は那須塩原駅よりお車で50分",
@@ -1420,7 +1420,7 @@
    "hotelNo": 28693,
    "name": "ウェルネスの森　那須（共立リゾート）",
    "kana": "うぇるねすのもり　なす",
-   "minCharge": 11220,
+   "minCharge": 9570,
    "reviewAverage": 4.3,
    "reviewCount": 1968,
    "access": "【ＪＲ】那須塩原駅より無料送迎車有（要予約）【車】那須ICより約10分【高速バス】友愛の森下車、徒歩約10分",
@@ -1491,7 +1491,7 @@
    "hotelNo": 183690,
    "name": "ほったらかしの宿　ゆうふり那須高雄温泉ロッジ",
    "kana": "ほったらかしのやど　ゆうふりなすたかおおんせんろっじ（２０２５ねん１０がつ１にちおーぷん）",
-   "minCharge": 3200,
+   "minCharge": 3000,
    "reviewAverage": 4.27,
    "reviewCount": 387,
    "access": "東北自動車道那須IC～東北自動車道、那須IC～県道17号（那須街道）湯本方面へ、ICから約30分",
@@ -1586,7 +1586,7 @@
    "hotelNo": 31077,
    "name": "グランドメルキュール那須高原リゾート＆スパ",
    "kana": "ぐらんどめるきゅーるなすこうげんりぞーとあんどすぱ",
-   "minCharge": 4937,
+   "minCharge": 4720,
    "reviewAverage": 4.24,
    "reviewCount": 4390,
    "access": "◆那須ICから車で約10分◆那須スマートIC(ETC専用)から車で約21分◆ご宿泊者様限定バスフリーパス有（事前予約制）",

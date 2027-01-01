@@ -3,7 +3,7 @@
   "slug": "sauna",
   "label": "サウナ"
  },
- "dataAsOf": "2026-12-31",
+ "dataAsOf": "2027-01-01",
  "areas": [
   {
    "area": {
@@ -41,7 +41,7 @@
    "matchCount": 35,
    "matchRate": 38.9,
    "minPrice": 3500,
-   "medianPrice": 11850,
+   "medianPrice": 11512,
    "reviewAvgMean": 4.24
   },
   {
@@ -67,7 +67,7 @@
    "matchCount": 9,
    "matchRate": 10.0,
    "minPrice": 8800,
-   "medianPrice": 11700,
+   "medianPrice": 10600,
    "reviewAvgMean": 4.45
   },
   {
@@ -106,7 +106,7 @@
    "matchCount": 21,
    "matchRate": 23.3,
    "minPrice": 3810,
-   "medianPrice": 10920,
+   "medianPrice": 10500,
    "reviewAvgMean": 4.38
   },
   {

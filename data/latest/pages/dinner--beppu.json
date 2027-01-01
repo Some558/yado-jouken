@@ -9,7 +9,7 @@
   "label": "別府",
   "officialName": "別府・日出"
  },
- "dataAsOf": "2026-12-31",
+ "dataAsOf": "2027-01-01",
  "detection": {
   "type": "vacant",
   "checkinDate": "2027-01-02",
@@ -24,9 +24,9 @@
    "label": "別府・日出エリアの掲載施設数"
   },
   "minPrice": 1500,
-  "medianPrice": 8900,
+  "medianPrice": 9000,
   "reviewAvgMean": 4.31,
-  "pricedCount": 44
+  "pricedCount": 45
  },
  "hotels": [
   {
@@ -254,7 +254,7 @@
    "hotelNo": 30691,
    "name": "別府温泉　竹と椿のお宿　花べっぷ",
    "kana": "たけとつばきのおやど　なはべっぷ",
-   "minCharge": null,
+   "minCharge": 17787,
    "reviewAverage": 4.52,
    "reviewCount": 1287,
    "access": "ＪＲ別府駅より徒歩６分／高速道路別府ＩＣより５．３ｋｍ",
@@ -322,7 +322,7 @@
    "hotelNo": 151164,
    "name": "ＳＥＫＩＹＡ　ＲＥＳＯＲＴ　テラス御堂原",
    "kana": "せきや　りぞーと　てらす　みどうばる",
-   "minCharge": 15913,
+   "minCharge": 13823,
    "reviewAverage": 4.42,
    "reviewCount": 179,
    "access": "ＪＲ別府駅からタクシーで約１５分　高速別府ICから３分",

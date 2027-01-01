@@ -3,7 +3,7 @@
   "slug": "onsen",
   "label": "温泉"
  },
- "dataAsOf": "2026-12-31",
+ "dataAsOf": "2027-01-01",
  "areas": [
   {
    "area": {
@@ -28,7 +28,7 @@
    "matchCount": 56,
    "matchRate": 35.9,
    "minPrice": 3995,
-   "medianPrice": 10914,
+   "medianPrice": 11000,
    "reviewAvgMean": 4.35
   },
   {
@@ -41,7 +41,7 @@
    "matchCount": 65,
    "matchRate": 23.4,
    "minPrice": 2700,
-   "medianPrice": 11000,
+   "medianPrice": 10200,
    "reviewAvgMean": 4.27
   },
   {
@@ -54,7 +54,7 @@
    "matchCount": 78,
    "matchRate": 29.2,
    "minPrice": 1500,
-   "medianPrice": 8257,
+   "medianPrice": 8415,
    "reviewAvgMean": 4.31
   },
   {
@@ -67,7 +67,7 @@
    "matchCount": 68,
    "matchRate": 20.9,
    "minPrice": 4032,
-   "medianPrice": 14950,
+   "medianPrice": 14500,
    "reviewAvgMean": 4.42
   },
   {
@@ -105,7 +105,7 @@
    "slug": "onsen--nasu",
    "matchCount": 50,
    "matchRate": 14.2,
-   "minPrice": 3200,
+   "minPrice": 3000,
    "medianPrice": 8500,
    "reviewAvgMean": 4.36
   },
