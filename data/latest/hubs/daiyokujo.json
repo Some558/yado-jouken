@@ -3,7 +3,7 @@
   "slug": "daiyokujo",
   "label": "大浴場"
  },
- "dataAsOf": "2027-01-01",
+ "dataAsOf": "2027-01-02",
  "areas": [
   {
    "area": {
@@ -67,7 +67,7 @@
    "matchCount": 27,
    "matchRate": 8.3,
    "minPrice": 8480,
-   "medianPrice": 16500,
+   "medianPrice": 17600,
    "reviewAvgMean": 4.37
   },
   {
@@ -92,8 +92,8 @@
    "slug": "daiyokujo--ikaho",
    "matchCount": 22,
    "matchRate": 31.0,
-   "minPrice": 4350,
-   "medianPrice": 8900,
+   "minPrice": 4100,
+   "medianPrice": 8800,
    "reviewAvgMean": 4.17
   },
   {

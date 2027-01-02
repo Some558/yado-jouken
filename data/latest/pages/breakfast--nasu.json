@@ -9,7 +9,7 @@
   "label": "那須",
   "officialName": "那須・板室・黒磯"
  },
- "dataAsOf": "2027-01-01",
+ "dataAsOf": "2027-01-02",
  "detection": {
   "type": "vacant",
   "checkinDate": "2027-01-02",
@@ -24,9 +24,9 @@
    "label": "那須・板室・黒磯エリアの掲載施設数"
   },
   "minPrice": 3000,
-  "medianPrice": 8250,
+  "medianPrice": 8140,
   "reviewAvgMean": 4.38,
-  "pricedCount": 59
+  "pricedCount": 58
  },
  "hotels": [
   {
@@ -339,7 +339,7 @@
    "hotelNo": 128499,
    "name": "森のコテージ　くるみの木",
    "kana": "もりのこてーじ　くるみのき",
-   "minCharge": 11400,
+   "minCharge": null,
    "reviewAverage": 4.51,
    "reviewCount": 244,
    "access": "黒磯駅又は那須塩原駅よりお車で50分",

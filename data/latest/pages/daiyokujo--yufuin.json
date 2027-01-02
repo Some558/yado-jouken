@@ -9,7 +9,7 @@
   "label": "由布院",
   "officialName": "湯布院・湯平"
  },
- "dataAsOf": "2027-01-01",
+ "dataAsOf": "2027-01-02",
  "detection": {
   "type": "vacant",
   "checkinDate": "2027-01-02",
@@ -24,9 +24,9 @@
    "label": "湯布院・湯平エリアの掲載施設数"
   },
   "minPrice": 8480,
-  "medianPrice": 16500,
+  "medianPrice": 17600,
   "reviewAvgMean": 4.37,
-  "pricedCount": 16
+  "pricedCount": 17
  },
  "hotels": [
   {
@@ -101,7 +101,7 @@
    "hotelNo": 43826,
    "name": "由布院温泉　かほりの郷　はな村",
    "kana": "ゆふいんおんせん　かほりのさと　はなむら",
-   "minCharge": null,
+   "minCharge": 22000,
    "reviewAverage": 4.65,
    "reviewCount": 921,
    "access": "ＪＲ　由布院駅より徒歩１0分／湯布院ＩＣより車で１０分/由布院駅までの送迎ご希望の方は由布院駅よりお電話下さい。",
@@ -271,7 +271,7 @@
    "hotelNo": 20591,
    "name": "由布院温泉　由布院ことぶき　花の庄",
    "kana": "ゆふいんおんせん　ゆふいん　ことぶき　はなのしょう",
-   "minCharge": 12430,
+   "minCharge": 13530,
    "reviewAverage": 3.76,
    "reviewCount": 470,
    "access": "ＪＲ由布院駅からは歩いて５分、車でお越しの場合は大分道由布院ＩＣより８分です。福岡、大分各空港よりは高速バスもあります。",

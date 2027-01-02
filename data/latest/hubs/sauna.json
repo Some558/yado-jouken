@@ -3,7 +3,7 @@
   "slug": "sauna",
   "label": "サウナ"
  },
- "dataAsOf": "2027-01-01",
+ "dataAsOf": "2027-01-02",
  "areas": [
   {
    "area": {
@@ -53,7 +53,7 @@
    "slug": "sauna--beppu",
    "matchCount": 28,
    "matchRate": 31.1,
-   "minPrice": 2500,
+   "minPrice": 2550,
    "medianPrice": 8505,
    "reviewAvgMean": 4.31
   },
@@ -67,7 +67,7 @@
    "matchCount": 9,
    "matchRate": 10.0,
    "minPrice": 8800,
-   "medianPrice": 10600,
+   "medianPrice": 11700,
    "reviewAvgMean": 4.45
   },
   {
@@ -92,8 +92,8 @@
    "slug": "sauna--ikaho",
    "matchCount": 21,
    "matchRate": 29.6,
-   "minPrice": 4350,
-   "medianPrice": 8250,
+   "minPrice": 4100,
+   "medianPrice": 8635,
    "reviewAvgMean": 4.25
   },
   {
@@ -132,7 +132,7 @@
    "matchCount": 28,
    "matchRate": 31.1,
    "minPrice": 3500,
-   "medianPrice": 6450,
+   "medianPrice": 6593,
    "reviewAvgMean": 4.31
   }
  ]

@@ -3,7 +3,7 @@
   "slug": "breakfast",
   "label": "朝食付きプラン"
  },
- "dataAsOf": "2027-01-01",
+ "dataAsOf": "2027-01-02",
  "areas": [
   {
    "area": {
@@ -67,7 +67,7 @@
    "matchCount": 59,
    "matchRate": 18.2,
    "minPrice": 5600,
-   "medianPrice": 16250,
+   "medianPrice": 16500,
    "reviewAvgMean": 4.43
   },
   {
@@ -92,7 +92,7 @@
    "slug": "breakfast--ikaho",
    "matchCount": 22,
    "matchRate": 31.0,
-   "minPrice": 4350,
+   "minPrice": 4100,
    "medianPrice": 8800,
    "reviewAvgMean": 4.12
   },
@@ -106,7 +106,7 @@
    "matchCount": 95,
    "matchRate": 27.0,
    "minPrice": 3000,
-   "medianPrice": 8250,
+   "medianPrice": 8140,
    "reviewAvgMean": 4.38
   },
   {

@@ -3,7 +3,7 @@
   "slug": "onsen",
   "label": "温泉"
  },
- "dataAsOf": "2027-01-01",
+ "dataAsOf": "2027-01-02",
  "areas": [
   {
    "area": {
@@ -67,7 +67,7 @@
    "matchCount": 68,
    "matchRate": 20.9,
    "minPrice": 4032,
-   "medianPrice": 14500,
+   "medianPrice": 14950,
    "reviewAvgMean": 4.42
   },
   {

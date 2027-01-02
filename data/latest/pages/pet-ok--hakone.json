@@ -9,7 +9,7 @@
   "label": "箱根",
   "officialName": "箱根"
  },
- "dataAsOf": "2027-01-01",
+ "dataAsOf": "2027-01-02",
  "detection": {
   "type": "facility"
  },
@@ -22,7 +22,7 @@
    "label": "当サイト掲載施設(人気上位)数"
   },
   "minPrice": 4800,
-  "medianPrice": 8500,
+  "medianPrice": 8000,
   "reviewAvgMean": 4.23,
   "pricedCount": 15
  },
@@ -201,7 +201,7 @@
    "hotelNo": 192229,
    "name": "ゆるり箱根ｗｉｔｈＤＯＧＳ",
    "kana": "ゆるりはこねうぃずどっぐず",
-   "minCharge": 8800,
+   "minCharge": 7700,
    "reviewAverage": 4.12,
    "reviewCount": 172,
    "access": "上強羅駅より徒歩約１分",

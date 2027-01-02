@@ -9,7 +9,7 @@
   "label": "道後",
   "officialName": "松山・道後"
  },
- "dataAsOf": "2027-01-01",
+ "dataAsOf": "2027-01-02",
  "detection": {
   "type": "vacant",
   "checkinDate": "2027-01-02",
@@ -23,7 +23,7 @@
    "value": 179,
    "label": "松山・道後エリアの掲載施設数"
   },
-  "minPrice": 3000,
+  "minPrice": 2500,
   "medianPrice": 9350,
   "reviewAvgMean": 4.31,
   "pricedCount": 25
@@ -288,7 +288,7 @@
    "hotelNo": 166482,
    "name": "ホテルたいよう農園　松山古三津",
    "kana": "たいようのうえん　まつやまふるみつ",
-   "minCharge": 3000,
+   "minCharge": 2500,
    "reviewAverage": 4.17,
    "reviewCount": 657,
    "access": "松山空港より車10分／ＪＲ松山駅より車15分／松山観光港より車10分／ＪＲ三津浜駅より徒歩10分／松山ＩＣより車30分",

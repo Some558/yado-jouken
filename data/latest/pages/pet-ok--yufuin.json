@@ -9,7 +9,7 @@
   "label": "由布院",
   "officialName": "湯布院・湯平"
  },
- "dataAsOf": "2027-01-01",
+ "dataAsOf": "2027-01-02",
  "detection": {
   "type": "facility"
  },
@@ -22,7 +22,7 @@
    "label": "当サイト掲載施設(人気上位)数"
   },
   "minPrice": 9216,
-  "medianPrice": 20900,
+  "medianPrice": 14168,
   "reviewAvgMean": 4.48,
   "pricedCount": 9
  },
@@ -133,7 +133,7 @@
    "hotelNo": 76812,
    "name": "由布院温泉　湯布院山荘　吾亦紅",
    "kana": "ゆふいんおんせん　ゆふいんさんそう　われもこう",
-   "minCharge": 32000,
+   "minCharge": 12000,
    "reviewAverage": 4.41,
    "reviewCount": 157,
    "access": "ＪＲ　湯布院駅よりお車にて５分",
